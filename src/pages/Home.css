@@ -1826,14 +1826,20 @@
   color: #FFFFFF;
 }
 
-.cw-problems .cw-problem-card,
-.cw-service-details .cw-service-detail,
 .cw-case-studies .cw-project-card,
 .cw-products .cw-waveflow-art,
 .cw-reliability .cw-reliability-stat {
   border-color: #171717;
   background: #171717;
   box-shadow: none;
+}
+
+.cw-service-details .cw-service-detail {
+  border-color: rgba(69, 235, 156, 0.24);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 18px 42px rgba(0, 0, 0, 0.36);
 }
 
 .cw-problems .cw-problem-card p,
@@ -2091,7 +2097,7 @@
 
 @media (max-width: 720px) {
   .cw-container {
-    width: min(100% - 38px, 1200px);
+    width: min(100% - 28px, 1340px);
   }
 
   .cw-header {

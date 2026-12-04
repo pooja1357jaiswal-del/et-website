@@ -628,14 +628,10 @@
     font-size: 1.08rem;
   }
 
-  .cw-site-brand img {
+  .cw-site-brand img,
+  .cw-site-header.is-scrolled .cw-site-brand img {
     width: 40px;
     height: 40px;
-  }
-
-  .cw-site-header.is-scrolled .cw-site-brand img {
-    width: 36px;
-    height: 36px;
   }
 
   .cw-site-footer-main {
@@ -648,5 +644,28 @@
     bottom: 17px;
     width: 60px;
     height: 60px;
+  }
+}
+
+@media (max-width: 440px) {
+  .cw-site-header,
+  .cw-site-header.is-scrolled {
+    top: 8px;
+    left: 8px;
+    right: 8px;
+    width: calc(100% - 16px);
+    height: 66px;
+    padding: 8px 14px;
+  }
+
+  .cw-site-brand {
+    gap: 8px;
+    font-size: 0.96rem;
+  }
+
+  .cw-site-brand img,
+  .cw-site-header.is-scrolled .cw-site-brand img {
+    width: 36px;
+    height: 36px;
   }
 }
