@@ -46,7 +46,7 @@ export const Team: React.FC = () => {
     <div>
       <SEO
         title="Meet the Team | Emrald Technologies"
-        description="Meet Emrald Technologies's cross-functional engineering, AI automation, and growth strategy team led by Lead Developer Sandeep Kumar."
+        description="Meet Emrald Technologies's leadership team — Founder & CEO Pooja Jaiswal and Co-Founder Sandhya Jaiswal — alongside our specialized AI, web, and growth pods."
         path="/team"
       />
       <section className="cw-page-hero" style={{ backgroundImage: "url('/images/contact/consultation.jpg')" }}>
@@ -117,10 +117,10 @@ export const Team: React.FC = () => {
               >
                 <Badge variant="green">Founder &amp; CEO</Badge>
                 <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#ffffff', marginTop: 8, marginBottom: 2 }}>
-                  Founder &amp; Chief Executive Officer
+                  Pooja Jaiswal
                 </h3>
                 <p style={{ margin: 0, color: '#45eb9c', fontSize: '0.92rem', fontWeight: 600 }}>
-                  Vision, Client Strategy &amp; Luxury Digital Growth
+                  Founder &amp; Chief Executive Officer
                 </p>
               </div>
             </div>
@@ -151,12 +151,12 @@ export const Team: React.FC = () => {
                   }}
                   aria-hidden="true"
                 >
-                  SK
+                  SJ
                 </div>
                 <div>
                   <Badge variant="green">Co-Founder</Badge>
                   <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#050505', marginTop: 8 }}>
-                    Sandeep Kumar
+                    Sandhya Jaiswal
                   </h3>
                   <p style={{ margin: 0, color: '#008f5b', fontSize: '0.94rem', fontWeight: 700 }}>
                     Co-Founder &amp; Chief Technology Architect
