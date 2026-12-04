@@ -267,9 +267,11 @@ export const Home: React.FC = () => {
               </span>
             </h1>
             <p className="cw-hero-description">
-              CircuitWave builds <strong>AI Automations</strong>, <strong>CRM / ERP Systems</strong>,{' '}
-              <strong>High-Converting Websites</strong> and <strong>Digital Marketing Campaigns</strong> — all under one
-              roof, designed to generate leads and grow revenue for Indian businesses.
+              Emrald Technologies helps businesses <strong>build, automate, and scale</strong> through powerful digital
+              experiences, AI-driven solutions. From <strong>websites and apps</strong> to{' '}
+              <strong>WhatsApp automation, Voice agent, Digital marketing,</strong> and <strong>custom software</strong>,
+              we deliver end-to-end technology solutions designed to improve efficiency, strengthen customer engagement
+              and accelerate business growth.
             </p>
             <div className="cw-hero-actions">
               <a className="cw-button cw-button-primary" href={SITE_CONFIG.strategyCallUrl} target="_blank" rel="noreferrer">
