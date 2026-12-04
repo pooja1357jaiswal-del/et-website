@@ -20,6 +20,7 @@ import {
 import { SITE_CONFIG } from '../data/siteConfig';
 import { verifiedProjects } from '../data/caseStudiesData';
 import { MediaWithFallback } from '../components/ui/MediaWithFallback';
+import { Marquee } from '../components/ui/Marquee';
 import { SEO } from '../components/seo/SEO';
 import './Home.css';
 
@@ -37,12 +38,20 @@ const proofSlides = [
   'Avg. 40% Cost Reduction for Clients',
 ];
 
-const techLogos = [
-  { src: 'https://circuitwave.in/tech/n8n-80.webp', alt: 'n8n workflow automation', label: 'n8n' },
-  { src: 'https://circuitwave.in/tech/openai-80.webp', alt: 'OpenAI GPT integration', label: 'OpenAI' },
-  { src: 'https://circuitwave.in/tech/react-80.webp', alt: 'React.js development', label: 'React' },
-  { src: 'https://circuitwave.in/tech/mongodb-80.webp', alt: 'MongoDB database', label: 'MongoDB' },
-  { src: 'https://circuitwave.in/tech/aws-80.webp', alt: 'Amazon Web Services', label: 'AWS' },
+const techLogos: { src: string; label: string; wordmark?: boolean }[] = [
+  { src: '/technology/n8n.svg', label: 'n8n' },
+  { src: '/technology/openai.svg', label: 'OpenAI' },
+  { src: '/technology/make.svg', label: 'Make' },
+  { src: '/technology/perplexity.svg', label: 'Perplexity' },
+  { src: '/technology/zapier.svg', label: 'Zapier' },
+  { src: '/technology/claude.svg', label: 'Claude' },
+  { src: '/technology/retell-ai.png', label: 'Retell AI' },
+  { src: '/technology/highlevel.png', label: 'HighLevel' },
+  { src: '/technology/airtable.svg', label: 'Airtable' },
+  { src: '/technology/mongodb.svg', label: 'MongoDB' },
+  { src: '/technology/react.svg', label: 'React' },
+  { src: '/technology/supabase.svg', label: 'Supabase' },
+  { src: '/technology/aws.webp', label: 'Powered by AWS', wordmark: true },
 ];
 
 const coreServices = [
@@ -304,22 +313,31 @@ export const Home: React.FC = () => {
         </a>
       </section>
 
-      <section className="cw-tech-strip" aria-label="Technologies we build with">
+      <section className="cw-tech-strip" aria-labelledby="cw-tech-heading">
         <div className="cw-container">
-          <p>Technologies We Build With</p>
-          <div className="cw-tech-logos">
+          <h2 id="cw-tech-heading" className="cw-tech-heading">
+            WE DON&apos;T FOLLOW THE FUTURE. <span>WE BUILD IT.</span>
+          </h2>
+          <ul className="cw-tech-pillars" aria-label="Our technology principles">
+            <li>✦ Digital Excellence</li>
+            <li>✦ AI &amp; Automation</li>
+            <li>✦ Scalable Solutions</li>
+          </ul>
+          <Marquee className="cw-tech-marquee" aria-label="Technology logos">
             {techLogos.map((logo) => (
-              <MediaWithFallback
+              <span
+                className={`cw-tech-logo${logo.wordmark ? ' cw-tech-logo-wordmark' : ''}`}
                 key={logo.label}
-                src={logo.src}
-                alt={logo.alt}
-                fallbackLabel={logo.label}
-                fallbackVariant="pill"
-                loading="lazy"
-                decoding="async"
-              />
+              >
+                <img
+                  src={logo.src}
+                  alt={logo.wordmark ? `${logo.label} logo` : ''}
+                  decoding="async"
+                />
+                {!logo.wordmark && <span>{logo.label}</span>}
+              </span>
             ))}
-          </div>
+          </Marquee>
         </div>
       </section>
 
