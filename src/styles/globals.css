@@ -1,0 +1,279 @@
+@import './tokens.css';
+
+/* Global Reset & Base Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--foreground-heading);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Focus Outline Accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-green);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+.cw-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 200;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #050505;
+  color: #ffffff !important;
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(119, 119, 119, 0.28);
+  transition: top 160ms ease;
+}
+
+.cw-skip-link:focus {
+  top: 16px;
+}
+
+/* Global Link Interaction Styles */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
+}
+
+a:hover {
+  color: var(--accent-green);
+}
+
+/* Typography Utility Classes */
+.font-display {
+  font-family: var(--font-family-display);
+  font-size: var(--font-display);
+  line-height: var(--lh-tight);
+  font-weight: 800;
+  letter-spacing: var(--ls-tight);
+  color: var(--foreground-heading);
+}
+
+.font-h1 {
+  font-family: var(--font-family-display);
+  font-size: var(--font-h1);
+  line-height: var(--lh-heading);
+  font-weight: 800;
+  letter-spacing: var(--ls-heading);
+  color: var(--foreground-heading);
+}
+
+.font-h2 {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-h2);
+  line-height: var(--lh-heading);
+  font-weight: 760;
+  letter-spacing: var(--ls-heading);
+  color: var(--foreground-heading);
+}
+
+.font-h3 {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-h3);
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--foreground-heading);
+}
+
+.font-body-large {
+  font-size: var(--font-body-large);
+  line-height: var(--lh-body);
+  color: var(--muted);
+}
+
+.font-body {
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  color: var(--muted);
+}
+
+.font-small {
+  font-size: var(--font-small);
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.font-eyebrow {
+  font-size: var(--font-eyebrow);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-eyebrow);
+  color: var(--accent-green-dark);
+}
+
+/* Accent Text Helper */
+.text-gradient {
+  color: var(--accent-green);
+}
+
+/* Warm Elevated Card Helper */
+.glass-panel,
+.cw-surface-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--transition-normal), transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.glass-panel:hover,
+.cw-surface-card:hover,
+.cw-shared-service-card:hover {
+  border-color: var(--border-color-hover);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.cw-shared-service-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Shared Button Hover States */
+.cw-btn:hover {
+  transform: translateY(-2px);
+}
+
+.cw-btn-primary:hover {
+  background: var(--obsidian) !important;
+  box-shadow: var(--shadow-glow-lg) !important;
+  color: #ffffff !important;
+}
+
+.cw-btn-secondary:hover,
+.cw-btn-outline:hover {
+  background: #ffffff !important;
+  border-color: #D9D9D9 !important;
+  box-shadow: 0 9px 22px rgba(23, 23, 23, 0.1) !important;
+  color: #171717 !important;
+}
+
+.cw-btn-light:hover {
+  background: #ffffff !important;
+  color: #050505 !important;
+}
+
+.cw-btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+}
+
+.cw-btn:active {
+  transform: scale(0.98);
+}
+
+/* Inner Page Hero Surface */
+.cw-page-hero {
+  position: relative;
+  padding: clamp(118px, 14vw, 158px) 0 clamp(48px, 7vw, 84px);
+  background: #050505;
+  overflow: hidden;
+}
+
+.cw-page-hero h1,
+.cw-page-hero h2,
+.cw-page-hero h3,
+.cw-page-hero .font-h1,
+.cw-page-hero .font-h2,
+.cw-page-hero .font-h3,
+.cw-page-hero .font-body-large,
+.cw-page-hero .font-body,
+.cw-page-hero .cw-breadcrumb,
+.cw-page-hero .cw-breadcrumb a {
+  color: #FFFFFF;
+}
+
+.cw-page-hero .cw-breadcrumb > span:last-child {
+  color: #FFFFFF;
+}
+
+@media (max-width: 767px) {
+  .cw-page-hero {
+    padding: 108px 0 44px;
+  }
+}
+
+.cw-page-hero::before {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 14% 18%, rgba(255, 255, 255, 0.35), transparent 42%),
+    radial-gradient(ellipse at 88% 82%, rgba(5, 5, 5, 0.1), transparent 42%);
+  content: "";
+  pointer-events: none;
+}
+
+.cw-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+  color: #777777;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.cw-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #777777;
+}
+
+.cw-breadcrumb a:hover {
+  color: var(--accent-green);
+}
+
+.cw-breadcrumb > span:last-child {
+  color: #050505;
+  font-weight: 700;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFFFFF;
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #050505;
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,104 @@
+/* Design tokens for the Emrald Technologies website */
+:root {
+  --obsidian: #050505;
+  --graphite: #171717;
+  --silver: #777777;
+  --platinum: #D9D9D9;
+  --pure-white: #FFFFFF;
+
+  --bg-primary: var(--pure-white);
+  --bg-secondary: var(--pure-white);
+  --bg-tertiary: var(--pure-white);
+  --bg-card: var(--pure-white);
+  --bg-card-hover: var(--pure-white);
+  --bg-glass: rgba(255, 255, 255, 0.96);
+
+  --foreground: var(--obsidian);
+  --foreground-heading: #050505;
+  --muted: var(--obsidian);
+  --muted-dark: var(--obsidian);
+
+  --border-color: var(--platinum);
+  --border-color-warm: var(--platinum);
+  --border-color-hover: rgba(119, 119, 119, 0.35);
+  --border-glow: rgba(119, 119, 119, 0.35);
+
+  --accent-green: #008260;
+  --accent-green-dark: #00523F;
+  --accent-green-bright: #1DECB4;
+  --accent-green-soft: rgba(0, 130, 96, 0.12);
+  --accent-cyan: var(--graphite);
+  --accent-teal: var(--graphite);
+  --accent-purple: var(--graphite);
+  --accent-gradient: linear-gradient(115deg, var(--graphite) 0%, var(--obsidian) 100%);
+  --accent-gradient-hover: linear-gradient(115deg, var(--graphite) 0%, var(--obsidian) 100%);
+  --accent-gradient-text: linear-gradient(135deg, var(--graphite) 0%, var(--obsidian) 100%);
+  --hero-gradient: linear-gradient(132deg, var(--pure-white) 0%, var(--pure-white) 100%);
+  --accent-glow: rgba(0, 130, 96, 0.12);
+
+  /* Status & Accents */
+  --success: #777777;
+  --warning: #777777;
+  --danger: #777777;
+
+  /* Radii Scale */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Systematic Spacing Scale */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 2.5rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+  --spacing-24: 6rem;
+
+  /* Layout Dimensions & Heights */
+  --container-max-width: 1200px;
+  --navbar-height-desktop: 108px;
+  --navbar-height-scrolled: 72px;
+  --section-spacing-desktop: clamp(4.25rem, 7vw, 6.75rem);
+  --section-spacing-mobile: clamp(3rem, 5vw, 4.25rem);
+
+  /* Typography */
+  --font-family-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-family-display: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-family-serif: Georgia, "Times New Roman", serif;
+
+  --font-display: clamp(2.4rem, 5vw, 4.2rem);
+  --font-h1: clamp(2.1rem, 4vw, 3.35rem);
+  --font-h2: clamp(1.85rem, 3.4vw, 2.85rem);
+  --font-h3: clamp(1.2rem, 1.5vw, 1.55rem);
+  --font-body-large: clamp(1.03rem, 1.4vw, 1.2rem);
+  --font-body: 1rem;
+  --font-small: 0.875rem;
+  --font-eyebrow: 0.78rem;
+
+  /* Line Heights & Letter Spacings */
+  --lh-tight: 1.12;
+  --lh-heading: 1.2;
+  --lh-body: 1.65;
+
+  --ls-tight: -0.045em;
+  --ls-heading: -0.03em;
+  --ls-eyebrow: 0.14em;
+
+  /* Transitions & Shadows */
+  --transition-fast: 160ms ease;
+  --transition-normal: 220ms ease;
+  --transition-smooth: 350ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow-card: 0 12px 30px rgba(119, 119, 119, 0.055);
+  --shadow-card-hover: 0 20px 40px rgba(5, 5, 5, 0.1);
+  --shadow-glow: 0 10px 24px rgba(119, 119, 119, 0.2);
+  --shadow-glow-lg: 0 13px 28px rgba(119, 119, 119, 0.28);
+}
