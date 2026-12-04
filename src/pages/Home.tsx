@@ -360,13 +360,10 @@ export const Home: React.FC = () => {
             <p className="cw-eyebrow">Who We Are</p>
             <h2 id="about-heading">We Build Systems That <span>Generate Revenue</span> — Not Just Websites</h2>
             <p>
-              CircuitWave is India&apos;s AI-first business growth agency. We don&apos;t build generic websites or run
-              cookie-cutter ad campaigns. Every project we take on is engineered with one goal: <strong>more leads,
-              more revenue, less manual work.</strong>
-            </p>
-            <p>
-              From AI-powered WhatsApp bots to full ERP systems to Google Ads campaigns — we handle your entire digital
-              operation under one roof, so you get a unified strategy instead of 4 disconnected vendors.
+              Emrald Technologies helps businesses build, automate, and scale through powerful digital experiences,
+              AI-driven solutions. From websites and apps to WhatsApp automation, Voice agent, Digital marketing, and
+              custom software, we deliver end-to-end technology solutions designed to improve efficiency, strengthen
+              customer engagement and accelerate business growth.
             </p>
             <div className="cw-about-actions">
               <Link className="cw-button cw-button-primary" to="/team">
