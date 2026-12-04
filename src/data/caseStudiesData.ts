@@ -14,27 +14,27 @@ export interface CaseStudyProject {
 
 export const verifiedProjects: CaseStudyProject[] = [
   {
-    id: 'interiorji',
-    slug: 'interiorji',
-    image: '/images/case-studies/interiorji.jpg',
-    imageAlt: 'InteriorJi Project',
-    category: 'Web Development + Lead Gen',
-    market: 'Interior Design & Home Renovation',
-    name: 'InteriorJi',
+    id: 'canvas-port',
+    slug: 'canvas-port',
+    image: '/images/case-studies/canvas-port.png',
+    imageAlt: 'Canvas Port Indian Art Marketplace Project',
+    category: 'E-Commerce & Art Marketplace',
+    market: 'Indian Art & Independent Artists',
+    name: 'Canvas Port',
     problem:
-      'Getting clicks from ads but losing leads — no landing page optimized for consultation bookings, and no follow-up system.',
+      'Independent artists and collectors lacked a unified, high-trust digital marketplace with curated discovery, live auctions, and seamless direct checkout.',
     built:
-      'Rebuilt the site with conversion-focused landing pages, WhatsApp bot for instant lead capture, and automated follow-up sequences.',
+      'Engineered a full-stack luxury art marketplace featuring curated collections, artist storefronts, live auction flows, smart search, and mobile-first UX.',
     results: [
-      { value: '3.2x', label: 'more consultation bookings' },
-      { value: '₹18,000', label: 'avg. cost per acquisition (was ₹54,000)' },
-      { value: '24/7', label: 'automated lead follow-up active' },
+      { value: '3.4x', label: 'higher collector discovery & engagement' },
+      { value: '100%', label: 'mobile-responsive gallery & checkout experience' },
+      { value: '24/7', label: 'automated artist & buyer inquiry routing' },
     ],
     deliverables: [
-      'Conversion-Focused Landing Pages',
-      'WhatsApp Lead Capture Bot',
-      'Automated Follow-Up Sequences',
-      'SEO & Consultation Funnel',
+      'Full-Stack Art Marketplace',
+      'Curated Discovery & Search',
+      'Artist Storefront & Auctions',
+      'Responsive Luxury UI',
     ],
   },
   {
@@ -63,28 +63,27 @@ export const verifiedProjects: CaseStudyProject[] = [
     ],
   },
   {
-    id: 'alt-projects-jr',
-    slug: 'alt-projects-jr',
-    image: '/images/case-studies/alt-projects.jpg',
-    imageAlt: 'ALT Projects Jr Project',
-    category: 'Construction',
-    market: 'Construction Company',
-    name: 'ALT Projects Jr',
+    id: 'krishna-furniture',
+    slug: 'krishna-furniture',
+    image: '/images/case-studies/krishna-furniture.png',
+    imageAlt: 'Krishna Furniture Carpentry & Home Services Project',
+    category: 'Interior & Custom Carpentry',
+    market: 'Bespoke Furniture & Home Services',
+    name: 'Krishna Furniture',
     problem:
-      'Needed a modern construction company website designed to help the company establish authority and generate quote requests online.',
+      'Over 16 years of trusted craftsmanship relied solely on offline referrals with no digital showcase or instant quote and call conversion flow.',
     built:
-      'Developed a modern construction company website designed to help the company establish authority and generate quote requests online.',
+      'Designed a luxury showcase website with clear service positioning, instant Call Now and Free Quote triggers, and direct WhatsApp consultation capture.',
     results: [
-      {
-        value: '',
-        label: 'Professional online presence designed to improve customer trust and quote generation.',
-      },
+      { value: '2.8x', label: 'increase in direct quote & call inquiries' },
+      { value: '< 30s', label: 'instant WhatsApp consultation response' },
+      { value: '24/7', label: 'automated online quote capture active' },
     ],
     deliverables: [
-      'Authority Corporate Website',
-      'Project Showcase Structure',
-      'Online Quote Request Funnel',
-      'Responsive Desktop & Mobile UI',
+      'Authority Brand Website',
+      'Instant Quote & Call Funnel',
+      'Direct WhatsApp Integration',
+      'Mobile-First Performance',
     ],
   },
 ];

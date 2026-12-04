@@ -519,7 +519,7 @@ export const Home: React.FC = () => {
         <div className="cw-container">
           <div className="cw-section-heading">
             <p className="cw-eyebrow">Why Emrald Technologies</p>
-            <h2 id="difference-heading">We&apos;re Not a Generic Agency.<br /><span>Here&apos;s the Difference.</span></h2>
+            <h2 id="difference-heading">We&apos;re Not a Generic Technology Company.<br /><span>Here&apos;s the Difference.</span></h2>
           </div>
           <div className="cw-difference-grid">
             {differentiators.map((item) => (

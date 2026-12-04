@@ -102,7 +102,7 @@ export const Team: React.FC = () => {
           >
             <div style={{ position: 'relative', aspectRatio: '4 / 4.1', background: '#070b0a', overflow: 'hidden' }}>
               <img
-                src="/images/team/leadership-portrait.png"
+                src="/images/team/leadership-portrait.jpg"
                 alt="Founder and CEO of Emrald Technologies"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
                 loading="lazy"
