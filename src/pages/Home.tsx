@@ -313,20 +313,33 @@ export const Home: React.FC = () => {
         </a>
       </section>
 
-      <section className="cw-tech-strip" aria-labelledby="cw-tech-heading">
+      <section className="cw-tech-strip" aria-label="Technology brands">
         <div className="cw-container">
-          <h2 id="cw-tech-heading" className="cw-tech-heading">
-            WE DON&apos;T FOLLOW THE FUTURE. <span>WE BUILD IT.</span>
-          </h2>
-          <ul className="cw-tech-pillars" aria-label="Our technology principles">
-            <li>✦ Digital Excellence</li>
-            <li>✦ AI &amp; Automation</li>
-            <li>✦ Scalable Solutions</li>
-          </ul>
-          <Marquee className="cw-tech-marquee" aria-label="Technology logos">
-            {techLogos.map((logo) => (
+          <Marquee className="cw-tech-marquee" aria-label="First row of technology brands" speed={30} gap={24}>
+            {techLogos.slice(0, 7).map((logo) => (
               <span
-                className={`cw-tech-logo${logo.wordmark ? ' cw-tech-logo-wordmark' : ''}`}
+                className={`cw-tech-pill${logo.wordmark ? ' cw-tech-pill-wordmark' : ''}`}
+                key={logo.label}
+              >
+                <img
+                  src={logo.src}
+                  alt={logo.wordmark ? `${logo.label} logo` : ''}
+                  decoding="async"
+                />
+                {!logo.wordmark && <span>{logo.label}</span>}
+              </span>
+            ))}
+          </Marquee>
+          <Marquee
+            className="cw-tech-marquee cw-tech-marquee-second"
+            aria-label="Second row of technology brands"
+            speed={30}
+            gap={24}
+            reverse
+          >
+            {techLogos.slice(7).map((logo) => (
+              <span
+                className={`cw-tech-pill${logo.wordmark ? ' cw-tech-pill-wordmark' : ''}`}
                 key={logo.label}
               >
                 <img

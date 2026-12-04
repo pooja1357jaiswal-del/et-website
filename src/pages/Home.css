@@ -448,40 +448,17 @@
 }
 
 .cw-tech-strip {
-  padding: 44px 0 40px;
+  padding: 30px 0 32px;
   border-bottom: 1px solid #D9D9D9;
   background: #FFFFFF;
 }
 
-.cw-tech-heading {
-  margin: 0;
-  color: #050505;
-  font-size: clamp(1.35rem, 2.3vw, 1.9rem);
-  font-weight: 750;
-  letter-spacing: -.035em;
-  text-align: center;
-}
-
-.cw-tech-heading span {
-  color: var(--cw-green);
-}
-
-.cw-tech-pillars {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 12px clamp(18px, 3vw, 38px);
-  margin: 14px 0 28px;
-  padding: 0;
-  color: #050505;
-  font-size: .9rem;
-  font-weight: 550;
-  list-style: none;
-}
-
 .cw-tech-marquee {
   width: 100%;
+}
+
+.cw-tech-marquee-second {
+  margin-top: 14px;
 }
 
 .cw-marquee-track {
@@ -497,53 +474,63 @@
   align-items: center;
 }
 
-.cw-tech-logo {
+.cw-tech-pill {
   display: inline-flex;
-  min-height: 38px;
+  min-height: 48px;
   flex: 0 0 auto;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
+  padding: 0 18px;
+  border: 1px solid #E7E7E7;
+  border-radius: 999px;
+  background: #FFFFFF;
   color: #050505;
-  font-size: 1rem;
-  font-weight: 650;
+  box-shadow: 0 2px 4px rgb(5 5 5 / 10%);
+  font-size: .95rem;
+  font-weight: 600;
   white-space: nowrap;
 }
 
-.cw-tech-logo img {
+.cw-tech-pill img {
   display: block;
-  width: auto;
-  max-width: 160px;
-  height: 30px;
-  max-height: 34px;
+  width: 22px;
+  height: 22px;
   object-fit: contain;
 }
 
-.cw-tech-logo-wordmark img {
-  max-width: 170px;
+.cw-tech-pill-wordmark img {
+  width: auto;
+  max-width: 96px;
   height: auto;
-  max-height: 30px;
+  max-height: 22px;
 }
 
 @media (max-width: 600px) {
   .cw-tech-strip {
-    padding: 36px 0 32px;
+    padding: 24px 0 26px;
   }
 
-  .cw-tech-pillars {
-    gap: 8px 18px;
-    margin-bottom: 22px;
-    font-size: .82rem;
+  .cw-tech-marquee-second {
+    margin-top: 10px;
   }
 
-  .cw-tech-logo {
-    min-height: 34px;
+  .cw-tech-pill {
+    min-height: 42px;
     gap: 8px;
-    font-size: .92rem;
+    padding: 0 15px;
+    font-size: .88rem;
   }
 
-  .cw-tech-logo img {
-    height: 27px;
-    max-height: 30px;
+  .cw-tech-pill img {
+    width: 19px;
+    height: 19px;
+  }
+
+  .cw-tech-pill-wordmark img {
+    width: auto;
+    max-width: 86px;
+    height: auto;
+    max-height: 20px;
   }
 }
 

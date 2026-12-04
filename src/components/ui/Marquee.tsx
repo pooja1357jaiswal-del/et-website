@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useLayoutEffect, useRef, useState } from 'react';
 import {
   motion,
   useAnimationFrame,
@@ -36,19 +36,32 @@ export const Marquee: React.FC<MarqueeProps> = ({
   const [ready, setReady] = useState(false);
   const copyRef = useRef<HTMLDivElement>(null);
   const spanRef = useRef(0);
+  const measuredRef = useRef(false);
   const x = useMotionValue(0);
   const direction = reverse ? 1 : -1;
   const copies = Math.max(2, Math.round(repeat));
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const node = copyRef.current;
     if (!node) return;
 
     const measure = () => {
       const width = node.scrollWidth + gap;
       if (!width) return;
+
+      const previousWidth = spanRef.current;
+      if (measuredRef.current && previousWidth !== width) {
+        const previousOffset = x.get();
+        const progress = reverse
+          ? (((previousOffset + previousWidth) % previousWidth) + previousWidth) % previousWidth / previousWidth
+          : (((-previousOffset) % previousWidth) + previousWidth) % previousWidth / previousWidth;
+        x.set(reverse ? -width + progress * width : -progress * width);
+      } else if (!measuredRef.current) {
+        x.set(reverse ? -width : 0);
+        measuredRef.current = true;
+      }
+
       spanRef.current = width;
-      x.set(reverse ? -width : 0);
       setReady(true);
     };
 
@@ -56,7 +69,7 @@ export const Marquee: React.FC<MarqueeProps> = ({
     const observer = new ResizeObserver(measure);
     observer.observe(node);
     return () => observer.disconnect();
-  }, [children, gap, reverse, x]);
+  }, [gap, reverse, x]);
 
   useAnimationFrame((_, delta) => {
     const span = spanRef.current;
