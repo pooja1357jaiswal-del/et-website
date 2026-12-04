@@ -5,9 +5,9 @@ import { Accordion } from '../ui/Accordion';
 
 const defaultFaqs = [
   {
-    question: 'How is CircuitWave different from traditional web agencies?',
+    question: 'How is Emrald Technologies different from traditional web agencies?',
     answer:
-      'Traditional agencies build static sites and walk away. CircuitWave handles AI automation, CRM/ERP systems, high-converting websites, and digital marketing under one roof so your lead capture and follow-up work together seamlessly.',
+      'Traditional agencies build static sites and walk away. Emrald Technologies handles AI automation, CRM/ERP systems, high-converting websites, and digital marketing under one roof so your lead capture and follow-up work together seamlessly.',
   },
   {
     question: 'What is the typical timeframe for a project build?',
@@ -38,7 +38,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ customFaqs, warmBackgrou
         eyebrow="Clear Answers"
         title="Frequently Asked"
         gradientTitle="Questions"
-        description="Everything you need to know about working with CircuitWave on your AI, CRM, Web, and Marketing systems."
+        description="Everything you need to know about working with Emrald Technologies on your AI, CRM, Web, and Marketing systems."
       />
       <Accordion items={customFaqs || defaultFaqs} />
     </Section>

@@ -33,11 +33,11 @@ export const Blog: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Expert Insights & Growth Guides | CircuitWave Blog"
+        title="Expert Insights & Growth Guides | Emrald Technologies Blog"
         description="Practical guides for Indian businesses on speed-to-lead, WhatsApp chatbots, custom ERP systems, website pricing, and performance marketing."
         path="/blog"
       />
-      <section className="cw-page-hero">
+      <section className="cw-page-hero" style={{ backgroundImage: "url('/images/blog/editorial-tech.jpg')" }}>
         <Container style={{ position: 'relative', zIndex: 1 }}>
           <nav className="cw-breadcrumb" aria-label="Breadcrumb">
             <Link to="/"><HomeIcon size={15} aria-hidden="true" />Home</Link>
@@ -50,7 +50,7 @@ export const Blog: React.FC = () => {
             <h1 className="font-display" style={{ marginBottom: 18 }}>
               Playbooks on <span style={{ color: '#050505' }}>AI Automation, CRM &amp; Growth</span>
             </h1>
-            <p className="font-body-large" style={{ color: '#777777', maxWidth: '730px' }}>
+            <p className="font-body-large" style={{ color: '#050505', maxWidth: '730px' }}>
               Practical guides for Indian businesses on speed-to-lead, WhatsApp chatbots, custom ERP systems,
               website pricing, and performance marketing.
             </p>
@@ -65,7 +65,7 @@ export const Blog: React.FC = () => {
             <Search
               size={18}
               aria-hidden="true"
-              style={{ position: 'absolute', left: 16, top: '50%', transform: 'translateY(-50%)', color: '#777777' }}
+              style={{ position: 'absolute', left: 16, top: '50%', transform: 'translateY(-50%)', color: '#050505' }}
             />
             <input
               type="search"
@@ -117,7 +117,7 @@ export const Blog: React.FC = () => {
         {filteredPosts.length === 0 ? (
           <div className="cw-surface-card" style={{ padding: '42px 24px', textAlign: 'center' }}>
             <h2 style={{ fontSize: '1.25rem', color: '#050505', marginBottom: 8 }}>No matching articles found</h2>
-            <p style={{ color: '#777777', marginBottom: 18 }}>
+            <p style={{ color: '#050505', marginBottom: 18 }}>
               Try clearing your search or selecting &ldquo;All&rdquo; categories.
             </p>
             <button
@@ -148,21 +148,39 @@ export const Blog: React.FC = () => {
               gap: '22px',
             }}
           >
-            {filteredPosts.map((post) => (
+            {filteredPosts.map((post, idx) => {
+              const coverMap = [
+                '/images/blog/editorial-tech.jpg',
+                '/images/services/ai-systems.jpg',
+                '/images/services/web-engineering.jpg',
+                '/images/about/about-studio.jpg',
+              ];
+              const coverSrc = coverMap[idx % coverMap.length];
+              return (
               <article
                 key={post.id}
                 className="cw-surface-card"
                 style={{
-                  padding: '26px',
+                  padding: '0',
+                  overflow: 'hidden',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',
                 }}
               >
                 <div>
+                  <div style={{ aspectRatio: '16 / 9', overflow: 'hidden', borderBottom: '1px solid #EAEAEA' }}>
+                    <img
+                      src={coverSrc}
+                      alt={post.title}
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                      loading="lazy"
+                    />
+                  </div>
+                  <div style={{ padding: '22px 24px 0' }}>
                   <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginBottom: 14 }}>
                     <Badge variant="green">{post.category}</Badge>
-                    <span style={{ fontSize: '0.8rem', color: '#777777', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                    <span style={{ fontSize: '0.8rem', color: '#050505', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                       <Clock size={13} aria-hidden="true" /> {post.readTime}
                     </span>
                   </div>
@@ -173,13 +191,15 @@ export const Blog: React.FC = () => {
                     </Link>
                   </h2>
 
-                  <p style={{ color: '#777777', fontSize: '0.94rem', lineHeight: 1.65, marginBottom: 18 }}>
+                  <p style={{ color: '#050505', fontSize: '0.94rem', lineHeight: 1.65, marginBottom: 18 }}>
                     {post.excerpt}
                   </p>
+                  </div>
                 </div>
 
                 <div
                   style={{
+                    margin: '0 24px 22px',
                     paddingTop: 14,
                     borderTop: '1px solid #D9D9D9',
                     display: 'flex',
@@ -189,13 +209,13 @@ export const Blog: React.FC = () => {
                     gap: 10,
                   }}
                 >
-                  <span style={{ fontSize: '0.8rem', color: '#777777', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                  <span style={{ fontSize: '0.8rem', color: '#050505', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                     <Calendar size={13} aria-hidden="true" /> {post.date}
                   </span>
                   <Link
                     to={`/blog/${post.slug}`}
                     style={{
-                      color: '#050505',
+                      color: '#008f5b',
                       fontWeight: 750,
                       fontSize: '0.9rem',
                       display: 'inline-flex',
@@ -207,7 +227,8 @@ export const Blog: React.FC = () => {
                   </Link>
                 </div>
               </article>
-            ))}
+              );
+            })}
           </div>
         )}
       </Section>

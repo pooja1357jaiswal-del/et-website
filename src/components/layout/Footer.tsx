@@ -85,10 +85,10 @@ export const Footer: React.FC = () => {
       <footer className="cw-site-footer">
         <Container>
           <div className="cw-site-footer-main">
-            <Link className="cw-site-footer-logo" to="/" aria-label="EMRALD TECHNOLOGIES home">
+            <Link className="cw-site-footer-logo" to="/" aria-label="Emrald Technologies home">
               <img
                 src={SITE_CONFIG.logoUrl}
-                alt="EMRALD TECHNOLOGIES official logo"
+                alt="Emrald Technologies official logo"
                 width="212"
                 height="212"
               />

@@ -32,6 +32,7 @@ export const ProcessSection: React.FC = () => {
         {steps.map((item, idx) => (
           <motion.div
             key={idx}
+            className="cw-spotlight-card"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

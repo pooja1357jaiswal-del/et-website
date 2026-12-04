@@ -11,7 +11,7 @@ export const BeforeAfterCard: React.FC<BeforeAfterCardProps> = ({ beforeText, af
     <div
       style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))',
         gap: '1.25rem',
         margin: '2rem 0 0',
       }}
@@ -21,9 +21,9 @@ export const BeforeAfterCard: React.FC<BeforeAfterCardProps> = ({ beforeText, af
         style={{
           padding: '1.75rem',
           borderRadius: '20px',
-          backgroundColor: '#FFFFFF',
-          border: '1px solid #D9D9D9',
-          boxShadow: '0 8px 22px rgba(119, 119, 119, 0.04)',
+          backgroundColor: '#fafafa',
+          border: '1px solid #e5e7eb',
+          boxShadow: '0 8px 22px rgba(5, 5, 5, 0.04)',
         }}
       >
         <div
@@ -31,7 +31,7 @@ export const BeforeAfterCard: React.FC<BeforeAfterCardProps> = ({ beforeText, af
             display: 'flex',
             alignItems: 'center',
             gap: '0.6rem',
-            color: '#050505',
+            color: '#6b7280',
             fontWeight: 800,
             fontSize: '0.84rem',
             marginBottom: '0.85rem',
@@ -40,9 +40,9 @@ export const BeforeAfterCard: React.FC<BeforeAfterCardProps> = ({ beforeText, af
           }}
         >
           <XCircle size={18} aria-hidden="true" />
-          Before CircuitWave
+          Before Emrald Technologies
         </div>
-        <p style={{ color: '#777777', fontSize: '0.96rem', lineHeight: 1.65, margin: 0 }}>
+        <p style={{ color: '#4b5563', fontSize: '0.96rem', lineHeight: 1.65, margin: 0 }}>
           {beforeText}
         </p>
       </div>
@@ -52,9 +52,9 @@ export const BeforeAfterCard: React.FC<BeforeAfterCardProps> = ({ beforeText, af
         style={{
           padding: '1.75rem',
           borderRadius: '20px',
-          backgroundColor: '#ffffff',
-          border: '1px solid #D9D9D9',
-          boxShadow: '0 14px 30px rgba(119, 119, 119, 0.09)',
+          backgroundColor: '#050505',
+          border: '1px solid rgba(69, 235, 156, 0.35)',
+          boxShadow: '0 14px 32px rgba(0, 143, 91, 0.14)',
         }}
       >
         <div
@@ -62,7 +62,7 @@ export const BeforeAfterCard: React.FC<BeforeAfterCardProps> = ({ beforeText, af
             display: 'flex',
             alignItems: 'center',
             gap: '0.6rem',
-            color: '#777777',
+            color: '#45eb9c',
             fontWeight: 800,
             fontSize: '0.84rem',
             marginBottom: '0.85rem',
@@ -70,10 +70,10 @@ export const BeforeAfterCard: React.FC<BeforeAfterCardProps> = ({ beforeText, af
             letterSpacing: '0.08em',
           }}
         >
-          <CheckCircle2 size={18} color="#777777" aria-hidden="true" />
-          After CircuitWave
+          <CheckCircle2 size={18} color="#45eb9c" aria-hidden="true" />
+          After Emrald Technologies
         </div>
-        <p style={{ color: '#050505', fontSize: '0.96rem', lineHeight: 1.65, fontWeight: 550, margin: 0 }}>
+        <p style={{ color: '#f3f4f6', fontSize: '0.96rem', lineHeight: 1.65, fontWeight: 550, margin: 0 }}>
           {afterText}
         </p>
       </div>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://circuitwave.in/sitemap.xml
+Sitemap: https://emraldtechnologies.vercel.app/sitemap.xml

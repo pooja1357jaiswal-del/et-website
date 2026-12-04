@@ -1,12 +1,10 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   ArrowUpRight,
-  Bot,
   Check,
   CheckCircle2,
-  ChevronDown,
   Clock3,
   Database,
   MessageCircle,
@@ -19,8 +17,14 @@ import {
 } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { verifiedProjects } from '../data/caseStudiesData';
+import { AboutEcosystem } from '../components/sections/AboutEcosystem';
+import { PremiumServicesShowcase } from '../components/sections/PremiumServicesShowcase';
 import { MediaWithFallback } from '../components/ui/MediaWithFallback';
 import { Marquee } from '../components/ui/Marquee';
+import { SplineSceneBasic } from '../components/ui/demo';
+import { LiquidButton } from '../components/ui/liquid-glass-button';
+import { AnimatedCounter } from '../components/ui/AnimatedCounter';
+import { TrustGuarantees } from '../components/sections/TrustGuarantees';
 import { SEO } from '../components/seo/SEO';
 import './Home.css';
 
@@ -33,7 +37,7 @@ const headlines = [
 
 const proofSlides = [
   '50+ Projects Delivered',
-  "India's Top Automation Agency",
+  "India's Top Technology Company",
   'WhatsApp + AI Bots Live in 7 Days',
   'Avg. 40% Cost Reduction for Clients',
 ];
@@ -54,33 +58,6 @@ const techLogos: { src: string; label: string; wordmark?: boolean }[] = [
   { src: '/technology/aws.webp', label: 'Powered by AWS', wordmark: true },
 ];
 
-const coreServices = [
-  {
-    title: 'AI Automation',
-    description: 'We build bots that handle lead qualification, follow-ups, invoicing, and reporting 24/7',
-    icon: <Bot />,
-    to: '/services/ai-automation',
-  },
-  {
-    title: 'CRM / ERP Systems',
-    description: 'Custom pipelines, inventory tracking, automated reporting — built for your business',
-    icon: <Database />,
-    to: '/services/crm-erp',
-  },
-  {
-    title: 'Website & App Development',
-    description: 'High-converting, fast-loading websites that rank on Google and generate real leads',
-    icon: <Monitor />,
-    to: '/services/web-development',
-  },
-  {
-    title: 'Digital Marketing',
-    description: 'SEO, Google Ads & Meta Ads that bring qualified traffic ready to buy',
-    icon: <TrendingUp />,
-    to: '/services/digital-marketing',
-  },
-];
-
 const serviceDetails = [
   {
     eyebrow: 'Automate & Scale',
@@ -90,6 +67,8 @@ const serviceDetails = [
     link: 'Explore AI Automation',
     to: '/services/ai-automation',
     icon: <Workflow />,
+    image: '/images/services/ai-systems.jpg',
+    imageAlt: 'AI Automation Infrastructure by Emrald Technologies',
   },
   {
     eyebrow: 'Track & Manage',
@@ -99,6 +78,8 @@ const serviceDetails = [
     link: 'Explore CRM / ERP',
     to: '/services/crm-erp',
     icon: <Database />,
+    image: '/images/about/about-studio.jpg',
+    imageAlt: 'Custom CRM and ERP Engineering by Emrald Technologies',
   },
   {
     eyebrow: 'Build & Convert',
@@ -108,6 +89,8 @@ const serviceDetails = [
     link: 'Explore Web Development',
     to: '/services/web-development',
     icon: <Monitor />,
+    image: '/images/services/web-engineering.jpg',
+    imageAlt: 'High-Converting Website & App Engineering by Emrald Technologies',
   },
   {
     eyebrow: 'Rank & Grow',
@@ -117,13 +100,15 @@ const serviceDetails = [
     link: 'Explore Digital Marketing',
     to: '/services/digital-marketing',
     icon: <TrendingUp />,
+    image: '/images/contact/consultation.jpg',
+    imageAlt: 'Revenue-Focused Digital Marketing by Emrald Technologies',
   },
 ];
 
 const differentiators = [
   {
     number: '01',
-    title: 'Speed That Beats Any Agency',
+    title: 'Speed That Beats Any Company',
     description: 'AI chatbots live in 7 days. Landing pages in 48 hours. CRM deployments in 2–3 weeks. We move fast because slow delivery costs you leads.',
     stats: [
       ['7 Days', 'Average bot deployment'],
@@ -134,7 +119,7 @@ const differentiators = [
   {
     number: '02',
     title: 'Full-Stack, All Under One Roof',
-    description: 'No juggling 4 different vendors. CircuitWave handles AI, CRM, website, and marketing — one team, one strategy, zero gaps. Your left hand always knows what the right hand is doing.',
+    description: 'No juggling 4 different vendors. Emrald Technologies handles AI, CRM, website, and marketing — one team, one strategy, zero gaps. Your left hand always knows what the right hand is doing.',
     stats: [
       ['4 Services', 'One unified strategy'],
       ['1 Point', 'Of contact for everything'],
@@ -159,7 +144,7 @@ const testimonials = [
     name: 'Rajat Gupta',
     role: 'Director, Panoramic Exports',
     industry: 'Fashion Manufacturing & B2B Export',
-    quote: 'CircuitWave built our export website in 3 weeks. Within 60 days we were getting 4× more buyer inquiries from the US and Middle East. The SEO work alone paid for the entire project.',
+    quote: 'Emrald Technologies built our export website in 3 weeks. Within 60 days we were getting 4× more buyer inquiries from the US and Middle East. The SEO work alone paid for the entire project.',
   },
   {
     initials: 'KS',
@@ -180,7 +165,7 @@ const testimonials = [
     name: 'Dr. Priya Mehta',
     role: 'Founder, SmileCare Dental',
     industry: 'Healthcare — Multi-branch Dental Clinic',
-    quote: "Our missed appointment rate dropped from 28% to 8% after CircuitWave set up the WhatsApp reminder system. That's lakhs of rupees recovered per year at 4 branches.",
+    quote: "Our missed appointment rate dropped from 28% to 8% after Emrald Technologies set up the WhatsApp reminder system. That's lakhs of rupees recovered per year at 4 branches.",
   },
   {
     initials: 'SB',
@@ -194,7 +179,7 @@ const testimonials = [
     name: 'Nikhil Oberoi',
     role: 'Head of Marketing, Skyline Realty',
     industry: 'Real Estate Development',
-    quote: 'Most agencies overpromise and underdeliver. CircuitWave gave us a realistic roadmap, delivered on time, and our real estate leads are now ₹2,100 per qualified lead vs ₹10,000 before.',
+    quote: 'Most agencies overpromise and underdeliver. Emrald Technologies gave us a realistic roadmap, delivered on time, and our real estate leads are now ₹2,100 per qualified lead vs ₹10,000 before.',
   },
 ];
 
@@ -212,7 +197,14 @@ const ArrowLink: React.FC<{
 export const Home: React.FC = () => {
   const [headlineIndex, setHeadlineIndex] = useState(0);
   const [proofIndex, setProofIndex] = useState(0);
-  const [videoFailed, setVideoFailed] = useState(false);
+  const aboutSectionRef = useRef<HTMLElement>(null);
+  const [selectedProblems, setSelectedProblems] = useState<number[]>([]);
+
+  const toggleProblem = (index: number) => {
+    setSelectedProblems((prev) =>
+      prev.includes(index) ? prev.filter((i) => i !== index) : [...prev, index],
+    );
+  };
 
   useEffect(() => {
     const prefersReducedMotion =
@@ -234,18 +226,45 @@ export const Home: React.FC = () => {
     };
   }, []);
 
+  useEffect(() => {
+    const section = aboutSectionRef.current;
+    if (!section) return undefined;
+
+    if (
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+      typeof IntersectionObserver === 'undefined'
+    ) {
+      section.classList.add('cw-about-visible');
+      return undefined;
+    }
+
+    section.classList.add('cw-about-reveal-pending');
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      section.classList.remove('cw-about-reveal-pending');
+      section.classList.add('cw-about-visible');
+      observer.disconnect();
+    }, { threshold: 0.14 });
+
+    observer.observe(section);
+    return () => {
+      observer.disconnect();
+      section.classList.remove('cw-about-reveal-pending');
+    };
+  }, []);
+
   return (
     <div className="cw-home">
       <SEO
-        title="AI Automation & Web Development Agency India | EMRALD TECHNOLOGIES"
-        description="EMRALD TECHNOLOGIES builds AI automations, custom CRM / ERP systems, high-converting websites, and digital marketing campaigns for Indian businesses."
+        title="AI Automation & Web Development Company India | Emrald Technologies"
+        description="Emrald Technologies builds AI automations, custom CRM / ERP systems, high-converting websites, and digital marketing campaigns for Indian businesses."
         path="/"
         structuredData={{
           '@context': 'https://schema.org',
           '@type': 'Organization',
           name: SITE_CONFIG.legalName,
           alternateName: SITE_CONFIG.brandName,
-          url: 'https://circuitwave.in',
+          url: 'https://emraldtechnologies.vercel.app',
           logo: SITE_CONFIG.logoUrl,
           email: SITE_CONFIG.email,
           sameAs: SITE_CONFIG.socialLinks.map((s) => s.href),
@@ -254,11 +273,16 @@ export const Home: React.FC = () => {
       <section className="cw-hero" aria-labelledby="hero-heading">
         <div className="cw-hero-glow cw-hero-glow-top" aria-hidden="true" />
         <div className="cw-hero-glow cw-hero-glow-bottom" aria-hidden="true" />
+        <div className="cw-hero-shape cw-hero-shape-left" aria-hidden="true" />
+        <div className="cw-hero-shape cw-hero-shape-top" aria-hidden="true" />
+        <div className="cw-hero-shape cw-hero-shape-right" aria-hidden="true" />
+        <div className="cw-hero-shape cw-hero-shape-bottom-left" aria-hidden="true" />
+        <div className="cw-hero-shape cw-hero-shape-bottom-right" aria-hidden="true" />
         <div className="cw-container cw-hero-content">
           <div className="cw-hero-copy">
             <div className="cw-eyebrow cw-hero-eyebrow">
               <span className="cw-live-dot" />
-              India&apos;s AI-First Business Growth Agency
+              India&apos;s Intelligent Technology &amp; Digital Transformation Company
             </div>
             <h1 id="hero-heading">
               Your Business Should
@@ -274,10 +298,10 @@ export const Home: React.FC = () => {
               and accelerate business growth.
             </p>
             <div className="cw-hero-actions">
-              <a className="cw-button cw-button-primary" href={SITE_CONFIG.strategyCallUrl} target="_blank" rel="noreferrer">
+              <LiquidButton href={SITE_CONFIG.strategyCallUrl} size="xxl">
                 <PhoneCall size={18} aria-hidden="true" />
                 Book Free Strategy Call
-              </a>
+              </LiquidButton>
               <Link className="cw-button cw-button-secondary" to="/case-studies">
                 View Our Work
                 <ArrowRight size={18} aria-hidden="true" />
@@ -294,25 +318,14 @@ export const Home: React.FC = () => {
             </div>
           </div>
         </div>
-        <a className="cw-hero-scroll" href="#who-we-are">
-          Scroll to explore <ChevronDown size={16} aria-hidden="true" />
-        </a>
       </section>
 
-      <section className="cw-trust-strip" aria-label="Verified and trusted on">
-        <span>Verified &amp; Trusted On</span>
-        <a href={SITE_CONFIG.trustpilotUrl} target="_blank" rel="noreferrer">
-          <MediaWithFallback
-            src={SITE_CONFIG.trustpilotLogoUrl}
-            alt="Trustpilot"
-            fallbackLabel="Trustpilot"
-            fallbackVariant="dark-inline"
-          />
-        </a>
-        <span className="cw-trust-divider" />
-        <a className="cw-crunchbase" href={SITE_CONFIG.crunchbaseUrl} target="_blank" rel="noreferrer">
-          <span>cb</span> Crunchbase
-        </a>
+      <section className="cw-hero-message" aria-labelledby="cw-hero-message-heading">
+        <div className="cw-container">
+          <h2 id="cw-hero-message-heading">
+            WE DON&apos;T FOLLOW THE FUTURE. <span>WE BUILD IT.</span>
+          </h2>
+        </div>
       </section>
 
       <section className="cw-tech-strip" aria-label="Technology brands">
@@ -356,99 +369,117 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      <section className="cw-about cw-section" id="who-we-are" aria-labelledby="about-heading">
+      <section
+        ref={aboutSectionRef}
+        className="cw-about cw-section"
+        id="who-we-are"
+        aria-labelledby="about-heading"
+      >
         <div className="cw-container cw-about-grid">
           <div className="cw-about-copy">
             <p className="cw-eyebrow">Who We Are</p>
-            <h2 id="about-heading">We Build Systems That <span>Generate Revenue</span> — Not Just Websites</h2>
+            <h2 id="about-heading">
+              We Build Digital Ecosystems That <span>Empower Businesses To Scale</span>
+            </h2>
             <p>
-              Emrald Technologies helps businesses build, automate, and scale through powerful digital experiences,
-              AI-driven solutions. From websites and apps to WhatsApp automation, Voice agent, Digital marketing, and
-              custom software, we deliver end-to-end technology solutions designed to improve efficiency, strengthen
-              customer engagement and accelerate business growth.
+              Emrald Technologies creates intelligent digital solutions that empower businesses to operate smarter and
+              grow stronger. We combine purposeful technology, seamless digital experiences, and intelligent automation
+              to streamline operations and support sustainable business growth.
+              <br /><br />
+              From high-performance websites and applications to AI-powered workflows, WhatsApp automation, Voice Agents,
+              digital marketing, and custom software, we bring technology together into a connected digital ecosystem
+              designed to enhance efficiency, elevate customer engagement, and drive business growth.
             </p>
             <div className="cw-about-actions">
-              <Link className="cw-button cw-button-primary" to="/team">
+              <LiquidButton to="/team" size="xxl">
                 Meet the Team <ArrowRight size={17} aria-hidden="true" />
-              </Link>
+              </LiquidButton>
               <Link className="cw-text-link" to="/contact">Start a Project</Link>
             </div>
           </div>
           <div className="cw-about-media">
-            <div className="cw-media-orbit" aria-hidden="true" />
-            {videoFailed ? (
-              <div className="cw-about-video cw-about-video-fallback" role="img" aria-label="CircuitWave AI and digital systems overview">
-                <div className="cw-about-fallback-badge">CircuitWave AI Systems</div>
-                <div className="cw-about-fallback-grid">
-                  <span><Bot size={22} /> AI Automation</span>
-                  <span><Database size={22} /> CRM / ERP</span>
-                  <span><Monitor size={22} /> Web &amp; Apps</span>
-                  <span><TrendingUp size={22} /> Growth Ads</span>
-                </div>
-              </div>
-            ) : (
-              <video
-                className="cw-about-video"
-                src={SITE_CONFIG.aboutVideoUrl}
-                aria-label="CircuitWave services animation"
-                autoPlay
-                loop
-                muted
-                playsInline
-                preload="metadata"
-                onError={() => setVideoFailed(true)}
-              />
-            )}
-            <div className="cw-video-caption"><span /> CircuitWave services animation</div>
+            <AboutEcosystem />
           </div>
+        </div>
+        <div style={{ width: 'min(100% - 32px, 1400px)', margin: '52px auto 0' }}>
+          <SplineSceneBasic />
         </div>
       </section>
 
       <section className="cw-problems cw-section" aria-labelledby="problems-heading">
         <div className="cw-container">
-          <div className="cw-section-heading">
+          <div className="cw-section-heading cw-section-heading-light">
             <p className="cw-eyebrow">Does This Sound Like You?</p>
             <h2 id="problems-heading">Most Indian Businesses Are Stuck <span>In the Same Loop</span></h2>
-            <p>If any of these feel familiar, you&apos;re leaving serious money on the table every single month.</p>
+            <p>Tap any challenge below that hits home — if even two sound familiar, you&apos;re leaving serious revenue on the table every month.</p>
           </div>
           <div className="cw-problem-grid">
             {[
-              'Your team wastes hours on manual data entry, follow-ups, and repetitive tasks every day',
-              'Leads come in but never convert — no system to nurture, follow up, or close them',
-              'No CRM or ERP — deals fall through the cracks, inventory is a mess, reports take days',
-              "Your website looks old, loads slow, and customers can't figure out how to contact you",
-              "Competitors are ranking on Google and running ads — you're invisible online",
-              "You've hired freelancers before — late delivery, poor quality, zero accountability",
-            ].map((problem) => (
-              <div className="cw-problem-card" key={problem}>
-                <span className="cw-problem-icon"><X size={17} aria-hidden="true" /></span>
-                <p>{problem}</p>
-              </div>
-            ))}
+              {
+                text: 'Your team wastes hours on manual data entry, follow-ups, and repetitive tasks every day',
+                accent: 'emerald',
+                tag: 'Time Drain',
+              },
+              {
+                text: 'Leads come in but never convert — no system to nurture, follow up, or close them',
+                accent: 'cyan',
+                tag: 'Lost Revenue',
+              },
+              {
+                text: 'No CRM or ERP — deals fall through the cracks, inventory is a mess, reports take days',
+                accent: 'gold',
+                tag: 'Zero Visibility',
+              },
+              {
+                text: "Your website looks old, loads slow, and customers can't figure out how to contact you",
+                accent: 'mint',
+                tag: 'Weak First Impression',
+              },
+              {
+                text: "Competitors are ranking on Google and running ads — you're invisible online",
+                accent: 'teal',
+                tag: 'Missed Demand',
+              },
+              {
+                text: "You've hired freelancers before — late delivery, poor quality, zero accountability",
+                accent: 'coral',
+                tag: 'Vendor Friction',
+              },
+            ].map((problem, index) => {
+              const isSelected = selectedProblems.includes(index);
+              return (
+                <button
+                  type="button"
+                  onClick={() => toggleProblem(index)}
+                  className={`cw-problem-card cw-problem-${problem.accent} ${isSelected ? 'is-selected' : ''}`}
+                  key={problem.text}
+                  aria-pressed={isSelected}
+                >
+                  <div className="cw-problem-top">
+                    <span className="cw-problem-badge">{problem.tag}</span>
+                    <span className="cw-problem-icon">
+                      {isSelected ? <Check size={16} aria-hidden="true" /> : <X size={16} aria-hidden="true" />}
+                    </span>
+                  </div>
+                  <p>{problem.text}</p>
+                </button>
+              );
+            })}
           </div>
+          {selectedProblems.length > 0 && (
+            <div className="cw-problem-banner" role="status">
+              <span>
+                You selected <strong>{selectedProblems.length}</strong> growth bottleneck{selectedProblems.length > 1 ? 's' : ''} — Emrald Technologies fixes all of them under one roof.
+              </span>
+              <LiquidButton href={SITE_CONFIG.strategyCallUrl} size="md">
+                Solve This on a Free Call <ArrowRight size={16} aria-hidden="true" />
+              </LiquidButton>
+            </div>
+          )}
         </div>
       </section>
 
-      <section className="cw-services-overview cw-section" aria-labelledby="services-overview-heading">
-        <div className="cw-container">
-          <div className="cw-section-heading">
-            <p className="cw-eyebrow">Here&apos;s How We Fix It</p>
-            <h2 id="services-overview-heading">One Agency. Four Powerful Services.<br /><span>Guaranteed Results.</span></h2>
-            <p>CircuitWave handles your full digital stack — so you focus on running your business while we grow it.</p>
-          </div>
-          <div className="cw-service-card-grid">
-            {coreServices.map((service, index) => (
-              <Link className="cw-service-card" to={service.to} key={service.title}>
-                <span className="cw-service-card-number">0{index + 1}</span>
-                <span className="cw-icon-tile">{service.icon}</span>
-                <h3>{service.title}</h3>
-                <p>{service.description}</p>
-                <span className="cw-card-link">Learn More <ArrowRight size={16} aria-hidden="true" /></span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PremiumServicesShowcase />
 
       <section className="cw-service-details cw-section" aria-labelledby="service-details-heading">
         <div className="cw-container">
@@ -460,10 +491,16 @@ export const Home: React.FC = () => {
           <div className="cw-service-detail-list">
             {serviceDetails.map((service, index) => (
               <article className={`cw-service-detail ${index % 2 === 1 ? 'cw-detail-reversed' : ''}`} key={service.title}>
-                <div className="cw-detail-visual" aria-hidden="true">
+                <div className="cw-detail-visual">
+                  <img
+                    src={service.image}
+                    alt={service.imageAlt}
+                    className="cw-detail-image"
+                    loading="lazy"
+                  />
+                  <div className="cw-detail-scrim" aria-hidden="true" />
                   <span className="cw-detail-number">0{index + 1}</span>
                   <div className="cw-detail-icon">{service.icon}</div>
-                  <div className="cw-detail-lines"><span /><span /><span /></div>
                 </div>
                 <div className="cw-detail-copy">
                   <p className="cw-eyebrow">{service.eyebrow}</p>
@@ -481,7 +518,7 @@ export const Home: React.FC = () => {
       <section className="cw-differentiators cw-section" aria-labelledby="difference-heading">
         <div className="cw-container">
           <div className="cw-section-heading">
-            <p className="cw-eyebrow">Why CircuitWave</p>
+            <p className="cw-eyebrow">Why Emrald Technologies</p>
             <h2 id="difference-heading">We&apos;re Not a Generic Agency.<br /><span>Here&apos;s the Difference.</span></h2>
           </div>
           <div className="cw-difference-grid">
@@ -596,12 +633,12 @@ export const Home: React.FC = () => {
               <p>Let&apos;s build a fast, beautiful product and automate what matters.</p>
             </div>
             <div className="cw-automation-actions">
-              <Link className="cw-button cw-button-primary" to="/services/ai-automation">
+              <LiquidButton to="/services/ai-automation" size="md">
                 Explore AI Automation <ArrowRight size={17} aria-hidden="true" />
-              </Link>
+              </LiquidButton>
               <a
-                className="cw-button cw-button-secondary"
-                href="https://wa.me/918196918851?text=Hi%2C%20I%27d%20like%20to%20discuss%20an%20AI%20automation%20project"
+                className="cw-button cw-button-demo-black"
+                href={`${SITE_CONFIG.whatsappBase}?text=${encodeURIComponent('Hi, I would like to discuss an AI automation project')}`}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -629,9 +666,9 @@ export const Home: React.FC = () => {
                 <li><CheckCircle2 size={18} aria-hidden="true" />No credit card required</li>
                 <li><CheckCircle2 size={18} aria-hidden="true" />Personalised CSV campaigns</li>
               </ul>
-              <Link className="cw-button cw-button-primary" to="/products/techflow-whatsapp-bulk-sender">
+              <LiquidButton to="/products/techflow-whatsapp-bulk-sender" size="md">
                 Get launch access <ArrowRight size={17} aria-hidden="true" />
-              </Link>
+              </LiquidButton>
             </div>
             <div className="cw-waveflow-art" aria-label="WaveFlow WhatsApp Bulk Sender preview">
               <div className="cw-waveflow-window">
@@ -685,7 +722,7 @@ export const Home: React.FC = () => {
             <p className="cw-eyebrow">Reliable by design</p>
             <h2 id="reliability-heading">Our Reliability...</h2>
             <p>
-              CircuitWave is built on a foundation of trust and technical excellence. We are trusted by hundreds of
+              Emrald Technologies is built on a foundation of trust and technical excellence. We are trusted by hundreds of
               global clients for delivering high-impact projects on time, providing 24/7 maintenance, and offering
               exceptional technical support that ensures your digital infrastructure remains resilient and scalable.
             </p>
@@ -698,7 +735,7 @@ export const Home: React.FC = () => {
               ['148+', 'Support Tickets Resolved'],
             ].map(([value, label]) => (
               <div className="cw-reliability-stat" key={label}>
-                <strong>{value}</strong>
+                <strong><AnimatedCounter value={value} /></strong>
                 <span>{label}</span>
               </div>
             ))}
@@ -706,16 +743,50 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
+      <TrustGuarantees />
+
       <section className="cw-certifications" aria-labelledby="certifications-heading">
         <div className="cw-container">
           <h2 id="certifications-heading">Recognized &amp; Certified By</h2>
-          <a href={SITE_CONFIG.businessFirmsUrl} target="_blank" rel="noreferrer">
-            <MediaWithFallback
-              src={SITE_CONFIG.businessFirmsBadgeUrl}
-              alt="BusinessFirms certification badge"
-              fallbackLabel="BusinessFirms Certified Agency"
-              loading="lazy"
-            />
+          <a
+            href={SITE_CONFIG.businessFirmsUrl}
+            target="_blank"
+            rel="noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '14px',
+              padding: '16px 28px',
+              borderRadius: '18px',
+              background: '#050505',
+              border: '1px solid rgba(69, 235, 156, 0.35)',
+              color: '#ffffff',
+              boxShadow: '0 16px 36px rgba(0, 143, 91, 0.16)',
+            }}
+          >
+            <span
+              style={{
+                width: 44,
+                height: 44,
+                borderRadius: '12px',
+                background: 'rgba(0, 143, 91, 0.2)',
+                border: '1px solid rgba(69, 235, 156, 0.45)',
+                color: '#45eb9c',
+                display: 'grid',
+                placeItems: 'center',
+                fontWeight: 900,
+                fontSize: '1.1rem',
+              }}
+              aria-hidden="true"
+            >
+              BF
+            </span>
+            <span style={{ textAlign: 'left' }}>
+              <strong style={{ display: 'block', fontSize: '1rem', color: '#ffffff' }}>BusinessFirms Certified</strong>
+              <span style={{ display: 'block', fontSize: '0.82rem', color: '#45eb9c', fontWeight: 600 }}>
+                Verified Top AI &amp; Software Engineering Company
+              </span>
+            </span>
           </a>
         </div>
       </section>
@@ -724,11 +795,11 @@ export const Home: React.FC = () => {
         <div className="cw-container">
           <p className="cw-eyebrow">Your next step</p>
           <h2 id="final-cta-heading">Let&apos;s Build a System That Generates <span>Leads for You 24/7</span></h2>
-          <p>Stop relying on referrals and word of mouth. CircuitWave builds AI-powered lead generation machines — automated, always-on, and revenue-focused. First call is free.</p>
+          <p>Stop relying on referrals and word of mouth. Emrald Technologies builds AI-powered lead generation machines — automated, always-on, and revenue-focused. First call is free.</p>
           <div className="cw-final-actions">
-            <a className="cw-button cw-button-light" href={SITE_CONFIG.strategyCallUrl} target="_blank" rel="noreferrer">
+            <LiquidButton href={SITE_CONFIG.strategyCallUrl} size="xxl">
               <PhoneCall size={17} aria-hidden="true" /> Book Free Strategy Call
-            </a>
+            </LiquidButton>
             <Link className="cw-button cw-button-outline-light" to="/contact">
               Get Free AI Audit <ArrowRight size={17} aria-hidden="true" />
             </Link>

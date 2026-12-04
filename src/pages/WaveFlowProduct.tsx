@@ -23,14 +23,14 @@ export const WaveFlowProduct: React.FC = () => {
   };
 
   const whatsappWaitlistUrl = `${SITE_CONFIG.whatsappBase}?text=${encodeURIComponent(
-    `Hi CircuitWave, I'd like to join the WaveFlow WhatsApp Bulk Sender launch waitlist (Email: ${email.trim() || 'not provided'}).`,
+    `Hi Emrald Technologies, I'd like to join the WaveFlow WhatsApp Bulk Sender launch waitlist (Email: ${email.trim() || 'not provided'}).`,
   )}`;
 
   return (
     <div>
       <SEO
-        title="WaveFlow WhatsApp Bulk Sender — Waitlist | CircuitWave"
-        description="Join the waitlist for WaveFlow WhatsApp Bulk Sender by CircuitWave — local-first, user-controlled WhatsApp Web campaign extension with 1 month free access."
+        title="WaveFlow WhatsApp Bulk Sender — Waitlist | Emrald Technologies"
+        description="Join the waitlist for WaveFlow WhatsApp Bulk Sender by Emrald Technologies — local-first, user-controlled WhatsApp Web campaign extension with 1 month free access."
         path="/products/techflow-whatsapp-bulk-sender"
       />
       <section className="cw-page-hero">
@@ -73,7 +73,7 @@ export const WaveFlowProduct: React.FC = () => {
                 WaveFlow WhatsApp <span style={{ color: '#050505' }}>Bulk Sender</span>
               </h1>
 
-              <p className="font-body-large" style={{ color: '#777777', marginBottom: 22 }}>
+              <p className="font-body-large" style={{ color: '#050505', marginBottom: 22 }}>
                 Launching soon: get one month of full access with no credit card. Join the waitlist for our local-first,
                 user-controlled WhatsApp Web campaign extension.
               </p>
@@ -85,8 +85,8 @@ export const WaveFlowProduct: React.FC = () => {
                   'Personalised CSV campaigns',
                   'Local-first, user-controlled WhatsApp Web extension',
                 ].map((item) => (
-                  <li key={item} style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#777777', fontWeight: 600 }}>
-                    <CheckCircle2 size={18} color="#777777" aria-hidden="true" />
+                  <li key={item} style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#050505', fontWeight: 600 }}>
+                    <CheckCircle2 size={18} color="#050505" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -97,7 +97,7 @@ export const WaveFlowProduct: React.FC = () => {
               <h2 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#050505', marginBottom: 8 }}>
                 Get Launch Access
               </h2>
-              <p style={{ color: '#777777', fontSize: '0.92rem', marginBottom: 18 }}>
+              <p style={{ color: '#050505', fontSize: '0.92rem', marginBottom: 18 }}>
                 Enter your email to prepare your waitlist request, then confirm via WhatsApp or Email.
               </p>
 
@@ -125,7 +125,7 @@ export const WaveFlowProduct: React.FC = () => {
                 </div>
               ) : (
                 <form onSubmit={handleWaitlist} noValidate style={{ display: 'grid', gap: 12 }}>
-                  <label htmlFor="wf-email" style={{ fontSize: '0.84rem', fontWeight: 700, color: '#777777' }}>
+                  <label htmlFor="wf-email" style={{ fontSize: '0.84rem', fontWeight: 700, color: '#050505' }}>
                     Work or Personal Email *
                   </label>
                   <input
@@ -160,7 +160,7 @@ export const WaveFlowProduct: React.FC = () => {
             <h2 className="font-h3" style={{ fontSize: '1.35rem', marginBottom: 4 }}>
               Need custom WhatsApp Business API automation today?
             </h2>
-            <p style={{ margin: 0, color: '#777777' }}>
+            <p style={{ margin: 0, color: '#050505' }}>
               Explore our custom AI chatbot &amp; CRM integration services built on n8n and WhatsApp API.
             </p>
           </div>

@@ -8,8 +8,8 @@ export const NotFound: React.FC = () => {
   return (
     <section className="cw-page-hero" style={{ minHeight: '68vh', display: 'flex', alignItems: 'center' }}>
       <SEO
-        title="Page Not Found | CircuitWave"
-        description="The requested page could not be found on CircuitWave."
+        title="Page Not Found | Emrald Technologies"
+        description="The requested page could not be found on Emrald Technologies."
         path="/404"
         noIndex
       />
@@ -18,7 +18,7 @@ export const NotFound: React.FC = () => {
         <h1 className="font-display" style={{ marginBottom: 16 }}>
           We couldn&apos;t find that <span style={{ color: '#050505' }}>page</span>
         </h1>
-        <p className="font-body-large" style={{ maxWidth: 600, margin: '0 auto 28px', color: '#777777' }}>
+        <p className="font-body-large" style={{ maxWidth: 600, margin: '0 auto 28px', color: '#050505' }}>
           The link may have moved or the URL may be mistyped. Jump back to the homepage or explore our services below.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 12 }}>

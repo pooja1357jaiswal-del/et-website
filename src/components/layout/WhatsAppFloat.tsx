@@ -1,5 +1,4 @@
 import React from 'react';
-import { MessageCircle } from 'lucide-react';
 import { SITE_CONFIG } from '../../data/siteConfig';
 import './Chrome.css';
 
@@ -9,8 +8,27 @@ export const WhatsAppFloat: React.FC = () => (
     href={SITE_CONFIG.whatsappUrl}
     target="_blank"
     rel="noreferrer"
-    aria-label="Chat with EMRALD TECHNOLOGIES on WhatsApp"
+    aria-label="Chat with Emrald Technologies on WhatsApp"
+    style={{
+      background: 'linear-gradient(135deg, #25D366, #128C7E)',
+      color: '#ffffff',
+      boxShadow: '0 10px 28px rgba(37, 211, 102, 0.38)',
+    }}
   >
-    <MessageCircle size={28} aria-hidden="true" />
+    <svg
+      width="30"
+      height="30"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <path
+        fillRule="evenodd"
+        clipRule="evenodd"
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.15C10.56 20.15 9.11 19.75 7.84 19L7.54 18.82L4.42 19.64L5.25 16.6L5.06 16.29C4.24 14.98 3.8 13.46 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.32 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.59 20.15 12.05 20.15ZM16.57 13.99C16.32 13.87 15.11 13.27 14.88 13.19C14.65 13.11 14.49 13.07 14.32 13.31C14.15 13.56 13.68 14.12 13.53 14.29C13.39 14.46 13.24 14.48 12.99 14.35C12.74 14.23 11.95 13.97 11.01 13.13C10.28 12.48 9.78 11.67 9.64 11.42C9.5 11.17 9.62 11.04 9.75 10.91C9.86 10.8 10 10.62 10.12 10.48C10.24 10.34 10.29 10.23 10.37 10.07C10.45 9.9 10.41 9.76 10.35 9.63C10.29 9.51 9.8 8.3 9.59 7.81C9.39 7.33 9.19 7.4 9.04 7.39C8.9 7.38 8.74 7.38 8.57 7.38C8.4 7.38 8.14 7.44 7.91 7.69C7.68 7.94 7.04 8.54 7.04 9.76C7.04 10.98 7.93 12.16 8.05 12.33C8.17 12.5 9.8 15.01 12.3 16.09C12.89 16.35 13.36 16.5 13.72 16.62C14.32 16.81 14.86 16.78 15.29 16.72C15.77 16.65 16.76 16.12 16.97 15.54C17.18 14.96 17.18 14.46 17.12 14.36C17.05 14.25 16.82 14.12 16.57 13.99Z"
+        fill="currentColor"
+      />
+    </svg>
   </a>
 );

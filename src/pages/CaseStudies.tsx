@@ -10,6 +10,8 @@ import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { MediaWithFallback } from '../components/ui/MediaWithFallback';
 import { CTASection } from '../components/sections/CTASection';
+import { TrustGuarantees } from '../components/sections/TrustGuarantees';
+import { AnimatedCounter } from '../components/ui/AnimatedCounter';
 import { SEO } from '../components/seo/SEO';
 
 const categories = ['All', ...verifiedProjects.map((p) => p.category)];
@@ -35,11 +37,11 @@ export const CaseStudies: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Case Studies & Client Results | CircuitWave"
-        description="Explore verified CircuitWave client case studies across InteriorJi, Goukrishi, and ALT Projects Jr — web development, WhatsApp automation, and lead generation."
+        title="Case Studies & Client Results | Emrald Technologies"
+        description="Explore verified Emrald Technologies client case studies across InteriorJi, Goukrishi, and ALT Projects Jr — web development, WhatsApp automation, and lead generation."
         path="/case-studies"
       />
-      <section className="cw-page-hero">
+      <section className="cw-page-hero" style={{ backgroundImage: "url('/images/case-studies/alt-projects.jpg')" }}>
         <Container style={{ position: 'relative', zIndex: 1 }}>
           <nav className="cw-breadcrumb" aria-label="Breadcrumb">
             <Link to="/"><HomeIcon size={15} aria-hidden="true" />Home</Link>
@@ -52,7 +54,7 @@ export const CaseStudies: React.FC = () => {
             <h1 className="font-display" style={{ marginBottom: 18 }}>
               Real Clients. Real Numbers. <span style={{ color: '#050505' }}>Real Results.</span>
             </h1>
-            <p className="font-body-large" style={{ color: '#777777', marginBottom: 28, maxWidth: '720px' }}>
+            <p className="font-body-large" style={{ color: '#050505', marginBottom: 28, maxWidth: '720px' }}>
               Every case study below is based on actual client engagements across web development, WhatsApp lead automation,
               and conversion systems — not estimates or projections.
             </p>
@@ -138,7 +140,7 @@ export const CaseStudies: React.FC = () => {
                 <div>
                   <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginBottom: 10 }}>
                     <Badge variant="green">{project.category}</Badge>
-                    <span style={{ color: '#777777', fontSize: '0.86rem', fontWeight: 600 }}>{project.market}</span>
+                    <span style={{ color: '#050505', fontSize: '0.86rem', fontWeight: 600 }}>{project.market}</span>
                   </div>
                   <h2 style={{ fontSize: 'clamp(1.6rem, 2.6vw, 2.05rem)', fontWeight: 800, color: '#050505', letterSpacing: '-0.03em' }}>
                     {project.name}
@@ -146,26 +148,26 @@ export const CaseStudies: React.FC = () => {
                 </div>
 
                 <div>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#777777', marginBottom: 4 }}>
+                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 4 }}>
                     Problem
                   </div>
-                  <p style={{ margin: 0, color: '#777777', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.problem}</p>
+                  <p style={{ margin: 0, color: '#050505', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.problem}</p>
                 </div>
 
                 <div>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#777777', marginBottom: 4 }}>
+                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 4 }}>
                     What We Built
                   </div>
-                  <p style={{ margin: 0, color: '#777777', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.built}</p>
+                  <p style={{ margin: 0, color: '#050505', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.built}</p>
                 </div>
 
                 <div style={{ padding: '16px 18px', borderRadius: 14, background: '#FFFFFF', border: '1px solid #D9D9D9' }}>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#777777', marginBottom: 8 }}>
+                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 8 }}>
                     Verified Results
                   </div>
                   <div style={{ display: 'grid', gap: 8 }}>
                     {project.results.map((res) => (
-                      <p key={res.label} style={{ margin: 0, display: 'flex', alignItems: 'baseline', gap: 8, color: '#777777', fontSize: '0.92rem' }}>
+                      <p key={res.label} style={{ margin: 0, display: 'flex', alignItems: 'baseline', gap: 8, color: '#050505', fontSize: '0.92rem' }}>
                         {res.value && <strong style={{ color: '#050505', fontSize: '1.08rem' }}>{res.value}</strong>}
                         <span>{res.label}</span>
                       </p>
@@ -187,10 +189,10 @@ export const CaseStudies: React.FC = () => {
                         background: '#ffffff',
                         fontSize: '0.8rem',
                         fontWeight: 600,
-                        color: '#777777',
+                        color: '#050505',
                       }}
                     >
-                      <CheckCircle2 size={14} color="#777777" aria-hidden="true" />
+                      <CheckCircle2 size={14} color="#050505" aria-hidden="true" />
                       {item}
                     </span>
                   ))}
@@ -203,7 +205,7 @@ export const CaseStudies: React.FC = () => {
 
       <Section>
         <SectionHeading
-          eyebrow="Agency Track Record"
+          eyebrow="Company Track Record"
           title="Consistent Execution Across"
           gradientTitle="50+ Projects"
           description="Measured operational impact delivered for businesses across India and abroad."
@@ -225,16 +227,18 @@ export const CaseStudies: React.FC = () => {
                 textAlign: 'center',
               }}
             >
-              <strong style={{ display: 'block', fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', color: '#050505', lineHeight: 1.1 }}>
-                {value}
+              <strong style={{ display: 'block', fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', color: '#008f5b', lineHeight: 1.1 }}>
+                <AnimatedCounter value={value} />
               </strong>
-              <span style={{ display: 'block', marginTop: 8, color: '#777777', fontSize: '0.88rem', fontWeight: 600 }}>
+              <span style={{ display: 'block', marginTop: 8, color: '#050505', fontSize: '0.88rem', fontWeight: 600 }}>
                 {label}
               </span>
             </div>
           ))}
         </div>
       </Section>
+
+      <TrustGuarantees />
 
       <CTASection />
     </div>

@@ -15,6 +15,7 @@ import { useScroll } from '../../hooks/useScroll';
 import { useOnClickOutside } from '../../hooks/useOnClickOutside';
 import { servicesData } from '../../data/services';
 import { SITE_CONFIG } from '../../data/siteConfig';
+import { LiquidButton } from '../ui/liquid-glass-button';
 import '../layout/Chrome.css';
 
 const iconMap = {
@@ -73,11 +74,11 @@ export const Navbar: React.FC = () => {
 
   return (
     <>
-      <header className={`cw-site-header ${scrolled ? 'is-scrolled' : ''}`}>
-        <Link className="cw-site-brand" to="/" aria-label="EMRALD TECHNOLOGIES home">
+      <header className={`cw-site-header ${location.pathname === '/' ? 'is-home' : ''} ${scrolled ? 'is-scrolled' : ''}`}>
+        <Link className="cw-site-brand" to="/" aria-label="Emrald Technologies home">
           <img
             src={SITE_CONFIG.logoUrl}
-            alt="EMRALD TECHNOLOGIES official logo"
+            alt="Emrald Technologies official logo"
             width="212"
             height="212"
           />
@@ -169,14 +170,13 @@ export const Navbar: React.FC = () => {
               );
             })}
 
-          <a
-            className="cw-site-nav-cta"
+          <LiquidButton
             href={SITE_CONFIG.strategyCallUrl}
-            target="_blank"
-            rel="noreferrer"
+            size="sm"
+            className="h-[42px] px-4 text-[0.86rem]"
           >
             Free Strategy Call <ArrowUpRight size={16} aria-hidden="true" />
-          </a>
+          </LiquidButton>
         </nav>
 
         <button
@@ -193,7 +193,7 @@ export const Navbar: React.FC = () => {
 
       {mobileMenuOpen && (
         <div
-          className="cw-site-mobile-menu"
+          className={`cw-site-mobile-menu ${location.pathname === '/' ? 'is-home' : ''}`}
           id="cw-site-mobile-menu"
           role="dialog"
           aria-modal="true"
@@ -204,11 +204,11 @@ export const Navbar: React.FC = () => {
               className="cw-site-brand"
               to="/"
               onClick={() => setMobileMenuOpen(false)}
-              aria-label="EMRALD TECHNOLOGIES home"
+              aria-label="Emrald Technologies home"
             >
               <img
                 src={SITE_CONFIG.logoUrl}
-                alt="EMRALD TECHNOLOGIES official logo"
+                alt="Emrald Technologies official logo"
                 width="720"
                 height="1640"
               />
@@ -268,15 +268,15 @@ export const Navbar: React.FC = () => {
                 </Link>
               ))}
 
-            <a
-              className="cw-site-mobile-cta"
-              href={SITE_CONFIG.strategyCallUrl}
-              target="_blank"
-              rel="noreferrer"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Book Free Strategy Call <ArrowUpRight size={18} aria-hidden="true" />
-            </a>
+            <div className="mt-5" onClick={() => setMobileMenuOpen(false)}>
+              <LiquidButton
+                href={SITE_CONFIG.strategyCallUrl}
+                size="lg"
+                className="w-full"
+              >
+                Book Free Strategy Call <ArrowUpRight size={18} aria-hidden="true" />
+              </LiquidButton>
+            </div>
           </nav>
         </div>
       )}

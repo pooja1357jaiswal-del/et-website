@@ -28,7 +28,7 @@ export const BlogPost: React.FC = () => {
   return (
     <div>
       <SEO
-        title={`${post.title} | CircuitWave Blog`}
+        title={`${post.title} | Emrald Technologies Blog`}
         description={post.excerpt}
         path={`/blog/${post.slug}`}
         type="article"
@@ -43,10 +43,10 @@ export const BlogPost: React.FC = () => {
           },
           publisher: {
             '@type': 'Organization',
-            name: 'CircuitWave Solutions LLP',
-            url: 'https://circuitwave.in',
+            name: 'Emrald Technologies',
+            url: 'https://emraldtechnologies.vercel.app',
           },
-          mainEntityOfPage: `https://circuitwave.in/blog/${post.slug}`,
+          mainEntityOfPage: `https://emraldtechnologies.vercel.app/blog/${post.slug}`,
         }}
       />
       <section className="cw-page-hero">
@@ -61,10 +61,10 @@ export const BlogPost: React.FC = () => {
 
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12, marginBottom: 16 }}>
             <Badge variant="green">{post.category}</Badge>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: '0.85rem', color: '#777777', fontWeight: 600 }}>
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: '0.85rem', color: '#050505', fontWeight: 600 }}>
               <Calendar size={14} aria-hidden="true" /> {post.date}
             </span>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: '0.85rem', color: '#777777', fontWeight: 600 }}>
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: '0.85rem', color: '#050505', fontWeight: 600 }}>
               <Clock size={14} aria-hidden="true" /> {post.readTime}
             </span>
           </div>
@@ -73,21 +73,21 @@ export const BlogPost: React.FC = () => {
             {post.title}
           </h1>
 
-          <p className="font-body-large" style={{ color: '#777777', marginBottom: 22 }}>
+          <p className="font-body-large" style={{ color: '#050505', marginBottom: 22 }}>
             {post.excerpt}
           </p>
 
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: 10, padding: '10px 16px', borderRadius: 999, background: 'rgba(255, 255, 255, 0.72)', border: '1px solid rgba(119, 119, 119, 0.25)' }}>
             <User size={16} color="#050505" aria-hidden="true" />
             <span style={{ fontSize: '0.88rem', color: '#050505', fontWeight: 700 }}>{post.author.name}</span>
-            <span style={{ fontSize: '0.82rem', color: '#777777' }}>• {post.author.role}</span>
+            <span style={{ fontSize: '0.82rem', color: '#050505' }}>• {post.author.role}</span>
           </div>
         </Container>
       </section>
 
       <Section containerSize="narrow">
         <article style={{ display: 'grid', gap: 28 }}>
-          <p style={{ fontSize: '1.12rem', lineHeight: 1.78, color: '#777777', fontWeight: 500 }}>
+          <p style={{ fontSize: '1.12rem', lineHeight: 1.78, color: '#050505', fontWeight: 500 }}>
             {post.content.intro}
           </p>
 
@@ -97,7 +97,7 @@ export const BlogPost: React.FC = () => {
                 {section.heading}
               </h2>
               {section.paragraphs.map((para, idx) => (
-                <p key={idx} style={{ fontSize: '1.02rem', lineHeight: 1.78, color: '#777777', margin: 0 }}>
+                <p key={idx} style={{ fontSize: '1.02rem', lineHeight: 1.78, color: '#050505', margin: 0 }}>
                   {para}
                 </p>
               ))}
@@ -115,8 +115,8 @@ export const BlogPost: React.FC = () => {
                   }}
                 >
                   {section.keyPoints.map((kp) => (
-                    <li key={kp} style={{ display: 'flex', alignItems: 'flex-start', gap: 10, color: '#777777', fontSize: '0.96rem', fontWeight: 550 }}>
-                      <CheckCircle2 size={17} color="#777777" style={{ flexShrink: 0, marginTop: 3 }} aria-hidden="true" />
+                    <li key={kp} style={{ display: 'flex', alignItems: 'flex-start', gap: 10, color: '#050505', fontSize: '0.96rem', fontWeight: 550 }}>
+                      <CheckCircle2 size={17} color="#050505" style={{ flexShrink: 0, marginTop: 3 }} aria-hidden="true" />
                       <span>{kp}</span>
                     </li>
                   ))}
@@ -147,7 +147,7 @@ export const BlogPost: React.FC = () => {
 
           {/* Tags */}
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, paddingTop: 12, borderTop: '1px solid #D9D9D9' }}>
-            <span style={{ fontSize: '0.84rem', fontWeight: 700, color: '#777777', marginRight: 4 }}>Tags:</span>
+            <span style={{ fontSize: '0.84rem', fontWeight: 700, color: '#050505', marginRight: 4 }}>Tags:</span>
             {post.tags.map((tag) => (
               <Badge key={tag} variant="outline">{tag}</Badge>
             ))}
@@ -176,7 +176,7 @@ export const BlogPost: React.FC = () => {
                 <h3 style={{ fontSize: '1.14rem', fontWeight: 760, color: '#050505', lineHeight: 1.38, margin: '12px 0 8px' }}>
                   <Link to={`/blog/${rel.slug}`} style={{ color: 'inherit' }}>{rel.title}</Link>
                 </h3>
-                <p style={{ color: '#777777', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: 16 }}>
+                <p style={{ color: '#050505', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: 16 }}>
                   {rel.excerpt}
                 </p>
               </div>

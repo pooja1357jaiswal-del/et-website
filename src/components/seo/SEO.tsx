@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 
-const SITE_ORIGIN = window.location.origin;
-const DEFAULT_OG_IMAGE = `${SITE_ORIGIN}/brand/emrald-emblem-original.png`;
+const SITE_ORIGIN = 'https://emraldtechnologies.vercel.app';
+const DEFAULT_OG_IMAGE = 'https://emraldtechnologies.vercel.app/brand/emrald-emblem-original.png';
 
 interface SEOProps {
   title: string;
@@ -45,23 +45,26 @@ export const SEO: React.FC<SEOProps> = ({
   useEffect(() => {
     const normalizedPath = path === '/' ? '/' : path.replace(/\/+$/, '');
     const canonicalUrl = `${SITE_ORIGIN}${normalizedPath}`;
-    const brandedTitle = title.replace(/\s*\|\s*CircuitWave(?:\s+.*)?$/, ' | EMRALD TECHNOLOGIES');
+    const brandedTitle = title.replace(/\s*\|\s*CircuitWave(?:\s+.*)?$/, ' | Emrald Technologies');
+    const brandedDescription = description
+      .replace(/CircuitWave Solutions LLP/g, 'Emrald Technologies')
+      .replace(/CircuitWave/g, 'Emrald Technologies');
 
     document.title = brandedTitle;
-    upsertMeta('name', 'description', description);
+    upsertMeta('name', 'description', brandedDescription);
     upsertMeta('name', 'robots', noIndex ? 'noindex, follow' : 'index, follow');
     upsertCanonical(canonicalUrl);
 
     upsertMeta('property', 'og:type', type);
-    upsertMeta('property', 'og:site_name', 'EMRALD TECHNOLOGIES');
+    upsertMeta('property', 'og:site_name', 'Emrald Technologies');
     upsertMeta('property', 'og:title', brandedTitle);
-    upsertMeta('property', 'og:description', description);
+    upsertMeta('property', 'og:description', brandedDescription);
     upsertMeta('property', 'og:url', canonicalUrl);
     upsertMeta('property', 'og:image', image);
 
     upsertMeta('name', 'twitter:card', 'summary_large_image');
     upsertMeta('name', 'twitter:title', brandedTitle);
-    upsertMeta('name', 'twitter:description', description);
+    upsertMeta('name', 'twitter:description', brandedDescription);
     upsertMeta('name', 'twitter:image', image);
 
     const existingScript = document.getElementById('cw-structured-data');

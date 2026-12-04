@@ -4,32 +4,59 @@ import { ArrowRight, Home, Layers, MapPin } from 'lucide-react';
 import { metroMarkets, marketServiceLinks, getCityServicePath } from '../data/marketsData';
 import { specializedServices } from '../data/services';
 import { SEO } from '../components/seo/SEO';
+import { SpotlightCard } from '../components/ui/spotlight-card';
+import { TrustGuarantees } from '../components/sections/TrustGuarantees';
 import './Services.css';
 
 const coreServices = [
   {
-    title: 'Digital Marketing Agency',
+    title: 'Website Development',
+    tag: 'High-Converting Web',
     description:
-      'We connect search demand, paid media, landing pages, tracking, and lead follow-up into one measurable acquisition system.',
-    to: '/services/digital-marketing',
-  },
-  {
-    title: 'AI Automation Company',
-    description:
-      'We automate repetitive customer, sales, and operations work without forcing your team to replace the systems it already relies on.',
-    to: '/services/ai-automation',
-  },
-  {
-    title: 'Web Development Company',
-    description:
-      'We build fast, accessible, search-ready websites that explain the offer clearly and turn high-intent visits into enquiries.',
+      'Luxury, lightning-fast React & Next.js websites, landing pages, and e-commerce platforms engineered to establish instant credibility and convert visitors.',
     to: '/services/web-development',
   },
   {
-    title: 'CRM & ERP Development Company',
+    title: 'Digital Marketing',
+    tag: 'Performance Growth',
     description:
-      'We give sales and operations teams one dependable system for leads, follow-ups, inventory, workflows, and decision-ready reporting.',
+      'Full-funnel SEO, Google Ads, and Meta Ads campaigns connected to server-side conversion tracking and instant lead follow-up.',
+    to: '/services/digital-marketing',
+  },
+  {
+    title: 'AI Automation',
+    tag: 'Intelligent Systems',
+    description:
+      'Autonomous AI chatbots, voice calling agents, and n8n workflow pipelines that qualify leads and eliminate repetitive manual work 24/7.',
+    to: '/services/ai-automation',
+  },
+  {
+    title: 'WhatsApp Automation',
+    tag: 'Instant Engagement',
+    description:
+      'Official WhatsApp Business API bots for instant replies, appointment booking, automated reminders, and drip follow-up sequences.',
+    to: '/services/ai-automation',
+  },
+  {
+    title: 'Lead Generation & Sales Automation',
+    tag: 'Pipeline Velocity',
+    description:
+      'End-to-end capture, qualification, and automated CRM nurturing systems that respond in under 30 seconds so zero leads go cold.',
+    to: '/services/ai-automation',
+  },
+  {
+    title: 'Software Development',
+    tag: 'Custom CRM & ERP',
+    description:
+      'Bespoke CRM pipelines, inventory management, billing, and enterprise operations dashboards tailored to your exact workflows.',
     to: '/services/crm-erp',
+  },
+  {
+    title: 'App Development',
+    tag: 'iOS, Android & SaaS',
+    description:
+      'Scalable cross-platform mobile apps and cloud-native SaaS portals designed for smooth UX, speed, and enterprise reliability.',
+    to: '/services/web-development',
   },
 ];
 
@@ -43,8 +70,8 @@ export const Services: React.FC = () => {
   return (
     <div className="cws-page">
       <SEO
-        title="Business Growth Services in India | CircuitWave"
-        description="Explore CircuitWave's core services — Digital Marketing, AI Automation, Web Development, and CRM & ERP Development — plus 25 metro market plans across India."
+        title="Business Growth Services in India | Emrald Technologies"
+        description="Explore Emrald Technologies's core services — Digital Marketing, AI Automation, Web Development, and CRM & ERP Development — plus 25 metro market plans across India."
         path="/services"
       />
       <section className="cws-hero" aria-labelledby="cws-hero-heading">
@@ -53,7 +80,7 @@ export const Services: React.FC = () => {
           <h1 id="cws-hero-heading">One connected system for demand, sales, and operations</h1>
           <p className="cws-hero-description">
             Choose a core capability or browse a city page built around the market, industries, and buyer journey in your
-            region. CircuitWave delivers remotely across India and does not claim a local office where one is not listed.
+            region. Emrald Technologies delivers remotely across India and does not claim a local office where one is not listed.
           </p>
         </div>
       </section>
@@ -67,15 +94,73 @@ export const Services: React.FC = () => {
 
         <section className="cws-core-grid" aria-label="Core services">
           {coreServices.map((service, index) => (
-            <Link className="cws-core-card" to={service.to} key={service.to}>
+            <SpotlightCard
+              as={Link}
+              className="cws-core-card"
+              to={service.to}
+              key={service.to}
+              glowSize={260}
+            >
+              <span
+                style={{
+                  display: 'inline-block',
+                  padding: '4px 12px',
+                  borderRadius: '999px',
+                  background: 'rgba(0, 143, 91, 0.14)',
+                  border: '1px solid rgba(0, 143, 91, 0.35)',
+                  color: '#008f5b',
+                  fontSize: '0.76rem',
+                  fontWeight: 800,
+                  letterSpacing: '0.08em',
+                  textTransform: 'uppercase',
+                  marginBottom: '12px',
+                }}
+              >
+                {service.tag}
+              </span>
               <h2>{service.title}</h2>
               <p>{service.description}</p>
               <span className="cws-core-link">
-                Explore the core service <ArrowRight size={17} aria-hidden="true" />
+                Explore service <ArrowRight size={17} aria-hidden="true" />
               </span>
               <span className="cws-core-index" aria-hidden="true">0{index + 1}</span>
-            </Link>
+            </SpotlightCard>
           ))}
+        </section>
+
+        <section
+          aria-label="Engineering & AI visual showcase"
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+            gap: '20px',
+            margin: '36px 0',
+          }}
+        >
+          <div style={{ borderRadius: '20px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.1)', position: 'relative', aspectRatio: '16 / 9' }}>
+            <img
+              src="/images/services/ai-systems.jpg"
+              alt="Emrald Technologies AI automation and cloud architecture"
+              style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+              loading="lazy"
+            />
+            <div style={{ position: 'absolute', inset: 'auto 0 0 0', padding: '18px 20px', background: 'linear-gradient(180deg, transparent, rgba(5,5,5,0.88))' }}>
+              <strong style={{ color: '#45eb9c', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.08em' }}>AI Infrastructure</strong>
+              <p style={{ color: '#ffffff', margin: '4px 0 0', fontWeight: 700, fontSize: '1rem' }}>24/7 WhatsApp, Voice &amp; Lead Workflows</p>
+            </div>
+          </div>
+          <div style={{ borderRadius: '20px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.1)', position: 'relative', aspectRatio: '16 / 9' }}>
+            <img
+              src="/images/services/web-engineering.jpg"
+              alt="Emrald Technologies full-stack web and CRM engineering"
+              style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+              loading="lazy"
+            />
+            <div style={{ position: 'absolute', inset: 'auto 0 0 0', padding: '18px 20px', background: 'linear-gradient(180deg, transparent, rgba(5,5,5,0.88))' }}>
+              <strong style={{ color: '#45eb9c', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.08em' }}>Full-Stack Delivery</strong>
+              <p style={{ color: '#ffffff', margin: '4px 0 0', fontWeight: 700, fontSize: '1rem' }}>High-Converting Websites &amp; Custom CRM/ERP</p>
+            </div>
+          </div>
         </section>
 
         <section className="cws-specialized" id="specialized" aria-labelledby="cws-specialized-heading">
@@ -134,6 +219,8 @@ export const Services: React.FC = () => {
           </div>
         </section>
       </main>
+
+      <TrustGuarantees />
     </div>
   );
 };

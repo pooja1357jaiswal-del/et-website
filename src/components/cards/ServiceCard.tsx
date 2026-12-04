@@ -32,8 +32,8 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
         padding: '1.75rem',
         borderRadius: '20px',
         backgroundColor: '#ffffff',
-        border: '1px solid #D9D9D9',
-        boxShadow: '0 12px 28px rgba(119, 119, 119, 0.045)',
+        border: '1px solid #d9d9d9',
+        boxShadow: '0 12px 28px rgba(5, 5, 5, 0.045)',
         transition: 'transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease',
         position: 'relative',
       }}
@@ -52,11 +52,11 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
               width: '50px',
               height: '50px',
               borderRadius: '14px',
-              backgroundColor: '#FFFFFF',
+              backgroundColor: '#eefbf4',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#050505',
+              color: '#008f5b',
             }}
           >
             <IconComponent size={24} aria-hidden="true" />
@@ -66,7 +66,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
             style={{
               fontSize: '1.1rem',
               fontWeight: 800,
-              color: '#D9D9D9',
+              color: '#d1d5db',
             }}
           >
             {service.number}
@@ -91,7 +91,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
 
         <p
           style={{
-            color: '#777777',
+            color: '#4b5563',
             marginBottom: '1.25rem',
             fontSize: '0.95rem',
             lineHeight: 1.65,
@@ -109,10 +109,10 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
                 alignItems: 'flex-start',
                 gap: '0.5rem',
                 fontSize: '0.86rem',
-                color: '#777777',
+                color: '#374151',
               }}
             >
-              <span style={{ color: '#777777', fontWeight: 700 }}>✓</span>
+              <span style={{ color: '#008f5b', fontWeight: 700 }}>✓</span>
               <span>{feat}</span>
             </div>
           ))}
@@ -125,8 +125,8 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
           alignItems: 'center',
           gap: '7px',
           paddingTop: '1rem',
-          borderTop: '1px solid #D9D9D9',
-          color: '#050505',
+          borderTop: '1px solid #eef2f0',
+          color: '#008f5b',
           fontSize: '0.92rem',
           fontWeight: 750,
         }}

@@ -208,7 +208,7 @@ export const HeroSection: React.FC = () => {
               </div>
 
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                <div style={{ color: '#777777', padding: '0.5rem', borderRadius: 'var(--radius-md)', backgroundColor: 'rgba(5, 5, 5, 0.1)' }}>
+                <div style={{ color: '#050505', padding: '0.5rem', borderRadius: 'var(--radius-md)', backgroundColor: 'rgba(5, 5, 5, 0.1)' }}>
                   <ShieldCheck size={20} />
                 </div>
                 <div style={{ textAlign: 'left' }}>

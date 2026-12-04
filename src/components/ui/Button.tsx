@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { LiquidButton } from './liquid-glass-button';
 
 interface ButtonProps {
   children: React.ReactNode;
@@ -30,38 +31,62 @@ export const Button: React.FC<ButtonProps> = ({
   fullWidth = false,
   disabled = false,
 }) => {
-  const getStyles = (): React.CSSProperties => {
-    let bg = 'var(--obsidian)';
-    let color = '#ffffff';
-    let border = '1px solid transparent';
-    let shadow = 'var(--shadow-glow)';
+  const content = (
+    <>
+      {icon && iconPosition === 'left' && (
+        <span style={{ display: 'inline-flex' }}>{icon}</span>
+      )}
+      <span>{children}</span>
+      {icon && iconPosition === 'right' && (
+        <span style={{ display: 'inline-flex' }}>{icon}</span>
+      )}
+    </>
+  );
 
-    if (variant === 'secondary' || variant === 'outline') {
-      bg = 'rgba(255, 255, 255, 0.9)';
-      color = '#777777';
-      border = '1px solid rgba(119, 119, 119, 0.2)';
-      shadow = 'none';
-    } else if (variant === 'text') {
+  if (variant === 'primary') {
+    const mappedSize = size === 'sm' ? 'sm' : size === 'lg' ? 'xxl' : 'md';
+    return (
+      <LiquidButton
+        size={mappedSize}
+        to={!disabled ? to : undefined}
+        href={!disabled ? href : undefined}
+        type={type}
+        onClick={onClick}
+        disabled={disabled}
+        className={`${fullWidth ? 'w-full' : ''} ${className}`.trim()}
+      >
+        {content}
+      </LiquidButton>
+    );
+  }
+
+  const getStyles = (): React.CSSProperties => {
+    let bg = '#ffffff';
+    let color = '#050505';
+    let border = '1px solid #d9d9d9';
+    let shadow = 'none';
+
+    if (variant === 'text') {
       bg = 'transparent';
-      color = 'var(--accent-green)';
+      color = '#008f5b';
       border = '1px solid transparent';
       shadow = 'none';
     } else if (variant === 'light') {
       bg = '#ffffff';
       color = '#050505';
       border = '1px solid transparent';
-      shadow = '0 10px 24px rgba(5, 5, 5, 0.08)';
+      shadow = '0 10px 24px rgba(0, 0, 0, 0.14)';
     } else if (variant === 'outline-light') {
-      bg = 'transparent';
-      color = '#ffffff';
-      border = '1px solid rgba(255, 255, 255, 0.62)';
+      bg = 'rgba(0, 95, 60, 0.34)';
+      color = '#effff5';
+      border = '1px solid rgba(119, 228, 170, 0.32)';
       shadow = 'none';
     }
 
     if (disabled) {
-      bg = '#ffffff';
-      color = '#777777';
-      border = '1px solid #D9D9D9';
+      bg = '#f3f4f6';
+      color = '#9ca3af';
+      border = '1px solid #e5e7eb';
       shadow = 'none';
     }
 
@@ -103,18 +128,6 @@ export const Button: React.FC<ButtonProps> = ({
       fontFamily: 'inherit',
     };
   };
-
-  const content = (
-    <>
-      {icon && iconPosition === 'left' && (
-        <span style={{ display: 'inline-flex' }}>{icon}</span>
-      )}
-      <span>{children}</span>
-      {icon && iconPosition === 'right' && (
-        <span style={{ display: 'inline-flex' }}>{icon}</span>
-      )}
-    </>
-  );
 
   const buttonClassName = `cw-btn cw-btn-${variant} ${className}`.trim();
 

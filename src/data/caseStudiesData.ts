@@ -16,7 +16,7 @@ export const verifiedProjects: CaseStudyProject[] = [
   {
     id: 'interiorji',
     slug: 'interiorji',
-    image: 'https://circuitwave.in/port/hariom-960.webp',
+    image: '/images/case-studies/interiorji.jpg',
     imageAlt: 'InteriorJi Project',
     category: 'Web Development + Lead Gen',
     market: 'Interior Design & Home Renovation',
@@ -40,7 +40,7 @@ export const verifiedProjects: CaseStudyProject[] = [
   {
     id: 'goukrishi',
     slug: 'goukrishi',
-    image: 'https://circuitwave.in/port/goukrishi-960.webp',
+    image: '/images/case-studies/goukrishi.jpg',
     imageAlt: 'Goukrishi Project',
     category: 'Agriculture',
     market: 'Sustainable Agriculture / Gaushala',
@@ -65,7 +65,7 @@ export const verifiedProjects: CaseStudyProject[] = [
   {
     id: 'alt-projects-jr',
     slug: 'alt-projects-jr',
-    image: 'https://circuitwave.in/port/alt-960.webp',
+    image: '/images/case-studies/alt-projects.jpg',
     imageAlt: 'ALT Projects Jr Project',
     category: 'Construction',
     market: 'Construction Company',

@@ -27,8 +27,8 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
             style={{
               borderRadius: '18px',
               backgroundColor: '#ffffff',
-              border: isOpen ? '1px solid #D9D9D9' : '1px solid #D9D9D9',
-              boxShadow: isOpen ? '0 12px 28px rgba(119, 119, 119, 0.08)' : '0 4px 14px rgba(119, 119, 119, 0.03)',
+              border: isOpen ? '1px solid rgba(0, 143, 91, 0.45)' : '1px solid #d9d9d9',
+              boxShadow: isOpen ? '0 12px 28px rgba(0, 143, 91, 0.08)' : '0 4px 14px rgba(5, 5, 5, 0.03)',
               overflow: 'hidden',
               transition: 'border-color 180ms ease, box-shadow 180ms ease',
             }}
@@ -45,7 +45,7 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
                 justifyContent: 'space-between',
                 background: 'none',
                 border: 'none',
-                color: isOpen ? '#171717' : '#171717',
+                color: isOpen ? '#008f5b' : '#050505',
                 fontSize: '1.03rem',
                 fontWeight: 700,
                 textAlign: 'left',
@@ -62,7 +62,7 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
                   transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                   transition: 'transform 180ms ease',
                   flexShrink: 0,
-                  color: isOpen ? '#171717' : '#777777',
+                  color: isOpen ? '#008f5b' : '#66736c',
                 }}
               />
             </button>
@@ -71,10 +71,10 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
               <div
                 style={{
                   padding: '0 1.5rem 1.35rem 1.5rem',
-                  color: '#777777',
+                  color: '#374151',
                   fontSize: '0.96rem',
                   lineHeight: 1.65,
-                  borderTop: '1px solid #D9D9D9',
+                  borderTop: '1px solid #eef2f0',
                   paddingTop: '1rem',
                 }}
               >

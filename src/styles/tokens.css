@@ -2,7 +2,7 @@
 :root {
   --obsidian: #050505;
   --graphite: #171717;
-  --silver: #777777;
+  --silver: #66736c;
   --platinum: #D9D9D9;
   --pure-white: #FFFFFF;
 
@@ -20,26 +20,26 @@
 
   --border-color: var(--platinum);
   --border-color-warm: var(--platinum);
-  --border-color-hover: rgba(119, 119, 119, 0.35);
-  --border-glow: rgba(119, 119, 119, 0.35);
+  --border-color-hover: rgba(0, 143, 91, 0.3);
+  --border-glow: rgba(0, 143, 91, 0.3);
 
-  --accent-green: #008260;
-  --accent-green-dark: #00523F;
-  --accent-green-bright: #1DECB4;
-  --accent-green-soft: rgba(0, 130, 96, 0.12);
-  --accent-cyan: var(--graphite);
-  --accent-teal: var(--graphite);
-  --accent-purple: var(--graphite);
-  --accent-gradient: linear-gradient(115deg, var(--graphite) 0%, var(--obsidian) 100%);
-  --accent-gradient-hover: linear-gradient(115deg, var(--graphite) 0%, var(--obsidian) 100%);
-  --accent-gradient-text: linear-gradient(135deg, var(--graphite) 0%, var(--obsidian) 100%);
-  --hero-gradient: linear-gradient(132deg, var(--pure-white) 0%, var(--pure-white) 100%);
-  --accent-glow: rgba(0, 130, 96, 0.12);
+  --accent-green: #008f5b;
+  --accent-green-dark: #006b45;
+  --accent-green-bright: #39e99b;
+  --accent-green-soft: rgba(0, 143, 91, 0.12);
+  --accent-cyan: #10b981;
+  --accent-teal: #008f5b;
+  --accent-purple: #008f5b;
+  --accent-gradient: linear-gradient(115deg, #39e99b 0%, #008f5b 100%);
+  --accent-gradient-hover: linear-gradient(115deg, #55f0a9 0%, #00a66a 100%);
+  --accent-gradient-text: linear-gradient(135deg, #52eda5 0%, #008f5b 100%);
+  --hero-gradient: linear-gradient(132deg, #050407 0%, #080d0a 100%);
+  --accent-glow: rgba(0, 143, 91, 0.16);
 
   /* Status & Accents */
-  --success: #777777;
-  --warning: #777777;
-  --danger: #777777;
+  --success: #008f5b;
+  --warning: #b7791f;
+  --danger: #c53030;
 
   /* Radii Scale */
   --radius-sm: 10px;
@@ -74,14 +74,14 @@
   --font-family-display: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-family-serif: Georgia, "Times New Roman", serif;
 
-  --font-display: clamp(2.4rem, 5vw, 4.2rem);
-  --font-h1: clamp(2.1rem, 4vw, 3.35rem);
-  --font-h2: clamp(1.85rem, 3.4vw, 2.85rem);
-  --font-h3: clamp(1.2rem, 1.5vw, 1.55rem);
-  --font-body-large: clamp(1.03rem, 1.4vw, 1.2rem);
-  --font-body: 1rem;
-  --font-small: 0.875rem;
-  --font-eyebrow: 0.78rem;
+  --font-display: clamp(2.5rem, 5vw, 4.5rem);
+  --font-h1: clamp(2.2rem, 4.1vw, 3.5rem);
+  --font-h2: clamp(1.95rem, 3.5vw, 3rem);
+  --font-h3: clamp(1.25rem, 1.6vw, 1.65rem);
+  --font-body-large: clamp(1.05rem, 1.4vw, 1.22rem);
+  --font-body: clamp(0.98rem, 0.35vw + 0.9rem, 1.06rem);
+  --font-small: 0.9rem;
+  --font-eyebrow: 0.8rem;
 
   /* Line Heights & Letter Spacings */
   --lh-tight: 1.12;
@@ -97,8 +97,8 @@
   --transition-normal: 220ms ease;
   --transition-smooth: 350ms cubic-bezier(0.16, 1, 0.3, 1);
 
-  --shadow-card: 0 12px 30px rgba(119, 119, 119, 0.055);
-  --shadow-card-hover: 0 20px 40px rgba(5, 5, 5, 0.1);
-  --shadow-glow: 0 10px 24px rgba(119, 119, 119, 0.2);
-  --shadow-glow-lg: 0 13px 28px rgba(119, 119, 119, 0.28);
+  --shadow-card: 0 12px 30px rgba(16, 54, 37, 0.055);
+  --shadow-card-hover: 0 20px 40px rgba(5, 42, 27, 0.12);
+  --shadow-glow: 0 10px 24px rgba(0, 143, 91, 0.2);
+  --shadow-glow-lg: 0 13px 28px rgba(0, 143, 91, 0.28);
 }

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ORIGIN = 'https://circuitwave.in';
+const ORIGIN = 'https://emraldtechnologies.vercel.app';
 
 const staticRoutes = [
   { path: '/', priority: '1.0', changefreq: 'weekly' },

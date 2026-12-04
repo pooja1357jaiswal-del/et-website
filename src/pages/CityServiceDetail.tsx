@@ -29,7 +29,7 @@ export const CityServiceDetail: React.FC = () => {
   return (
     <div>
       <SEO
-        title={`${marketLinkMeta.title} in ${market.name} | CircuitWave`}
+        title={`${marketLinkMeta.title} in ${market.name} | Emrald Technologies`}
         description={`${marketLinkMeta.title} for businesses in ${market.name} (${market.region}). ${market.description}`}
         path={getCityServicePath(market.slug, service.slug)}
       />
@@ -55,12 +55,12 @@ export const CityServiceDetail: React.FC = () => {
               {marketLinkMeta.title} for Businesses in <span style={{ color: '#050505' }}>{market.name}</span>
             </h1>
 
-            <p className="font-body-large" style={{ color: '#777777', marginBottom: '18px', maxWidth: '760px' }}>
+            <p className="font-body-large" style={{ color: '#050505', marginBottom: '18px', maxWidth: '760px' }}>
               {market.description}
             </p>
 
             <p style={{ fontSize: '0.9rem', color: '#050505', marginBottom: '28px', fontWeight: 600 }}>
-              Transparency note: CircuitWave delivers remotely across {market.name} and {market.region} and does not claim a local branch office where one is not listed.
+              Transparency note: Emrald Technologies delivers remotely across {market.name} and {market.region} and does not claim a local branch office where one is not listed.
             </p>
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
@@ -87,10 +87,10 @@ export const CityServiceDetail: React.FC = () => {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '18px' }}>
           {service.features.map((feat) => (
             <div key={feat} className="cw-surface-card" style={{ padding: '22px', display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
-              <CheckCircle2 size={18} color="#777777" style={{ flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
+              <CheckCircle2 size={18} color="#050505" style={{ flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
               <div>
                 <h3 style={{ fontSize: '1rem', fontWeight: 700, color: '#050505', marginBottom: 4 }}>{feat}</h3>
-                <p style={{ fontSize: '0.88rem', color: '#777777', margin: 0 }}>
+                <p style={{ fontSize: '0.88rem', color: '#050505', margin: 0 }}>
                   Configured for {market.name} buyer journeys, qualification rules, and measurable ROI reporting.
                 </p>
               </div>
@@ -111,7 +111,7 @@ export const CityServiceDetail: React.FC = () => {
             <article key={step.step} className="cw-surface-card" style={{ padding: '22px', background: '#FFFFFF', borderColor: '#D9D9D9' }}>
               <div style={{ fontSize: '1.4rem', fontWeight: 850, color: '#050505', marginBottom: 6 }}>{step.step}</div>
               <h3 style={{ fontSize: '1.05rem', fontWeight: 750, color: '#050505', marginBottom: 6 }}>{step.title}</h3>
-              <p style={{ fontSize: '0.88rem', color: '#777777', lineHeight: 1.6, margin: 0 }}>{step.desc}</p>
+              <p style={{ fontSize: '0.88rem', color: '#050505', lineHeight: 1.6, margin: 0 }}>{step.desc}</p>
             </article>
           ))}
         </div>

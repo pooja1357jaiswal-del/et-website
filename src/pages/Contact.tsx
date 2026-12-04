@@ -109,7 +109,7 @@ export const Contact: React.FC = () => {
 
   const buildInquirySummary = () => {
     const lines = [
-      `Hi CircuitWave Team,`,
+      `Hi Emrald Technologies Team,`,
       ``,
       `Name: ${formData.name.trim()}`,
       `Email: ${formData.email.trim()}`,
@@ -166,7 +166,7 @@ export const Contact: React.FC = () => {
     display: 'block',
     fontSize: '0.84rem',
     fontWeight: 700,
-    color: '#777777',
+    color: '#050505',
     marginBottom: '6px',
   };
 
@@ -180,11 +180,11 @@ export const Contact: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Contact & Book Free Strategy Call | CircuitWave"
-        description="Book a free strategy call and AI audit with CircuitWave. Reach us via WhatsApp (+91 81969 18851), email (contact@circuitwave.in), or our validated inquiry builder."
+        title="Contact & Book Free Strategy Call | Emrald Technologies"
+        description="Book a free strategy call and AI audit with Emrald Technologies. Reach us via WhatsApp (+91 83693 45458), email (emraldtechnologies.official@gmail.com), or our validated inquiry builder."
         path="/contact"
       />
-      <section className="cw-page-hero">
+      <section className="cw-page-hero" style={{ backgroundImage: "url('/images/contact/consultation.jpg')" }}>
         <Container style={{ position: 'relative', zIndex: 1 }}>
           <nav className="cw-breadcrumb" aria-label="Breadcrumb">
             <Link to="/"><HomeIcon size={15} aria-hidden="true" />Home</Link>
@@ -195,9 +195,9 @@ export const Contact: React.FC = () => {
           <div style={{ maxWidth: '840px' }}>
             <p className="font-eyebrow" style={{ marginBottom: 14 }}>Your Next Step</p>
             <h1 className="font-display" style={{ marginBottom: 18 }}>
-              Book Your Free <span style={{ color: '#050505' }}>Strategy Call &amp; AI Audit</span>
+              Book Your Free <span style={{ color: '#45eb9c' }}>Strategy Call &amp; AI Audit</span>
             </h1>
-            <p className="font-body-large" style={{ color: '#777777', maxWidth: '720px' }}>
+            <p className="font-body-large" style={{ color: '#ffffff', maxWidth: '720px' }}>
               Tell us where leads or manual operations are slowing you down. We&apos;ll map out a practical plan across
               AI automation, CRM/ERP, web development, or digital marketing. No commitment, no credit card.
             </p>
@@ -218,12 +218,21 @@ export const Contact: React.FC = () => {
           <div>
             <p className="font-eyebrow" style={{ marginBottom: 8 }}>Direct Channels</p>
             <h2 className="font-h3" style={{ fontSize: '1.6rem', marginBottom: 12 }}>
-              Reach CircuitWave Directly
+              Reach Emrald Technologies Directly
             </h2>
-            <p style={{ color: '#777777', fontSize: '0.96rem', lineHeight: 1.68, marginBottom: 24 }}>
-              Prefer starting directly on WhatsApp or email? Use any verified channel below. CircuitWave delivers remotely
+            <p style={{ color: '#050505', fontSize: '0.96rem', lineHeight: 1.68, marginBottom: 24 }}>
+              Prefer starting directly on WhatsApp or email? Use any verified channel below. Emrald Technologies delivers remotely
               across India and for international teams.
             </p>
+
+            <div style={{ borderRadius: '20px', overflow: 'hidden', border: '1px solid #D9D9D9', marginBottom: 22, aspectRatio: '16 / 9' }}>
+              <img
+                src="/images/contact/consultation.jpg"
+                alt="Emrald Technologies executive strategy consultation"
+                style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                loading="lazy"
+              />
+            </div>
 
             <div style={{ display: 'grid', gap: 14, marginBottom: 28 }}>
               <a
@@ -233,11 +242,11 @@ export const Contact: React.FC = () => {
                 className="cw-surface-card"
                 style={{ padding: '18px 20px', display: 'flex', alignItems: 'center', gap: 14 }}
               >
-                <span style={{ width: 44, height: 44, borderRadius: 12, background: '#FFFFFF', color: '#777777', display: 'grid', placeItems: 'center', flexShrink: 0 }}>
+                <span style={{ width: 44, height: 44, borderRadius: 12, background: '#FFFFFF', color: '#050505', display: 'grid', placeItems: 'center', flexShrink: 0 }}>
                   <MessageCircle size={22} aria-hidden="true" />
                 </span>
                 <div>
-                  <div style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#777777' }}>
+                  <div style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#050505' }}>
                     WhatsApp Strategy Desk
                   </div>
                   <div style={{ fontWeight: 750, color: '#050505', fontSize: '1rem' }}>{SITE_CONFIG.phoneDisplay}</div>
@@ -253,7 +262,7 @@ export const Contact: React.FC = () => {
                   <Mail size={22} aria-hidden="true" />
                 </span>
                 <div>
-                  <div style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#777777' }}>
+                  <div style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#050505' }}>
                     Email
                   </div>
                   <div style={{ fontWeight: 750, color: '#050505', fontSize: '1rem' }}>{SITE_CONFIG.email}</div>
@@ -269,7 +278,7 @@ export const Contact: React.FC = () => {
                   <Phone size={22} aria-hidden="true" />
                 </span>
                 <div>
-                  <div style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#777777' }}>
+                  <div style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#050505' }}>
                     Phone
                   </div>
                   <div style={{ fontWeight: 750, color: '#050505', fontSize: '1rem' }}>{SITE_CONFIG.phoneDisplay}</div>
@@ -281,7 +290,7 @@ export const Contact: React.FC = () => {
                   <Globe size={22} aria-hidden="true" />
                 </span>
                 <div>
-                  <div style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#777777' }}>
+                  <div style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#050505' }}>
                     Service Coverage
                   </div>
                   <div style={{ fontWeight: 750, color: '#050505', fontSize: '0.96rem' }}>
@@ -297,12 +306,12 @@ export const Contact: React.FC = () => {
             {readyToSend ? (
               <div style={{ display: 'grid', gap: 18 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-                  <CheckCircle2 size={34} color="#777777" aria-hidden="true" />
+                  <CheckCircle2 size={34} color="#050505" aria-hidden="true" />
                   <div>
                     <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#050505', margin: 0 }}>
                       Your Inquiry Is Ready to Send
                     </h3>
-                    <p style={{ margin: '4px 0 0', color: '#777777', fontSize: '0.9rem' }}>
+                    <p style={{ margin: '4px 0 0', color: '#050505', fontSize: '0.9rem' }}>
                       This static site formats your request directly for WhatsApp or Email so nothing is lost.
                     </p>
                   </div>
@@ -319,7 +328,7 @@ export const Contact: React.FC = () => {
                     fontFamily: 'inherit',
                     fontSize: '0.88rem',
                     lineHeight: 1.6,
-                    color: '#777777',
+                    color: '#050505',
                     margin: 0,
                   }}
                 >
@@ -346,7 +355,7 @@ export const Contact: React.FC = () => {
                       borderRadius: 999,
                       border: '1px solid rgba(119, 119, 119, 0.2)',
                       background: '#ffffff',
-                      color: '#777777',
+                      color: '#050505',
                       fontWeight: 730,
                       fontSize: '0.95rem',
                     }}
@@ -365,7 +374,7 @@ export const Contact: React.FC = () => {
                       borderRadius: 999,
                       border: '1px solid #D9D9D9',
                       background: '#FFFFFF',
-                      color: '#777777',
+                      color: '#050505',
                       fontWeight: 700,
                       fontSize: '0.88rem',
                       cursor: 'pointer',
@@ -400,7 +409,7 @@ export const Contact: React.FC = () => {
                   <h3 style={{ fontSize: '1.35rem', fontWeight: 780, color: '#050505', marginBottom: 4 }}>
                     Request Free Strategy Call
                   </h3>
-                  <p style={{ margin: 0, color: '#777777', fontSize: '0.88rem' }}>
+                  <p style={{ margin: 0, color: '#050505', fontSize: '0.88rem' }}>
                     Validated details are handed off directly to WhatsApp or Email.
                   </p>
                 </div>

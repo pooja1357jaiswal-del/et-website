@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { Navbar } from './components/navigation/Navbar';
 import { Footer } from './components/layout/Footer';
 import { WhatsAppFloat } from './components/layout/WhatsAppFloat';
+import { SpotlightEffects } from './components/ui/spotlight-card';
 import { Home } from './pages/Home';
 
 const Services = lazy(() => import('./pages/Services').then((m) => ({ default: m.Services })));
@@ -40,7 +41,7 @@ const PageLoader: React.FC = () => (
       display: 'grid',
       placeItems: 'center',
       padding: '140px 24px 60px',
-      color: '#777777',
+      color: '#050505',
       fontWeight: 600,
     }}
   >
@@ -51,6 +52,7 @@ const PageLoader: React.FC = () => (
 const RoutedApp: React.FC = () => {
   return (
     <>
+      <SpotlightEffects />
       <ScrollToTop />
       <a href="#main-content" className="cw-skip-link">
         Skip to main content

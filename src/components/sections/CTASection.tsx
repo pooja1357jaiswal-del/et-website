@@ -2,6 +2,7 @@ import React from 'react';
 import { PhoneCall, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '../layout/Container';
+import { LiquidButton } from '../ui/liquid-glass-button';
 import { SITE_CONFIG } from '../../data/siteConfig';
 
 export const CTASection: React.FC = () => {
@@ -11,7 +12,7 @@ export const CTASection: React.FC = () => {
         position: 'relative',
         padding: 'clamp(72px, 9vw, 118px) 0',
         overflow: 'hidden',
-        background: 'linear-gradient(115deg, #050505 0%, #050505 47%, #050505 100%)',
+        background: '#050505',
         color: '#ffffff',
         textAlign: 'center',
       }}
@@ -20,7 +21,7 @@ export const CTASection: React.FC = () => {
         <p
           style={{
             margin: '0 0 14px',
-            color: '#ffffff',
+            color: '#45eb9c',
             fontSize: '0.76rem',
             fontWeight: 800,
             letterSpacing: '0.15em',
@@ -41,20 +42,20 @@ export const CTASection: React.FC = () => {
             lineHeight: 1.12,
           }}
         >
-          Let&apos;s Build a System That Generates <span style={{ color: '#ffffff' }}>Leads for You 24/7</span>
+          Let&apos;s Build a System That Generates <span style={{ color: '#45eb9c' }}>Leads for You 24/7</span>
         </h2>
 
         <p
           style={{
             maxWidth: '780px',
             margin: '20px auto 0',
-            color: 'rgba(255, 255, 255, 0.92)',
+            color: '#ffffff',
             fontSize: 'clamp(1rem, 1.45vw, 1.2rem)',
             lineHeight: 1.65,
           }}
         >
-          Stop relying on referrals and word of mouth. CircuitWave builds AI-powered lead generation machines —
-          automated, always-on, and revenue-focused. First call is free.
+          Stop relying on referrals and word of mouth. {SITE_CONFIG.brandName} builds AI-powered lead generation
+          machines — automated, always-on, and revenue-focused. First call is free.
         </p>
 
         <div
@@ -67,28 +68,10 @@ export const CTASection: React.FC = () => {
             marginTop: '28px',
           }}
         >
-          <a
-            href={SITE_CONFIG.strategyCallUrl}
-            target="_blank"
-            rel="noreferrer"
-            style={{
-              display: 'inline-flex',
-              minHeight: '54px',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: '10px',
-              padding: '0 24px',
-              borderRadius: '999px',
-              background: '#ffffff',
-              color: '#050505',
-              fontSize: '0.96rem',
-              fontWeight: 730,
-              boxShadow: '0 10px 24px rgba(5, 5, 5, 0.12)',
-            }}
-          >
+          <LiquidButton href={SITE_CONFIG.strategyCallUrl} size="xxl">
             <PhoneCall size={17} aria-hidden="true" />
             Book Free Strategy Call
-          </a>
+          </LiquidButton>
           <Link
             to="/contact"
             style={{
@@ -98,9 +81,10 @@ export const CTASection: React.FC = () => {
               justifyContent: 'center',
               gap: '10px',
               padding: '0 24px',
-              border: '1px solid rgba(255, 255, 255, 0.65)',
+              border: '1px solid rgba(119, 228, 170, 0.3)',
               borderRadius: '999px',
-              color: '#ffffff',
+              background: 'rgba(0, 95, 60, 0.34)',
+              color: '#effff5',
               fontSize: '0.96rem',
               fontWeight: 730,
             }}
@@ -109,7 +93,7 @@ export const CTASection: React.FC = () => {
           </Link>
         </div>
 
-        <p style={{ margin: '18px 0 0', color: 'rgba(255, 255, 255, 0.85)', fontSize: '0.82rem' }}>
+        <p style={{ margin: '18px 0 0', color: '#9ca3af', fontSize: '0.82rem' }}>
           No commitment. No credit card. Just a conversation about your growth.
         </p>
       </Container>

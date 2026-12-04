@@ -10,8 +10,8 @@ export const Privacy: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Privacy Policy | CircuitWave Solutions LLP"
-        description="How CircuitWave Solutions LLP collects, uses, and protects information shared through our website and strategy consultations."
+        title="Privacy Policy | Emrald Technologies"
+        description="How Emrald Technologies collects, uses, and protects information shared through our website and strategy consultations."
         path="/privacy"
       />
       <section className="cw-page-hero">
@@ -23,14 +23,14 @@ export const Privacy: React.FC = () => {
           </nav>
           <p className="font-eyebrow" style={{ marginBottom: 12 }}>Legal</p>
           <h1 className="font-h1" style={{ marginBottom: 14 }}>Privacy Policy</h1>
-          <p className="font-body-large" style={{ color: '#777777' }}>
+          <p className="font-body-large" style={{ color: '#050505' }}>
             How {SITE_CONFIG.legalName} collects, uses, and protects information shared through our website and strategy calls.
           </p>
         </Container>
       </section>
 
       <Section containerSize="narrow">
-        <div style={{ display: 'grid', gap: 26, color: '#777777', lineHeight: 1.75 }}>
+        <div style={{ display: 'grid', gap: 26, color: '#050505', lineHeight: 1.75 }}>
           <section>
             <h2 className="font-h3" style={{ marginBottom: 8 }}>1. Information You Share</h2>
             <p>

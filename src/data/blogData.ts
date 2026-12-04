@@ -1,4 +1,4 @@
-export interface BlogPost {
+﻿export interface BlogPost {
   id: string;
   slug: string;
   title: string;
@@ -27,13 +27,13 @@ export const blogPostsList: BlogPost[] = [
     id: '1',
     slug: 'speed-to-lead-guide-30-second-response',
     title: 'Speed to Lead: The 30-Second Response Guide for Paid Leads',
-    excerpt: 'A practical, evidence-led playbook for acknowledging, qualifying, and routing paid leads within 30 seconds—without sacrificing consent, context, or lead quality.',
+    excerpt: 'A practical, evidence-led playbook for acknowledging, qualifying, and routing paid leads within 30 secondsâ€”without sacrificing consent, context, or lead quality.',
     category: 'Speed to Lead',
     tags: ['Speed to Lead', 'Lead Response', 'Sales Automation'],
     date: 'October 2, 2026',
     readTime: '11 min read',
     author: {
-      name: 'CircuitWave Growth Team',
+      name: 'Emrald Technologies Growth Team',
       role: 'Lead Generation & RevOps Strategists'
     },
     content: {
@@ -82,13 +82,13 @@ export const blogPostsList: BlogPost[] = [
     id: '2',
     slug: 'meta-ads-speed-to-lead-instant-forms-crm',
     title: 'Meta Ads Speed to Lead: Instant Forms to CRM in 30 Seconds',
-    excerpt: 'How to turn a Meta Instant Form submission into a fast, contextual conversation—and feed real lead quality back into campaign optimisation.',
+    excerpt: 'How to turn a Meta Instant Form submission into a fast, contextual conversationâ€”and feed real lead quality back into campaign optimisation.',
     category: 'Meta Ads',
     tags: ['Meta Ads', 'Instant Forms', 'CRM Integration'],
     date: 'October 1, 2026',
     readTime: '10 min read',
     author: {
-      name: 'CircuitWave Ad Tech',
+      name: 'Emrald Technologies Ad Tech',
       role: 'Performance Marketing Engineers'
     },
     content: {
@@ -120,13 +120,13 @@ export const blogPostsList: BlogPost[] = [
     id: '3',
     slug: 'google-ads-speed-to-lead-webhook-enhanced-conversions',
     title: 'Google Ads Speed to Lead: Webhooks, CRM, and Offline Results',
-    excerpt: 'A complete operating model for Google-hosted lead forms and website forms—from capture and fast response to Enhanced Conversions for Leads.',
+    excerpt: 'A complete operating model for Google-hosted lead forms and website formsâ€”from capture and fast response to Enhanced Conversions for Leads.',
     category: 'Google Ads',
     tags: ['Google Ads', 'Lead Form Assets', 'Enhanced Conversions'],
     date: 'September 30, 2026',
     readTime: '11 min read',
     author: {
-      name: 'CircuitWave Ad Tech',
+      name: 'Emrald Technologies Ad Tech',
       role: 'Search Acquisition Specialists'
     },
     content: {
@@ -164,7 +164,7 @@ export const blogPostsList: BlogPost[] = [
     date: 'September 29, 2026',
     readTime: '9 min read',
     author: {
-      name: 'CircuitWave Strategy',
+      name: 'Emrald Technologies Strategy',
       role: 'Conversion Optimization Team'
     },
     content: {
@@ -195,11 +195,11 @@ export const blogPostsList: BlogPost[] = [
     date: 'September 28, 2026',
     readTime: '12 min read',
     author: {
-      name: 'CircuitWave RevOps',
+      name: 'Emrald Technologies RevOps',
       role: 'Operations Engineers'
     },
     content: {
-      intro: 'Standard Operating Procedures (SOPs) turn ad-hoc sales attempts into a repeatable revenue machine. This template provides the exact workflow CircuitWave deploys for high-growth clients.',
+      intro: 'Standard Operating Procedures (SOPs) turn ad-hoc sales attempts into a repeatable revenue machine. This template provides the exact workflow Emrald Technologies deploys for high-growth clients.',
       sections: [
         {
           heading: 'The 5-Minute Escalation Matrix',
@@ -222,25 +222,25 @@ export const blogPostsList: BlogPost[] = [
     id: '6',
     slug: 'website-cost-india-2026',
     title: 'How Much Does a Website Cost in India? (2026 Complete Guide)',
-    excerpt: 'Thinking about getting a website built in India? This guide covers real pricing for every type — from a ₹15,000 business site to a ₹5L+ web app — so you never get overcharged.',
+    excerpt: 'Thinking about getting a website built in India? This guide covers real pricing for every type â€” from a â‚¹15,000 business site to a â‚¹5L+ web app â€” so you never get overcharged.',
     category: 'Website Cost India',
     tags: ['Website Cost India', 'Web Development', 'Website Pricing'],
     date: 'April 20, 2026',
     readTime: '9 min read',
     author: {
-      name: 'CircuitWave Engineering',
+      name: 'Emrald Technologies Engineering',
       role: 'Web & App Development Leads'
     },
     content: {
-      intro: 'Website pricing in India ranges dramatically from ₹10,000 freelancers to ₹10,00,000+ digital agencies. Understanding what drives these costs ensures your business gets true value rather than broken code.',
+      intro: 'Website pricing in India ranges dramatically from â‚¹10,000 freelancers to â‚¹10,00,000+ digital agencies. Understanding what drives these costs ensures your business gets true value rather than broken code.',
       sections: [
         {
           heading: 'The 4 Tiers of Website Development in India',
           paragraphs: [
-            '1. Basic Brochure Websites (₹15,000 - ₹35,000): Suitable for small local shops requiring simple static pages and contact details.',
-            '2. High-Converting Custom Business Websites (₹40,000 - ₹1,20,000): Built with custom React/Next.js stacks, SEO schema, sub-second speed, and lead-capture pipelines.',
-            '3. E-commerce & Multi-Vendor Portals (₹80,000 - ₹3,00,000): Full product catalogs, payment gateways, inventory management, and shipping integrations.',
-            '4. Custom SaaS Web Applications & Enterprise Portals (₹2,50,000 - ₹10,00,000+): Multi-tenant architecture, role-based controls, AI integration, and high-concurrency cloud backends.'
+            '1. Basic Brochure Websites (â‚¹15,000 - â‚¹35,000): Suitable for small local shops requiring simple static pages and contact details.',
+            '2. High-Converting Custom Business Websites (â‚¹40,000 - â‚¹1,20,000): Built with custom React/Next.js stacks, SEO schema, sub-second speed, and lead-capture pipelines.',
+            '3. E-commerce & Multi-Vendor Portals (â‚¹80,000 - â‚¹3,00,000): Full product catalogs, payment gateways, inventory management, and shipping integrations.',
+            '4. Custom SaaS Web Applications & Enterprise Portals (â‚¹2,50,000 - â‚¹10,00,000+): Multi-tenant architecture, role-based controls, AI integration, and high-concurrency cloud backends.'
           ]
         },
         {
@@ -268,7 +268,7 @@ export const blogPostsList: BlogPost[] = [
     date: 'April 15, 2026',
     readTime: '8 min read',
     author: {
-      name: 'CircuitWave Enterprise Solutions',
+      name: 'Emrald Technologies Enterprise Solutions',
       role: 'Healthcare Systems Architects'
     },
     content: {
@@ -293,13 +293,13 @@ export const blogPostsList: BlogPost[] = [
     id: '8',
     slug: 'ai-chatbot-lead-generation-india',
     title: 'AI Chatbot for Lead Generation in India: Complete Guide (2026)',
-    excerpt: 'AI chatbots are now the fastest way to capture, qualify, and follow up with leads — especially via WhatsApp. Here\'s how Indian businesses are using them to 3× their lead conversion.',
+    excerpt: 'AI chatbots are now the fastest way to capture, qualify, and follow up with leads â€” especially via WhatsApp. Here\'s how Indian businesses are using them to 3Ã— their lead conversion.',
     category: 'AI Chatbot',
     tags: ['AI Chatbot', 'Lead Generation', 'WhatsApp Bot'],
     date: 'April 10, 2026',
     readTime: '8 min read',
     author: {
-      name: 'CircuitWave AI Lab',
+      name: 'Emrald Technologies AI Lab',
       role: 'Automation & LLM Engineers'
     },
     content: {
@@ -324,13 +324,13 @@ export const blogPostsList: BlogPost[] = [
     id: '9',
     slug: 'erp-for-manufacturers-india',
     title: 'ERP for Manufacturers in India: What You Need, What It Costs (2026)',
-    excerpt: 'Most Indian manufacturers still run on Excel and WhatsApp. Here\'s why a proper ERP pays for itself — and how to choose one that actually fits a manufacturing business.',
+    excerpt: 'Most Indian manufacturers still run on Excel and WhatsApp. Here\'s why a proper ERP pays for itself â€” and how to choose one that actually fits a manufacturing business.',
     category: 'ERP India',
     tags: ['ERP India', 'Manufacturing ERP', 'Factory Software'],
     date: 'April 5, 2026',
     readTime: '9 min read',
     author: {
-      name: 'CircuitWave Enterprise Solutions',
+      name: 'Emrald Technologies Enterprise Solutions',
       role: 'ERP Solutions Engineers'
     },
     content: {
@@ -361,7 +361,7 @@ export const blogPostsList: BlogPost[] = [
     date: 'March 18, 2026',
     readTime: '6 min read',
     author: {
-      name: 'CircuitWave Editorial',
+      name: 'Emrald Technologies Editorial',
       role: 'Regional Business Consultants'
     },
     content: {
@@ -371,7 +371,7 @@ export const blogPostsList: BlogPost[] = [
           heading: 'Why Local Industrial Businesses Need Global-Standard Web Experiences',
           paragraphs: [
             'Global procurement teams and B2B buyers judge supplier credibility based on their digital presence. A sluggish, outdated website creates friction and loses valuable export contracts.',
-            'CircuitWave delivers international-grade, lightning-fast web platforms with dark-mode elegance, product catalogs, and automated B2B inquiry routing.'
+            'Emrald Technologies delivers international-grade, lightning-fast web platforms with dark-mode elegance, product catalogs, and automated B2B inquiry routing.'
           ]
         }
       ],
@@ -384,15 +384,15 @@ export const blogPostsList: BlogPost[] = [
   },
   {
     id: '11',
-    slug: 'ai-chatbot-lead-qualification-circuitwave',
-    title: 'Stop Losing Leads at 2 AM: How CircuitWave\'s AI Chatbot Qualifies Prospects While You Sleep',
-    excerpt: 'What if your website could have meaningful sales conversations, collect contact details, and book calls — all without a single human on your team? That\'s exactly what CircuitWave\'s AI chatbot does, 24/7.',
+    slug: 'ai-chatbot-lead-qualification-Emrald Technologies',
+    title: 'Stop Losing Leads at 2 AM: How Emrald Technologies\'s AI Chatbot Qualifies Prospects While You Sleep',
+    excerpt: 'What if your website could have meaningful sales conversations, collect contact details, and book calls â€” all without a single human on your team? That\'s exactly what Emrald Technologies\'s AI chatbot does, 24/7.',
     category: 'AI Chatbot',
     tags: ['AI Chatbot', 'Lead Generation', 'Sales Automation'],
     date: 'February 25, 2026',
     readTime: '7 min read',
     author: {
-      name: 'CircuitWave AI Lab',
+      name: 'Emrald Technologies AI Lab',
       role: 'Automation Architects'
     },
     content: {
@@ -401,7 +401,7 @@ export const blogPostsList: BlogPost[] = [
         {
           heading: 'Autonomous 24/7 Sales Engagement',
           paragraphs: [
-            'CircuitWave AI agents proactively greet late-night visitors, answer specific technical questions using internal documentation, and guide users directly to calendar booking or WhatsApp conversation.',
+            'Emrald Technologies AI agents proactively greet late-night visitors, answer specific technical questions using internal documentation, and guide users directly to calendar booking or WhatsApp conversation.',
             'When your sales team starts their morning, their calendars are already populated with qualified meetings.'
           ]
         }
@@ -423,7 +423,7 @@ export const blogPostsList: BlogPost[] = [
     date: 'January 10, 2026',
     readTime: '5 min read',
     author: {
-      name: 'CircuitWave Engineering',
+      name: 'Emrald Technologies Engineering',
       role: 'Systems Architecture Team'
     },
     content: {
@@ -454,7 +454,7 @@ export const blogPostsList: BlogPost[] = [
     date: 'January 8, 2026',
     readTime: '6 min read',
     author: {
-      name: 'CircuitWave Engineering',
+      name: 'Emrald Technologies Engineering',
       role: 'Frontend Specialists'
     },
     content: {
@@ -487,7 +487,7 @@ export const blogPostsList: BlogPost[] = [
     date: 'January 5, 2026',
     readTime: '8 min read',
     author: {
-      name: 'CircuitWave Strategy',
+      name: 'Emrald Technologies Strategy',
       role: 'Growth Consultants'
     },
     content: {

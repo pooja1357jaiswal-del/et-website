@@ -60,7 +60,7 @@ export const MediaWithFallback: React.FC<MediaWithFallbackProps> = ({
               borderRadius: '999px',
               background: '#FFFFFF',
               border: '1px solid #D9D9D9',
-              color: '#777777',
+              color: '#050505',
               fontWeight: 700,
               fontSize: '0.86rem',
               whiteSpace: 'nowrap',
@@ -80,14 +80,14 @@ export const MediaWithFallback: React.FC<MediaWithFallbackProps> = ({
     return (
       <div
         role="img"
-        aria-label={alt || fallbackLabel || 'CircuitWave visual'}
+        aria-label={alt || fallbackLabel || 'Emrald Technologies visual'}
         className={className}
         style={{
           ...variantStyle,
           ...style,
         }}
       >
-        {fallbackLabel || alt || 'CircuitWave'}
+        {fallbackLabel || alt || 'Emrald Technologies'}
       </div>
     );
   }

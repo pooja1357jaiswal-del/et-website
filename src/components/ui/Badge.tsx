@@ -3,7 +3,7 @@ import React from 'react';
 interface BadgeProps {
   children: React.ReactNode;
   icon?: React.ReactNode;
-  variant?: 'cyan' | 'teal' | 'purple' | 'outline' | 'green';
+  variant?: 'cyan' | 'teal' | 'purple' | 'outline' | 'orange' | 'green' | 'dark-green';
 }
 
 export const Badge: React.FC<BadgeProps> = ({
@@ -12,18 +12,18 @@ export const Badge: React.FC<BadgeProps> = ({
   variant = 'green',
 }) => {
   const getBadgeStyle = (): React.CSSProperties => {
-    let bg = '#ffffff';
-    let border = '#D9D9D9';
-    let color = '#050505';
+    let bg = '#eefbf4';
+    let border = '#a7f3d0';
+    let color = '#006b45';
 
-    if (variant === 'green') {
-      bg = '#ffffff';
-      border = '#D9D9D9';
-      color = '#050505';
+    if (variant === 'dark-green') {
+      bg = 'rgba(255, 255, 255, 0.05)';
+      border = 'rgba(117, 230, 169, 0.25)';
+      color = '#45eb9c';
     } else if (variant === 'outline') {
       bg = '#ffffff';
-      border = '#D9D9D9';
-      color = '#777777';
+      border = '#d9d9d9';
+      color = '#4b5563';
     }
 
     return {

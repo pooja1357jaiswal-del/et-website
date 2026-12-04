@@ -58,7 +58,7 @@ const renderServiceSpecialtyBlock = (slug: string) => {
             <h3 style={{ fontSize: '1.28rem', fontWeight: 760, color: '#050505', marginBottom: 8 }}>
               AI Live Calling Agent
             </h3>
-            <p style={{ color: '#777777', fontSize: '0.95rem', marginBottom: 16 }}>
+            <p style={{ color: '#050505', fontSize: '0.95rem', marginBottom: 16 }}>
               Voice agent that answers calls, qualifies leads, and books meetings with natural conversation.
             </p>
             <ul style={{ listStyle: 'none', display: 'grid', gap: 10 }}>
@@ -67,8 +67,8 @@ const renderServiceSpecialtyBlock = (slug: string) => {
                 'Call summaries and CRM handoff',
                 'Analytics and iteration for higher conversion',
               ].map((pt) => (
-                <li key={pt} style={{ display: 'flex', gap: 8, color: '#777777', fontSize: '0.9rem' }}>
-                  <Check size={16} color="#777777" style={{ flexShrink: 0, marginTop: 3 }} />
+                <li key={pt} style={{ display: 'flex', gap: 8, color: '#050505', fontSize: '0.9rem' }}>
+                  <Check size={16} color="#050505" style={{ flexShrink: 0, marginTop: 3 }} />
                   <span>{pt}</span>
                 </li>
               ))}
@@ -82,7 +82,7 @@ const renderServiceSpecialtyBlock = (slug: string) => {
             <h3 style={{ fontSize: '1.28rem', fontWeight: 760, color: '#050505', marginBottom: 8 }}>
               Chatbots for WhatsApp &amp; Instagram DM
             </h3>
-            <p style={{ color: '#777777', fontSize: '0.95rem', marginBottom: 16 }}>
+            <p style={{ color: '#050505', fontSize: '0.95rem', marginBottom: 16 }}>
               Smart chatbots that handle FAQs, capture leads, and route to human support when needed.
             </p>
             <ul style={{ listStyle: 'none', display: 'grid', gap: 10 }}>
@@ -91,8 +91,8 @@ const renderServiceSpecialtyBlock = (slug: string) => {
                 'Automated flows, templates, and persistent context',
                 'Notifications and analytics dashboards',
               ].map((pt) => (
-                <li key={pt} style={{ display: 'flex', gap: 8, color: '#777777', fontSize: '0.9rem' }}>
-                  <Check size={16} color="#777777" style={{ flexShrink: 0, marginTop: 3 }} />
+                <li key={pt} style={{ display: 'flex', gap: 8, color: '#050505', fontSize: '0.9rem' }}>
+                  <Check size={16} color="#050505" style={{ flexShrink: 0, marginTop: 3 }} />
                   <span>{pt}</span>
                 </li>
               ))}
@@ -126,7 +126,7 @@ const renderServiceSpecialtyBlock = (slug: string) => {
                 MODULE 0{idx + 1}
               </span>
               <h3 style={{ fontSize: '1.15rem', fontWeight: 760, color: '#050505', margin: '8px 0 8px' }}>{mod.title}</h3>
-              <p style={{ color: '#777777', fontSize: '0.92rem', lineHeight: 1.6, margin: 0 }}>{mod.desc}</p>
+              <p style={{ color: '#050505', fontSize: '0.92rem', lineHeight: 1.6, margin: 0 }}>{mod.desc}</p>
             </article>
           ))}
         </div>
@@ -154,7 +154,7 @@ const renderServiceSpecialtyBlock = (slug: string) => {
             <article key={item.label} className="cw-surface-card" style={{ padding: '26px', background: '#FFFFFF', borderColor: '#D9D9D9' }}>
               <Badge variant="green">{item.timing}</Badge>
               <h3 style={{ fontSize: '1.2rem', fontWeight: 760, color: '#050505', margin: '14px 0 8px' }}>{item.label}</h3>
-              <p style={{ color: '#777777', fontSize: '0.94rem', lineHeight: 1.65, margin: 0 }}>{item.desc}</p>
+              <p style={{ color: '#050505', fontSize: '0.94rem', lineHeight: 1.65, margin: 0 }}>{item.desc}</p>
             </article>
           ))}
         </div>
@@ -183,7 +183,7 @@ const renderServiceSpecialtyBlock = (slug: string) => {
           <article key={stage.step} className="cw-surface-card" style={{ padding: '24px' }}>
             <div style={{ fontSize: '1.35rem', fontWeight: 850, color: '#050505', marginBottom: '8px' }}>{stage.step}</div>
             <h3 style={{ fontSize: '1.12rem', fontWeight: 760, color: '#050505', marginBottom: '8px' }}>{stage.title}</h3>
-            <p style={{ color: '#777777', fontSize: '0.92rem', lineHeight: 1.6, margin: 0 }}>{stage.desc}</p>
+            <p style={{ color: '#050505', fontSize: '0.92rem', lineHeight: 1.6, margin: 0 }}>{stage.desc}</p>
           </article>
         ))}
       </div>
@@ -205,7 +205,7 @@ export const ServiceDetail: React.FC = () => {
   return (
     <div>
       <SEO
-        title={`${service.title} | CircuitWave Services`}
+        title={`${service.title} | Emrald Technologies Services`}
         description={service.description}
         path={`/services/${service.slug}`}
         structuredData={{
@@ -216,7 +216,7 @@ export const ServiceDetail: React.FC = () => {
           provider: {
             '@type': 'Organization',
             name: SITE_CONFIG.legalName,
-            url: 'https://circuitwave.in',
+            url: 'https://emraldtechnologies.vercel.app',
           },
           areaServed: 'India',
         }}
@@ -242,7 +242,7 @@ export const ServiceDetail: React.FC = () => {
               {service.title}
             </h1>
 
-            <p className="font-body-large" style={{ color: '#777777', marginBottom: '28px', maxWidth: '740px' }}>
+            <p className="font-body-large" style={{ color: '#050505', marginBottom: '28px', maxWidth: '740px' }}>
               {service.description}
             </p>
 
@@ -274,9 +274,9 @@ export const ServiceDetail: React.FC = () => {
             </div>
             <p className="font-eyebrow" style={{ marginBottom: 10 }}>Service Overview</p>
             <h2 className="font-h3" style={{ fontSize: '1.5rem', marginBottom: 12 }}>
-              Why businesses choose CircuitWave for {service.title}
+              Why businesses choose Emrald Technologies for {service.title}
             </h2>
-            <p style={{ color: '#777777', fontSize: '0.98rem', lineHeight: 1.7, marginBottom: 16 }}>
+            <p style={{ color: '#050505', fontSize: '0.98rem', lineHeight: 1.7, marginBottom: 16 }}>
               {service.shortDescription}
             </p>
             <Link to="/case-studies" style={{ color: '#050505', fontWeight: 730, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
@@ -311,14 +311,14 @@ export const ServiceDetail: React.FC = () => {
                       flexShrink: 0,
                       borderRadius: '50%',
                       background: '#FFFFFF',
-                      color: '#777777',
+                      color: '#050505',
                       display: 'grid',
                       placeItems: 'center',
                     }}
                   >
                     <X size={15} aria-hidden="true" />
                   </span>
-                  <p style={{ margin: 0, color: '#777777', fontSize: '0.95rem', lineHeight: 1.55 }}>{problem}</p>
+                  <p style={{ margin: 0, color: '#050505', fontSize: '0.95rem', lineHeight: 1.55 }}>{problem}</p>
                 </div>
               ))}
             </div>
@@ -357,7 +357,7 @@ export const ServiceDetail: React.FC = () => {
             >
               <span
                 style={{
-                  color: '#777777',
+                  color: '#050505',
                   padding: '6px',
                   borderRadius: '10px',
                   backgroundColor: '#FFFFFF',
@@ -370,7 +370,7 @@ export const ServiceDetail: React.FC = () => {
                 <h3 style={{ fontWeight: 700, fontSize: '1.02rem', color: '#050505', marginBottom: 4 }}>
                   {feature}
                 </h3>
-                <p style={{ fontSize: '0.88rem', color: '#777777', margin: 0 }}>
+                <p style={{ fontSize: '0.88rem', color: '#050505', margin: 0 }}>
                   Custom-configured around your team workflow, tracking, and conversion goals.
                 </p>
               </div>
@@ -421,7 +421,7 @@ export const ServiceDetail: React.FC = () => {
               <h3 style={{ fontSize: '1.06rem', fontWeight: 750, color: '#050505', marginBottom: 6 }}>
                 {m.title}
               </h3>
-              <p style={{ fontSize: '0.88rem', color: '#777777', lineHeight: 1.6, margin: 0 }}>
+              <p style={{ fontSize: '0.88rem', color: '#050505', lineHeight: 1.6, margin: 0 }}>
                 {m.desc}
               </p>
             </article>
@@ -455,7 +455,7 @@ export const ServiceDetail: React.FC = () => {
                   <span>{rel.badgeText}</span>
                 </div>
                 <h3 style={{ fontSize: '1.2rem', fontWeight: 760, color: '#050505', marginBottom: 8 }}>{rel.title}</h3>
-                <p style={{ color: '#777777', fontSize: '0.92rem', lineHeight: 1.6, marginBottom: 16 }}>
+                <p style={{ color: '#050505', fontSize: '0.92rem', lineHeight: 1.6, marginBottom: 16 }}>
                   {rel.shortDescription}
                 </p>
               </div>
