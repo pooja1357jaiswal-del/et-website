@@ -292,10 +292,13 @@ export const Home: React.FC = () => {
             </h1>
             <p className="cw-hero-description">
               Emrald Technologies helps businesses <strong>build, automate, and scale</strong> through powerful digital
-              experiences, AI-driven solutions. From <strong>websites and apps</strong> to{' '}
-              <strong>WhatsApp automation, Voice agent, Digital marketing,</strong> and <strong>custom software</strong>,
-              we deliver end-to-end technology solutions designed to improve efficiency, strengthen customer engagement
-              and accelerate business growth.
+              experiences and AI-driven systems.{' '}
+              <span className="cw-hero-desc-extended">
+                From <strong>websites and apps</strong> to{' '}
+                <strong>WhatsApp automation, Voice agent, Digital marketing,</strong> and <strong>custom software</strong>,
+                we deliver end-to-end technology solutions designed to improve efficiency, strengthen customer engagement
+                and accelerate business growth.
+              </span>
             </p>
             <div className="cw-hero-actions">
               <LiquidButton href={SITE_CONFIG.strategyCallUrl} size="xxl">

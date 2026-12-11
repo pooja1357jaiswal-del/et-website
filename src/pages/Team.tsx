@@ -89,7 +89,7 @@ export const Team: React.FC = () => {
           align="left"
         />
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))', gap: '28px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: '28px' }}>
           <article
             className="cw-surface-card"
             style={{
@@ -100,10 +100,10 @@ export const Team: React.FC = () => {
               flexDirection: 'column',
             }}
           >
-            <div style={{ position: 'relative', aspectRatio: '4 / 4.1', background: '#070b0a', overflow: 'hidden' }}>
+            <div style={{ position: 'relative', aspectRatio: '4 / 4.1', background: '#000000', overflow: 'hidden' }}>
               <img
                 src="/images/team/leadership-portrait.jpg"
-                alt="Founder and CEO of Emrald Technologies"
+                alt="Pooja Jaiswal — Founder and CEO of Emrald Technologies"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
                 loading="lazy"
               />
@@ -133,45 +133,46 @@ export const Team: React.FC = () => {
             </div>
           </article>
 
-          <article className="cw-surface-card" style={{ padding: '32px', borderColor: '#D9D9D9', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-            <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginBottom: 20 }}>
-                <div
-                  style={{
-                    width: 62,
-                    height: 62,
-                    borderRadius: '50%',
-                    background: 'linear-gradient(135deg, #050505, #008f5b)',
-                    color: '#ffffff',
-                    display: 'grid',
-                    placeItems: 'center',
-                    fontSize: '1.15rem',
-                    fontWeight: 800,
-                    flexShrink: 0,
-                  }}
-                  aria-hidden="true"
-                >
-                  SJ
-                </div>
-                <div>
-                  <Badge variant="green">Co-Founder</Badge>
-                  <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#050505', marginTop: 8 }}>
-                    Sandhya Jaiswal
-                  </h3>
-                  <p style={{ margin: 0, color: '#008f5b', fontSize: '0.94rem', fontWeight: 700 }}>
-                    Co-Founder &amp; Chief Technology Architect
-                  </p>
-                </div>
+          <article
+            className="cw-surface-card"
+            style={{
+              padding: '0',
+              borderColor: '#D9D9D9',
+              overflow: 'hidden',
+              display: 'flex',
+              flexDirection: 'column',
+            }}
+          >
+            <div style={{ position: 'relative', aspectRatio: '4 / 4.1', background: '#000000', overflow: 'hidden' }}>
+              <img
+                src="/images/team/sandhya-jaiswal.jpg"
+                alt="Sandhya Jaiswal — Co-Founder and Head of Marketing at Emrald Technologies"
+                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
+                loading="lazy"
+              />
+              <div
+                style={{
+                  position: 'absolute',
+                  inset: 'auto 0 0 0',
+                  padding: '32px 24px 18px',
+                  background: 'linear-gradient(180deg, transparent 0%, rgba(5, 5, 5, 0.94) 72%)',
+                }}
+              >
+                <Badge variant="green">Co-Founder</Badge>
+                <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#ffffff', marginTop: 8, marginBottom: 2 }}>
+                  Sandhya Jaiswal
+                </h3>
+                <p style={{ margin: 0, color: '#45eb9c', fontSize: '0.92rem', fontWeight: 600 }}>
+                  Co-Founder &amp; Head of Marketing
+                </p>
               </div>
-              <p style={{ color: '#050505', fontSize: '0.98rem', lineHeight: 1.7, margin: 0 }}>
-                Architects full-stack web platforms, custom CRM/ERP infrastructure, AI Voice Calling Agents, and
-                WhatsApp automation pipelines across React, Next.js, TypeScript, and cloud infrastructure — built for
-                speed, security, and long-term scale.
-              </p>
             </div>
-            <div style={{ marginTop: 24, paddingTop: 18, borderTop: '1px solid #EAEAEA', display: 'flex', flexWrap: 'wrap', gap: '12px', justifyContent: 'space-between', fontSize: '0.88rem', color: '#008f5b', fontWeight: 750 }}>
-              <span>52+ Systems Shipped</span>
-              <span>99.9% Uptime Architecture</span>
+            <div style={{ padding: '24px 26px 28px', flex: 1 }}>
+              <p style={{ color: '#050505', fontSize: '0.98rem', lineHeight: 1.7, margin: 0 }}>
+                Leads marketing and brand growth at Emrald Technologies, focusing on strategic positioning, market
+                communication, and customer engagement — building meaningful connections between intelligent technology
+                and the businesses that benefit from it.
+              </p>
             </div>
           </article>
         </div>

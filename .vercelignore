@@ -1,0 +1,11 @@
+# Exclude local secrets, VCS, editor config, and docs from Vercel deployment
+.git
+.gitignore
+.env
+.env.local
+.env.*.local
+!.env.example
+.vscode
+.idea
+*.log
+DEPLOYMENT_GUIDE.md

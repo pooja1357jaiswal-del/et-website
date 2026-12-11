@@ -1908,6 +1908,11 @@
   color: #050505;
 }
 
+.cw-problems .cw-section-heading h2,
+.cw-section-heading-light h2 {
+  color: #ffffff !important;
+}
+
 .cw-about-copy > p,
 .cw-about-copy > p strong,
 .cw-section-heading > p:last-child,
@@ -2137,8 +2142,17 @@
 
   .cw-hero {
     min-height: 100svh;
-    padding-top: 96px;
-    padding-bottom: 68px;
+    padding-top: 108px;
+    padding-bottom: 92px;
+  }
+
+  .cw-hero-proof {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .cw-hero-desc-extended {
+    display: none;
   }
 
   .cw-hero-shape-left {

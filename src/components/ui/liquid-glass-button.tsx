@@ -99,42 +99,6 @@ export interface LiquidButtonProps
   rel?: string;
 }
 
-function GlassFilter({ filterId }: { filterId: string }) {
-  return (
-    <svg className="hidden" aria-hidden="true">
-      <defs>
-        <filter
-          id={filterId}
-          x="0%"
-          y="0%"
-          width="100%"
-          height="100%"
-          colorInterpolationFilters="sRGB"
-        >
-          <feTurbulence
-            type="fractalNoise"
-            baseFrequency="0.05 0.05"
-            numOctaves="1"
-            seed="1"
-            result="turbulence"
-          />
-          <feGaussianBlur in="turbulence" stdDeviation="2" result="blurredNoise" />
-          <feDisplacementMap
-            in="SourceGraphic"
-            in2="blurredNoise"
-            scale="70"
-            xChannelSelector="R"
-            yChannelSelector="B"
-            result="displaced"
-          />
-          <feGaussianBlur in="displaced" stdDeviation="4" result="finalBlur" />
-          <feComposite in="finalBlur" in2="finalBlur" operator="over" />
-        </filter>
-      </defs>
-    </svg>
-  );
-}
-
 function LiquidButton({
   className,
   variant,
@@ -147,24 +111,15 @@ function LiquidButton({
   children,
   ...props
 }: LiquidButtonProps) {
-  const rawId = React.useId();
-  const filterId = `cw-glass-${rawId.replace(/:/g, "")}`;
-
   const innerContent = (
     <>
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 rounded-full shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.65),inset_0_-2px_4px_rgba(0,75,46,0.35),0_0_16px_rgba(69,235,156,0.28)]"
-      />
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 isolate z-0 overflow-hidden rounded-full opacity-55"
-        style={{ backdropFilter: `url("#${filterId}")` }}
+        className="pointer-events-none absolute inset-0 z-0 rounded-full bg-gradient-to-b from-white/25 via-transparent to-black/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.65),0_8px_22px_rgba(0,143,91,0.28)]"
       />
       <span className="pointer-events-none relative z-10 inline-flex items-center justify-center gap-2">
         {children}
       </span>
-      <GlassFilter filterId={filterId} />
     </>
   );
 
@@ -200,17 +155,11 @@ function LiquidButton({
         <>
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 z-0 rounded-full shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.65),inset_0_-2px_4px_rgba(0,75,46,0.35),0_0_16px_rgba(69,235,156,0.28)]"
-          />
-          <span
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 isolate z-0 overflow-hidden rounded-full opacity-55"
-            style={{ backdropFilter: `url("#${filterId}")` }}
+            className="pointer-events-none absolute inset-0 z-0 rounded-full bg-gradient-to-b from-white/25 via-transparent to-black/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.65),0_8px_22px_rgba(0,143,91,0.28)]"
           />
           <span className="pointer-events-none relative z-10 inline-flex items-center justify-center gap-2">
             {childEl.props.children}
           </span>
-          <GlassFilter filterId={filterId} />
         </>
       ),
     });
