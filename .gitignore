@@ -1,33 +1,15 @@
-# Dependencies
-node_modules/
-*/node_modules/
-emrald-technologies/
-
-# Build outputs
-dist/
-*/dist/
-.vercel/
-
-# Environment variables (never commit real .env files)
+node_modules
+.next
+out
+dist
+coverage
+npm-debug.log*
 .env
 .env.local
-.env.*.local
-!.env.example
-
-# Logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-*.log
-
-# Editor & OS files
-.vscode/*
-!.vscode/extensions.json
-.idea/
+.env.development.local
+.env.test.local
+.env.production.local
 .DS_Store
-Thumbs.db
-desktop.ini
-
+*.tsbuildinfo
 .vercel
 .env*
