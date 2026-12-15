@@ -159,6 +159,13 @@ export const CaseStudies: React.FC = () => {
                   <p style={{ margin: 0, color: '#050505', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.built}</p>
                 </div>
 
+                <div>
+                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 4 }}>
+                    Client Outcome
+                  </div>
+                  <p style={{ margin: 0, color: '#050505', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.outcome}</p>
+                </div>
+
                 <div style={{ padding: '16px 18px', borderRadius: 14, background: '#FFFFFF', border: '1px solid #D9D9D9' }}>
                   <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 8 }}>
                     Verified Results

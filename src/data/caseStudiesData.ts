@@ -8,6 +8,7 @@ export interface CaseStudyProject {
   name: string;
   problem: string;
   built: string;
+  outcome: string;
   results: { value: string; label: string }[];
   deliverables: string[];
 }
@@ -25,6 +26,8 @@ export const verifiedProjects: CaseStudyProject[] = [
       'A premium property business needed a clear digital presence that could showcase residential and commercial opportunities across Mumbai.',
     built:
       'Created a polished property experience with structured listings, strong visual hierarchy, and a responsive browsing journey.',
+    outcome:
+      'The project delivered a premium, easy-to-browse property website that presents residential and commercial opportunities clearly across devices.',
     results: [
       { value: '100%', label: 'mobile-responsive property browsing' },
       { value: 'Clear', label: 'residential and commercial discovery' },
@@ -49,6 +52,8 @@ export const verifiedProjects: CaseStudyProject[] = [
       'A wedding-film brand needed an elegant online showcase that made cinematic work feel immersive and easy to explore.',
     built:
       'Built a cinematic portfolio with expressive imagery, refined storytelling, and an effortless viewing experience.',
+    outcome:
+      'The result is a polished digital portfolio that presents wedding films and campaigns with a clear, immersive viewing journey.',
     results: [
       { value: 'Premium', label: 'cinematic brand presentation' },
       { value: 'Focused', label: 'portfolio and campaign discovery' },
@@ -73,6 +78,8 @@ export const verifiedProjects: CaseStudyProject[] = [
       'Independent artists and collectors needed a unified, high-trust marketplace with curated discovery and a seamless buying journey.',
     built:
       'Created a full-stack art marketplace with curated collections, artist storefronts, auction flows, smart search, and mobile-first UX.',
+    outcome:
+      'The marketplace gives collectors and independent artists a trusted, responsive platform for discovery, engagement, and inquiry.',
     results: [
       { value: '3.4x', label: 'higher collector discovery & engagement' },
       { value: '100%', label: 'mobile-responsive gallery & checkout experience' },
@@ -97,6 +104,8 @@ export const verifiedProjects: CaseStudyProject[] = [
       'A premium property brand needed a visual catalogue that could present villas, homes, and investment opportunities with clarity.',
     built:
       'Designed an immersive listing experience with premium imagery, clear property details, and responsive navigation.',
+    outcome:
+      'The result is a visually focused property catalogue that makes premium homes, villas, and investment opportunities easier to explore.',
     results: [
       { value: 'Visual', label: 'showcase for villas and premium homes' },
       { value: 'Structured', label: 'property and investment discovery' },
@@ -121,6 +130,8 @@ export const verifiedProjects: CaseStudyProject[] = [
       'Over 16 years of trusted craftsmanship relied solely on offline referrals with no digital showcase or instant quote and call conversion flow.',
     built:
       'Designed a luxury showcase website with clear service positioning, instant Call Now and Free Quote triggers, and direct WhatsApp consultation capture.',
+    outcome:
+      'The website turns Krishna Furniture’s established craftsmanship into a clear digital showcase with direct quote and consultation pathways.',
     results: [
       { value: '2.8x', label: 'increase in direct quote & call inquiries' },
       { value: '< 30s', label: 'instant WhatsApp consultation response' },
@@ -145,6 +156,8 @@ export const verifiedProjects: CaseStudyProject[] = [
       'A dental clinic needed a polished digital experience that could explain services clearly and make appointment enquiries simple.',
     built:
       'Created a refined clinic website with accessible service information, reassuring visual design, and clear appointment pathways.',
+    outcome:
+      'The clinic now has a professional online presence that helps patients understand services and reach appointment enquiries more easily.',
     results: [
       { value: 'Clear', label: 'presentation of dental services' },
       { value: 'Simple', label: 'appointment and enquiry journey' },
@@ -169,6 +182,8 @@ export const verifiedProjects: CaseStudyProject[] = [
       'A restaurant needed an inviting digital presence that showcased its South Indian menu and encouraged visits and enquiries.',
     built:
       'Designed a warm restaurant experience with premium food imagery, clear menu discovery, and mobile-friendly contact actions.',
+    outcome:
+      'The cafe receives a polished digital experience that communicates its South Indian dining offering and makes visit enquiries straightforward.',
     results: [
       { value: 'Inviting', label: 'presentation of the cafe experience' },
       { value: 'Clear', label: 'menu and dining discovery' },

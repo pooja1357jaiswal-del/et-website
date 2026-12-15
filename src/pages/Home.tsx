@@ -575,6 +575,10 @@ export const Home: React.FC = () => {
                     <span>What We Built</span>
                     <p>{project.built}</p>
                   </div>
+                  <div className="cw-project-detail">
+                    <span>Client Outcome</span>
+                    <p>{project.outcome}</p>
+                  </div>
                   <Link className="cw-project-view" to={`/case-studies#${project.slug}`}>
                     View Project <ArrowRight size={16} aria-hidden="true" />
                   </Link>
