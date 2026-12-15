@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Bot, Code2, Home as HomeIcon, PhoneCall, TrendingUp } from 'lucide-react';
+import { ArrowRight, Bot, Code2, Home as HomeIcon, Linkedin, PhoneCall, TrendingUp } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { Container } from '../components/layout/Container';
 import { Section } from '../components/layout/Section';
@@ -102,7 +102,7 @@ export const Team: React.FC = () => {
           >
             <div style={{ position: 'relative', aspectRatio: '4 / 4.1', background: '#000000', overflow: 'hidden' }}>
               <img
-                src="/images/team/leadership-portrait.jpg"
+                src="/images/team/pooja-jaiswal.webp"
                 alt="Pooja Jaiswal — Founder and CEO of Emrald Technologies"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
                 loading="lazy"
@@ -119,9 +119,20 @@ export const Team: React.FC = () => {
                 <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#ffffff', marginTop: 8, marginBottom: 2 }}>
                   Pooja Jaiswal
                 </h3>
-                <p style={{ margin: 0, color: '#45eb9c', fontSize: '0.92rem', fontWeight: 600 }}>
-                  Founder &amp; Chief Executive Officer
-                </p>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                  <p style={{ margin: 0, color: '#45eb9c', fontSize: '0.92rem', fontWeight: 600 }}>
+                    Founder &amp; Chief Executive Officer
+                  </p>
+                  <a
+                    href="https://www.linkedin.com/in/pooja-jaiswal-2806a1398?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Visit Pooja Jaiswal on LinkedIn"
+                    style={{ display: 'inline-flex', color: '#ffffff' }}
+                  >
+                    <Linkedin size={18} aria-hidden="true" />
+                  </a>
+                </div>
               </div>
             </div>
             <div style={{ padding: '24px 26px 28px', flex: 1 }}>
@@ -145,7 +156,7 @@ export const Team: React.FC = () => {
           >
             <div style={{ position: 'relative', aspectRatio: '4 / 4.1', background: '#000000', overflow: 'hidden' }}>
               <img
-                src="/images/team/sandhya-jaiswal.jpg"
+                src="/images/team/sandhya-jaiswal.webp"
                 alt="Sandhya Jaiswal — Co-Founder and Head of Marketing at Emrald Technologies"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
                 loading="lazy"
@@ -162,9 +173,20 @@ export const Team: React.FC = () => {
                 <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#ffffff', marginTop: 8, marginBottom: 2 }}>
                   Sandhya Jaiswal
                 </h3>
-                <p style={{ margin: 0, color: '#45eb9c', fontSize: '0.92rem', fontWeight: 600 }}>
-                  Co-Founder &amp; Head of Marketing
-                </p>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                  <p style={{ margin: 0, color: '#45eb9c', fontSize: '0.92rem', fontWeight: 600 }}>
+                    Co-Founder &amp; Head of Marketing
+                  </p>
+                  <a
+                    href="https://www.linkedin.com/in/sandhya-jaiswal-8a264b3b7/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Visit Sandhya Jaiswal on LinkedIn"
+                    style={{ display: 'inline-flex', color: '#ffffff' }}
+                  >
+                    <Linkedin size={18} aria-hidden="true" />
+                  </a>
+                </div>
               </div>
             </div>
             <div style={{ padding: '24px 26px 28px', flex: 1 }}>

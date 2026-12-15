@@ -126,12 +126,12 @@ export const CaseStudies: React.FC = () => {
                 gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
               }}
             >
-              <div style={{ minHeight: '280px', background: '#FFFFFF' }}>
+              <div style={{ alignSelf: 'start', aspectRatio: '2 / 1', width: '100%', background: '#FFFFFF' }}>
                 <MediaWithFallback
                   src={project.image}
                   alt={project.imageAlt}
                   fallbackLabel={project.name}
-                  style={{ width: '100%', height: '100%', minHeight: '280px', objectFit: 'cover', objectPosition: 'top center', display: 'block' }}
+                  style={{ width: '100%', height: '100%', objectFit: 'contain', objectPosition: 'top center', display: 'block', background: '#FFFFFF' }}
                   loading="lazy"
                 />
               </div>

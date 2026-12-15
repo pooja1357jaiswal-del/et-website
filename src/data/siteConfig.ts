@@ -17,10 +17,10 @@ export const SITE_CONFIG = {
   businessFirmsBadgeUrl: '/images/trust/businessfirms-badge.png',
   aboutStudioImageUrl: '/images/about/about-studio.png',
   socialLinks: [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com' },
-    { label: 'Instagram', href: 'https://www.instagram.com' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/emrald-technologies/' },
+    { label: 'Instagram', href: 'https://www.instagram.com/emrald_technologies?evlk=cHgwOHRhNWg3OHpl' },
     { label: 'Facebook', href: 'https://www.facebook.com' },
-    { label: 'X (Twitter)', href: 'https://x.com' },
-    { label: 'YouTube', href: 'https://www.youtube.com' },
+    { label: 'X (Twitter)', href: 'https://x.com/PoojaJaisw47814' },
+    { label: 'YouTube', href: 'https://youtube.com/@emraldtechnologies?si=mIxArjzk5cgBe0mq' },
   ],
 } as const;

@@ -6,6 +6,7 @@ emrald-technologies/
 # Build outputs
 dist/
 */dist/
+.next/
 .vercel/
 
 # Environment variables (never commit real .env files)

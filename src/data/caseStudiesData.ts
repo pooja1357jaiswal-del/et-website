@@ -14,17 +14,65 @@ export interface CaseStudyProject {
 
 export const verifiedProjects: CaseStudyProject[] = [
   {
-    id: 'canvas-port',
-    slug: 'canvas-port',
-    image: '/images/case-studies/canvas-port.png',
-    imageAlt: 'Canvas Port Indian Art Marketplace Project',
+    id: 'shreeji-properties',
+    slug: 'shreeji-properties',
+    image: '/images/case-studies/shreeji-properties.webp',
+    imageAlt: 'Shreeji Properties website',
+    category: 'Real Estate',
+    market: 'Residential & Commercial Listings',
+    name: 'Shreeji Properties',
+    problem:
+      'A premium property business needed a clear digital presence that could showcase residential and commercial opportunities across Mumbai.',
+    built:
+      'Created a polished property experience with structured listings, strong visual hierarchy, and a responsive browsing journey.',
+    results: [
+      { value: '100%', label: 'mobile-responsive property browsing' },
+      { value: 'Clear', label: 'residential and commercial discovery' },
+      { value: 'Premium', label: 'visual presentation for listings' },
+    ],
+    deliverables: [
+      'Property Website',
+      'Listing Presentation',
+      'Responsive Experience',
+      'Lead-Focused Layout',
+    ],
+  },
+  {
+    id: 'wedloom',
+    slug: 'wedloom',
+    image: '/images/case-studies/wedloom.webp',
+    imageAlt: 'Wedloom wedding films and events website',
+    category: 'Wedding Films & Events',
+    market: 'Celebrations & Cinematic Stories',
+    name: 'Wedloom',
+    problem:
+      'A wedding-film brand needed an elegant online showcase that made cinematic work feel immersive and easy to explore.',
+    built:
+      'Built a cinematic portfolio with expressive imagery, refined storytelling, and an effortless viewing experience.',
+    results: [
+      { value: 'Premium', label: 'cinematic brand presentation' },
+      { value: 'Focused', label: 'portfolio and campaign discovery' },
+      { value: 'Responsive', label: 'experience across screen sizes' },
+    ],
+    deliverables: [
+      'Wedding Portfolio',
+      'Cinematic Storytelling',
+      'Campaign Showcase',
+      'Responsive Interface',
+    ],
+  },
+  {
+    id: 'canva-port',
+    slug: 'canva-port',
+    image: '/images/case-studies/canva-port.webp',
+    imageAlt: 'CanvaPort Indian art marketplace website',
     category: 'E-Commerce & Art Marketplace',
     market: 'Indian Art & Independent Artists',
-    name: 'Canvas Port',
+    name: 'CanvaPort',
     problem:
-      'Independent artists and collectors lacked a unified, high-trust digital marketplace with curated discovery, live auctions, and seamless direct checkout.',
+      'Independent artists and collectors needed a unified, high-trust marketplace with curated discovery and a seamless buying journey.',
     built:
-      'Engineered a full-stack luxury art marketplace featuring curated collections, artist storefronts, live auction flows, smart search, and mobile-first UX.',
+      'Created a full-stack art marketplace with curated collections, artist storefronts, auction flows, smart search, and mobile-first UX.',
     results: [
       { value: '3.4x', label: 'higher collector discovery & engagement' },
       { value: '100%', label: 'mobile-responsive gallery & checkout experience' },
@@ -38,35 +86,34 @@ export const verifiedProjects: CaseStudyProject[] = [
     ],
   },
   {
-    id: 'goukrishi',
-    slug: 'goukrishi',
-    image: '/images/case-studies/goukrishi.jpg',
-    imageAlt: 'Goukrishi Project',
-    category: 'Agriculture',
-    market: 'Sustainable Agriculture / Gaushala',
-    name: 'Goukrishi',
+    id: 'kp-properties',
+    slug: 'kp-properties',
+    image: '/images/case-studies/kp-properties.webp',
+    imageAlt: 'KP Properties premium real estate website',
+    category: 'Property Listings',
+    market: 'Premium Homes & Villas',
+    name: 'KP Properties',
     problem:
-      'Needed a premium digital presence for a Bangalore-based gaushala selling natural compost products to build trust and increase direct WhatsApp conversions.',
+      'A premium property brand needed a visual catalogue that could present villas, homes, and investment opportunities with clarity.',
     built:
-      'Built a premium website focused on storytelling, trust-building, premium design, and direct WhatsApp conversion.',
+      'Designed an immersive listing experience with premium imagery, clear property details, and responsive navigation.',
     results: [
-      {
-        value: '',
-        label: 'Created a premium digital presence that builds trust and improves direct customer inquiries.',
-      },
+      { value: 'Visual', label: 'showcase for villas and premium homes' },
+      { value: 'Structured', label: 'property and investment discovery' },
+      { value: 'Responsive', label: 'browsing across desktop and mobile' },
     ],
     deliverables: [
-      'Brand Storytelling Website',
-      'Product Trust Architecture',
-      'Direct WhatsApp Conversion Flow',
-      'Mobile-First Performance',
+      'Property Catalogue',
+      'Premium Visual Layout',
+      'Listing Discovery',
+      'Mobile-First Experience',
     ],
   },
   {
     id: 'krishna-furniture',
     slug: 'krishna-furniture',
-    image: '/images/case-studies/krishna-furniture.png',
-    imageAlt: 'Krishna Furniture Carpentry & Home Services Project',
+    image: '/images/case-studies/krishna-furniture.webp',
+    imageAlt: 'Krishna Furniture carpentry and home services website',
     category: 'Interior & Custom Carpentry',
     market: 'Bespoke Furniture & Home Services',
     name: 'Krishna Furniture',
@@ -84,6 +131,54 @@ export const verifiedProjects: CaseStudyProject[] = [
       'Instant Quote & Call Funnel',
       'Direct WhatsApp Integration',
       'Mobile-First Performance',
+    ],
+  },
+  {
+    id: 'sanjeevani-dental-clinic',
+    slug: 'sanjeevani-dental-clinic',
+    image: '/images/case-studies/sanjeevani-dental-clinic.webp',
+    imageAlt: 'Sanjeevani Dental Clinic website',
+    category: 'Healthcare',
+    market: 'Dental Care & Appointments',
+    name: 'Sanjeevani Dental Clinic',
+    problem:
+      'A dental clinic needed a polished digital experience that could explain services clearly and make appointment enquiries simple.',
+    built:
+      'Created a refined clinic website with accessible service information, reassuring visual design, and clear appointment pathways.',
+    results: [
+      { value: 'Clear', label: 'presentation of dental services' },
+      { value: 'Simple', label: 'appointment and enquiry journey' },
+      { value: 'Responsive', label: 'patient experience on every screen' },
+    ],
+    deliverables: [
+      'Clinic Website',
+      'Service Presentation',
+      'Appointment Journey',
+      'Responsive Healthcare UI',
+    ],
+  },
+  {
+    id: 'vigneshwara-cafe',
+    slug: 'vigneshwara-cafe',
+    image: '/images/case-studies/vigneshwara-cafe.webp',
+    imageAlt: 'Vigneshwara Cafe restaurant website',
+    category: 'Restaurant',
+    market: 'South Indian Dining',
+    name: 'Vigneshwara Cafe',
+    problem:
+      'A restaurant needed an inviting digital presence that showcased its South Indian menu and encouraged visits and enquiries.',
+    built:
+      'Designed a warm restaurant experience with premium food imagery, clear menu discovery, and mobile-friendly contact actions.',
+    results: [
+      { value: 'Inviting', label: 'presentation of the cafe experience' },
+      { value: 'Clear', label: 'menu and dining discovery' },
+      { value: 'Mobile', label: 'friendly enquiry and visit pathways' },
+    ],
+    deliverables: [
+      'Restaurant Website',
+      'Menu Presentation',
+      'Food-Focused Visual Design',
+      'Mobile Contact Journey',
     ],
   },
 ];
