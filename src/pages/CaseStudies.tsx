@@ -194,7 +194,7 @@ export const CaseStudies: React.FC = () => {
                         fontWeight: 600,
                       }}
                     >
-                      <CheckCircle2 size={14} color="#050505" aria-hidden="true" />
+                      <CheckCircle2 size={14} aria-hidden="true" />
                       {item}
                     </span>
                   ))}
