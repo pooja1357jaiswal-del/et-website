@@ -129,7 +129,7 @@ export const CaseStudies: React.FC = () => {
                   src={project.image}
                   alt={project.imageAlt}
                   fallbackLabel={project.name}
-                  style={{ width: '100%', height: '100%', objectFit: 'contain', objectPosition: 'center', display: 'block', background: '#FFFFFF' }}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center', display: 'block', background: '#FFFFFF' }}
                   loading="lazy"
                 />
               </div>
