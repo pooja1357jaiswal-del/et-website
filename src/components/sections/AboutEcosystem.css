@@ -1,0 +1,638 @@
+.cw-about-ecosystem {
+  width: min(100%, 560px);
+  padding: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 143, 91, .16);
+  border-radius: 28px;
+  background: linear-gradient(155deg, rgba(255, 255, 255, .98), rgba(248, 252, 250, .96));
+  box-shadow: 0 24px 58px rgba(15, 73, 58, .09);
+}
+
+.cw-ecosystem-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cw-ecosystem-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cw-ecosystem-eyebrow,
+.cw-ecosystem-detail-eyebrow {
+  margin: 0;
+  color: #008f5b;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.cw-ecosystem-intro {
+  margin: 4px 0 0;
+  color: #66736e;
+  font-size: .78rem;
+  line-height: 1.45;
+}
+
+.cw-ecosystem-powered {
+  display: inline-flex;
+  min-height: 32px;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border: 1px solid rgba(0, 143, 91, .14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .82);
+  color: #587168;
+  font-size: .61rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.cw-ecosystem-powered > span {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: #39e99b;
+  box-shadow: 0 0 0 3px rgba(57, 233, 155, .14);
+}
+
+.cw-ecosystem-stage {
+  position: relative;
+  height: 400px;
+  isolation: isolate;
+}
+
+.cw-ecosystem-stage::before {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 46%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(0, 143, 91, .12);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 143, 91, .06), transparent 70%);
+  content: "";
+  transform: translate(-50%, -50%);
+}
+
+.cw-ecosystem-connections {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.cw-ecosystem-path {
+  fill: none;
+  stroke: rgba(0, 143, 91, .28);
+  stroke-dasharray: 6 10;
+  stroke-linecap: round;
+  stroke-width: 2;
+  animation: cw-ecosystem-flow 18s linear infinite;
+  transition: stroke .25s ease, stroke-width .25s ease;
+}
+
+.cw-ecosystem-path[data-selected="true"] {
+  stroke: rgba(0, 143, 91, .82);
+  stroke-dasharray: 5 7;
+  stroke-width: 3;
+  animation-duration: 5s;
+}
+
+.cw-ecosystem-junction {
+  fill: #fff;
+  stroke: rgba(0, 143, 91, .42);
+  stroke-width: 2;
+  transition: fill .25s ease, stroke .25s ease, r .25s ease;
+}
+
+.cw-ecosystem-junction[data-selected="true"] {
+  fill: #39e99b;
+  stroke: rgba(0, 143, 91, .24);
+  r: 9;
+}
+
+.cw-ecosystem-hub {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  width: clamp(112px, 27%, 140px);
+  height: 140px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid rgba(62, 187, 153, .38);
+  border-radius: 25px;
+  background: linear-gradient(155deg, #102720, #07120f 70%);
+  box-shadow: 0 15px 34px rgba(4, 44, 34, .2), inset 0 1px rgba(255, 255, 255, .1);
+  color: #fff;
+  transform: translate(-50%, -50%);
+}
+
+.cw-ecosystem-hub > img {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 4px;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.cw-ecosystem-hub > span:not(.cw-ecosystem-hub-caption) {
+  color: #fff;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+}
+
+.cw-ecosystem-hub > small {
+  color: #56c8a4;
+  font-size: .52rem;
+  font-weight: 750;
+  letter-spacing: .2em;
+}
+
+.cw-ecosystem-hub-caption {
+  margin-top: 5px;
+  color: rgba(231, 247, 241, .68);
+  font-size: .52rem;
+  line-height: 1.2;
+}
+
+.cw-ecosystem-services {
+  display: contents;
+}
+
+.cw-ecosystem-node {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  width: 38%;
+  min-height: 58px;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 10px;
+  border: 1px solid rgba(0, 143, 91, .18);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, .94);
+  box-shadow: 0 8px 22px rgba(17, 74, 59, .075);
+  color: #33423d;
+  cursor: pointer;
+  text-align: left;
+  backdrop-filter: blur(9px);
+  transition:
+    background-color .22s ease,
+    border-color .22s ease,
+    box-shadow .22s ease,
+    color .22s ease,
+    translate .22s ease,
+    scale .22s ease;
+}
+
+.cw-ecosystem-node:hover,
+.cw-ecosystem-node:focus-visible {
+  border-color: rgba(0, 143, 91, .52);
+  background: #fff;
+  box-shadow: 0 12px 26px rgba(0, 143, 91, .16);
+  color: #005b46;
+  translate: 0 -3px;
+}
+
+.cw-ecosystem-node.is-selected {
+  border-color: rgba(0, 143, 91, .68);
+  background: #f0faf6;
+  box-shadow: 0 0 0 3px rgba(0, 143, 91, .1), 0 13px 28px rgba(0, 143, 91, .17);
+  color: #005b46;
+  scale: 1.035;
+}
+
+.cw-ecosystem-node--north {
+  top: 0;
+  left: 50%;
+  translate: -50% 0;
+  width: 35%;
+}
+
+.cw-ecosystem-node--north-east {
+  top: 18%;
+  right: 0;
+}
+
+.cw-ecosystem-node--south-east {
+  top: 66%;
+  right: 0;
+}
+
+.cw-ecosystem-node--south {
+  bottom: 0;
+  left: 50%;
+  translate: -50% 0;
+  width: 35%;
+}
+
+.cw-ecosystem-node--south-west {
+  top: 66%;
+  left: 0;
+}
+
+.cw-ecosystem-node--north-west {
+  top: 18%;
+  left: 0;
+}
+
+.cw-ecosystem-node-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  place-items: center;
+  border: 1px solid rgba(0, 143, 91, .16);
+  border-radius: 11px;
+  background: rgba(0, 143, 91, .07);
+  color: #008f5b;
+  animation: cw-ecosystem-float 6.8s ease-in-out infinite;
+}
+
+.cw-ecosystem-node:nth-child(2) .cw-ecosystem-node-icon { animation-delay: -1s; }
+.cw-ecosystem-node:nth-child(3) .cw-ecosystem-node-icon { animation-delay: -2s; }
+.cw-ecosystem-node:nth-child(4) .cw-ecosystem-node-icon { animation-delay: -3s; }
+.cw-ecosystem-node:nth-child(5) .cw-ecosystem-node-icon { animation-delay: -4s; }
+.cw-ecosystem-node:nth-child(6) .cw-ecosystem-node-icon { animation-delay: -5s; }
+
+.cw-ecosystem-node-label {
+  min-width: 0;
+  flex: 1 1 auto;
+  font-size: .7rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.cw-ecosystem-node-arrow {
+  flex: 0 0 auto;
+  color: #7a9c90;
+  opacity: .7;
+  transition: color .2s ease, opacity .2s ease, translate .2s ease;
+}
+
+.cw-ecosystem-node:hover .cw-ecosystem-node-arrow,
+.cw-ecosystem-node.is-selected .cw-ecosystem-node-arrow {
+  color: #008f5b;
+  opacity: 1;
+  translate: 2px -2px;
+}
+
+.cw-ecosystem-details {
+  min-height: 116px;
+  padding: 15px;
+  border: 1px solid rgba(0, 143, 91, .14);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .78);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .86);
+}
+
+.cw-ecosystem-empty {
+  display: flex;
+  min-height: 84px;
+  align-items: center;
+  gap: 12px;
+}
+
+.cw-ecosystem-empty-mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border: 1px solid rgba(0, 143, 91, .18);
+  border-radius: 13px;
+  background: rgba(0, 143, 91, .08);
+  color: #008f5b;
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+
+.cw-ecosystem-empty strong {
+  color: #263d35;
+  font-size: .79rem;
+  font-weight: 750;
+}
+
+.cw-ecosystem-empty p {
+  margin: 4px 0 0;
+  color: #718079;
+  font-size: .7rem;
+  line-height: 1.5;
+}
+
+.cw-ecosystem-detail {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 11px;
+  animation: cw-ecosystem-detail-in .28s ease both;
+}
+
+.cw-ecosystem-detail-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid rgba(0, 143, 91, .17);
+  border-radius: 13px;
+  background: rgba(0, 143, 91, .075);
+  color: #008f5b;
+}
+
+.cw-ecosystem-detail-copy {
+  min-width: 0;
+}
+
+.cw-ecosystem-detail-eyebrow {
+  font-size: .58rem;
+}
+
+.cw-ecosystem-detail h3 {
+  margin: 3px 0 0;
+  color: #183a2e;
+  font-size: .93rem;
+  font-weight: 760;
+  line-height: 1.25;
+}
+
+.cw-ecosystem-detail-copy > p:not(.cw-ecosystem-detail-eyebrow) {
+  margin: 5px 0 0;
+  color: #66736e;
+  font-size: .71rem;
+  line-height: 1.45;
+}
+
+.cw-ecosystem-value {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 7px;
+  margin-top: 8px;
+  color: #536a60;
+  font-size: .67rem;
+  line-height: 1.4;
+}
+
+.cw-ecosystem-value strong {
+  color: #00745a;
+  font-weight: 750;
+}
+
+.cw-ecosystem-reset {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 10px;
+  border: 1px solid rgba(0, 143, 91, .2);
+  border-radius: 999px;
+  background: #fff;
+  color: #00745a;
+  cursor: pointer;
+  font-size: .64rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.cw-ecosystem-reset:hover,
+.cw-ecosystem-reset:focus-visible {
+  border-color: #008f5b;
+  background: #effaf6;
+}
+
+@keyframes cw-ecosystem-flow {
+  to { stroke-dashoffset: -64; }
+}
+
+@keyframes cw-ecosystem-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+@keyframes cw-ecosystem-detail-in {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1100px) and (min-width: 721px) {
+  .cw-about-ecosystem {
+    padding: 18px;
+  }
+
+  .cw-ecosystem-stage {
+    height: 370px;
+  }
+
+  .cw-ecosystem-node {
+    width: 37%;
+    min-height: 56px;
+    gap: 7px;
+    padding: 8px;
+  }
+
+  .cw-ecosystem-node--north,
+  .cw-ecosystem-node--south {
+    width: 36%;
+  }
+
+  .cw-ecosystem-node-label {
+    font-size: .65rem;
+  }
+
+  .cw-ecosystem-hub {
+    width: clamp(108px, 27%, 132px);
+    height: 132px;
+  }
+
+  .cw-ecosystem-details {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 720px) {
+  .cw-about-ecosystem {
+    width: min(100%, 560px);
+    padding: 16px;
+    border-radius: 22px;
+  }
+
+  .cw-ecosystem-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cw-ecosystem-powered {
+    min-height: 30px;
+    font-size: .59rem;
+  }
+
+  .cw-ecosystem-stage {
+    display: flex;
+    height: auto;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .cw-ecosystem-stage::before,
+  .cw-ecosystem-connections {
+    display: none;
+  }
+
+  .cw-ecosystem-hub {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(100%, 230px);
+    height: 82px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 0 8px;
+    margin: 0 auto;
+    padding: 9px 12px;
+    border-radius: 18px;
+    transform: none;
+  }
+
+  .cw-ecosystem-hub > img {
+    width: 46px;
+    height: 46px;
+    grid-row: span 2;
+    margin: 0;
+  }
+
+  .cw-ecosystem-hub > span:not(.cw-ecosystem-hub-caption) {
+    font-size: .7rem;
+  }
+
+  .cw-ecosystem-hub > small {
+    font-size: .48rem;
+  }
+
+  .cw-ecosystem-hub-caption {
+    display: none;
+  }
+
+  .cw-ecosystem-services {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .cw-ecosystem-node,
+  .cw-ecosystem-node--north,
+  .cw-ecosystem-node--north-east,
+  .cw-ecosystem-node--south-east,
+  .cw-ecosystem-node--south,
+  .cw-ecosystem-node--south-west,
+  .cw-ecosystem-node--north-west {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    min-height: 62px;
+    gap: 7px;
+    padding: 9px;
+    border-radius: 13px;
+    translate: none;
+    scale: none;
+  }
+
+  .cw-ecosystem-node:hover,
+  .cw-ecosystem-node:focus-visible {
+    translate: 0 -2px;
+  }
+
+  .cw-ecosystem-node.is-selected {
+    scale: 1.015;
+  }
+
+  .cw-ecosystem-node-icon {
+    width: 30px;
+    height: 30px;
+    flex-basis: 30px;
+    border-radius: 10px;
+  }
+
+  .cw-ecosystem-node-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .cw-ecosystem-node-label {
+    font-size: .66rem;
+  }
+
+  .cw-ecosystem-node-arrow {
+    width: 12px;
+    height: 12px;
+  }
+
+  .cw-ecosystem-details {
+    min-height: 104px;
+    padding: 12px;
+    border-radius: 15px;
+  }
+
+  .cw-ecosystem-empty {
+    min-height: 78px;
+  }
+
+  .cw-ecosystem-detail {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .cw-ecosystem-detail-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+  }
+
+  .cw-ecosystem-reset {
+    grid-column: 2;
+    justify-self: start;
+    min-height: 40px;
+    margin-top: 2px;
+  }
+}
+
+@media (max-width: 360px) {
+  .cw-about-ecosystem {
+    padding: 13px;
+  }
+
+  .cw-ecosystem-powered {
+    white-space: normal;
+  }
+
+  .cw-ecosystem-node {
+    gap: 6px;
+    padding: 8px 7px;
+  }
+
+  .cw-ecosystem-node-label {
+    font-size: .62rem;
+  }
+}
