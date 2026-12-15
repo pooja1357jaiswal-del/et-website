@@ -553,16 +553,17 @@ export const Home: React.FC = () => {
             <p>Every number below is from actual client projects — not estimates, not projections.</p>
           </div>
           <div className="cw-project-grid">
-            {verifiedProjects.map((project) => (
-              <article className="cw-project-card" key={project.name}>
-                <MediaWithFallback
-                  className="cw-project-image"
-                  src={project.image}
-                  alt={project.imageAlt}
-                  fallbackLabel={project.name}
-                  loading="lazy"
-                />
-                <div className="cw-project-content">
+            {verifiedProjects.slice(0, 3).map((project) => (
+              <article className="cw-project-card cw-case-study-card" key={project.name}>
+                <div className="cw-case-study-media">
+                  <MediaWithFallback
+                    src={project.image}
+                    alt={project.imageAlt}
+                    fallbackLabel={project.name}
+                    loading="lazy"
+                  />
+                </div>
+                <div className="cw-case-study-content">
                   <p className="cw-project-category">{project.category}</p>
                   <p className="cw-project-market">{project.market}</p>
                   <h3>{project.name}</h3>

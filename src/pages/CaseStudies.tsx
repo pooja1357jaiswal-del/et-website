@@ -118,25 +118,23 @@ export const CaseStudies: React.FC = () => {
             <article
               key={project.id}
               id={project.slug}
-              className="cw-surface-card"
+              className="cw-surface-card cw-case-study-card"
               style={{
                 overflow: 'hidden',
                 borderColor: '#D9D9D9',
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
               }}
             >
-              <div style={{ alignSelf: 'start', aspectRatio: '2 / 1', width: '100%', background: '#FFFFFF' }}>
+              <div className="cw-case-study-media">
                 <MediaWithFallback
                   src={project.image}
                   alt={project.imageAlt}
                   fallbackLabel={project.name}
-                  style={{ width: '100%', height: '100%', objectFit: 'contain', objectPosition: 'top center', display: 'block', background: '#FFFFFF' }}
+                  style={{ width: '100%', height: '100%', objectFit: 'contain', objectPosition: 'center', display: 'block', background: '#FFFFFF' }}
                   loading="lazy"
                 />
               </div>
 
-              <div style={{ padding: 'clamp(24px, 4vw, 38px)', display: 'flex', flexDirection: 'column', gap: 18 }}>
+              <div className="cw-case-study-content">
                 <div>
                   <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginBottom: 10 }}>
                     <Badge variant="green">{project.category}</Badge>
