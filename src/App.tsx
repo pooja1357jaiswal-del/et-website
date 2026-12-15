@@ -83,6 +83,7 @@ const RoutedApp: React.FC = () => {
               <Route path="/terms" element={<Terms />} />
               <Route path="/privacy" element={<Privacy />} />
               <Route path="/products/techflow-whatsapp-bulk-sender" element={<WaveFlowProduct />} />
+              <Route path="/products/chatflow-whatsapp-bulk-sender" element={<WaveFlowProduct />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>

@@ -23,22 +23,22 @@ export const WaveFlowProduct: React.FC = () => {
   };
 
   const whatsappWaitlistUrl = `${SITE_CONFIG.whatsappBase}?text=${encodeURIComponent(
-    `Hi Emrald Technologies, I'd like to join the WaveFlow WhatsApp Bulk Sender launch waitlist (Email: ${email.trim() || 'not provided'}).`,
+    `Hi Emrald Technologies, I'd like to join the ChatFlow WhatsApp Bulk Sender launch waitlist (Email: ${email.trim() || 'not provided'}).`,
   )}`;
 
   return (
     <div>
       <SEO
-        title="WaveFlow WhatsApp Bulk Sender — Waitlist | Emrald Technologies"
-        description="Join the waitlist for WaveFlow WhatsApp Bulk Sender by Emrald Technologies — local-first, user-controlled WhatsApp Web campaign extension with 1 month free access."
-        path="/products/techflow-whatsapp-bulk-sender"
+        title="ChatFlow WhatsApp Bulk Sender — Waitlist | Emrald Technologies"
+        description="Join the waitlist for ChatFlow WhatsApp Bulk Sender by Emrald Technologies — local-first, user-controlled WhatsApp Web campaign extension with 1 month free access."
+        path="/products/chatflow-whatsapp-bulk-sender"
       />
       <section className="cw-page-hero">
         <Container style={{ position: 'relative', zIndex: 1 }}>
           <nav className="cw-breadcrumb" aria-label="Breadcrumb">
             <Link to="/"><HomeIcon size={15} aria-hidden="true" />Home</Link>
             <span aria-hidden="true">/</span>
-            <span aria-current="page">WaveFlow WhatsApp Bulk Sender</span>
+            <span aria-current="page">ChatFlow WhatsApp Bulk Sender</span>
           </nav>
 
           <div
@@ -70,7 +70,7 @@ export const WaveFlowProduct: React.FC = () => {
               </span>
 
               <h1 className="font-display" style={{ marginBottom: 16 }}>
-                WaveFlow WhatsApp <span style={{ color: '#050505' }}>Bulk Sender</span>
+                ChatFlow WhatsApp <span style={{ color: '#050505' }}>Bulk Sender</span>
               </h1>
 
               <p className="font-body-large" style={{ color: '#050505', marginBottom: 22 }}>

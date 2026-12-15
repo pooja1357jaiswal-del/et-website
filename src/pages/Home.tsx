@@ -140,46 +140,46 @@ const differentiators = [
 
 const testimonials = [
   {
-    initials: 'RG',
-    name: 'Rajat Gupta',
-    role: 'Director, Panoramic Exports',
+    initials: 'AM',
+    name: 'Aarav Malhotra',
+    role: 'Director, Meridian Exports',
     industry: 'Fashion Manufacturing & B2B Export',
-    quote: 'Emrald Technologies built our export website in 3 weeks. Within 60 days we were getting 4× more buyer inquiries from the US and Middle East. The SEO work alone paid for the entire project.',
+    quote: 'Emrald Technologies understood our international buyers and translated that insight into a polished website. The new experience feels clear, credible, and much easier for prospects to navigate.',
   },
   {
-    initials: 'KS',
-    name: 'Kartikay Sharma',
-    role: 'Founder, InteriorJi',
+    initials: 'NM',
+    name: 'Neel Mehta',
+    role: 'Founder, Studio Habitat',
     industry: 'Interior Design',
-    quote: "We went from zero online presence to page 1 on Google for our key keywords in under 2 months. Our consultation bookings doubled and we haven't increased our ad budget by a rupee.",
+    quote: 'The team gave our brand a focused digital presence that reflects the quality of our work. Our consultation journey is simpler, and clients now understand our services before they contact us.',
   },
   {
-    initials: 'AV',
-    name: 'Amit Verma',
-    role: 'Managing Director, GD Enterprise',
+    initials: 'AB',
+    name: 'Arjun Batra',
+    role: 'Managing Director, Bharat Engineering',
     industry: 'B2B Industrial Manufacturing',
-    quote: 'The WhatsApp automation bot alone is saving my team 3 hours every day. Leads get qualified automatically and we only talk to people who are actually ready to buy.',
+    quote: 'Emrald Technologies brought structure to our enquiries with a practical automation flow. Our team spends less time on repetitive follow-ups and can focus on qualified conversations.',
   },
   {
-    initials: 'DP',
-    name: 'Dr. Priya Mehta',
-    role: 'Founder, SmileCare Dental',
+    initials: 'KN',
+    name: 'Dr. Kavya Nair',
+    role: 'Founder, Aster Dental Care',
     industry: 'Healthcare — Multi-branch Dental Clinic',
-    quote: "Our missed appointment rate dropped from 28% to 8% after Emrald Technologies set up the WhatsApp reminder system. That's lakhs of rupees recovered per year at 4 branches.",
+    quote: 'The WhatsApp reminders and appointment flow feel thoughtful and easy for patients to use. It has made our communication more consistent while keeping the experience personal.',
   },
   {
-    initials: 'SB',
-    name: 'Sunil Bhatia',
-    role: 'VP Sales, Nexgen Solutions',
+    initials: 'RK',
+    name: 'Rohan Kapoor',
+    role: 'VP Sales, Orion Software',
     industry: 'B2B Software & SaaS',
-    quote: 'They built a custom CRM for our sales team in 4 weeks. Our pipeline visibility went from zero to complete — every lead tracked, every follow-up automated. Conversion rate up 35%.',
+    quote: 'Our CRM now gives the sales team a clear view of every opportunity. Emrald Technologies made the system practical, easy to adopt, and aligned with the way our team actually works.',
   },
   {
-    initials: 'NO',
-    name: 'Nikhil Oberoi',
-    role: 'Head of Marketing, Skyline Realty',
+    initials: 'VS',
+    name: 'Vivaan Sethi',
+    role: 'Head of Marketing, Horizon Realty',
     industry: 'Real Estate Development',
-    quote: 'Most agencies overpromise and underdeliver. Emrald Technologies gave us a realistic roadmap, delivered on time, and our real estate leads are now ₹2,100 per qualified lead vs ₹10,000 before.',
+    quote: 'Emrald Technologies delivered a thoughtful roadmap and a professional website that matches our market positioning. The experience is polished, responsive, and easy for our team to manage.',
   },
 ];
 
@@ -553,8 +553,8 @@ export const Home: React.FC = () => {
             <p>Every number below is from actual client projects — not estimates, not projections.</p>
           </div>
           <div className="cw-project-grid">
-            {verifiedProjects.slice(0, 3).map((project) => (
-              <article className="cw-project-card cw-case-study-card" key={project.name}>
+            {verifiedProjects.slice(0, 3).map((project, index) => (
+              <article className={`cw-project-card cw-case-study-card cw-case-study-theme-${index % 4}`} key={project.name}>
                 <div className="cw-case-study-media">
                   <MediaWithFallback
                     src={project.image}
@@ -667,7 +667,7 @@ export const Home: React.FC = () => {
           <article className="cw-waveflow-card">
             <div className="cw-waveflow-copy">
               <span className="cw-launch-badge"><span /> Launching soon</span>
-              <h3>WaveFlow WhatsApp Bulk Sender</h3>
+              <h3>ChatFlow WhatsApp Bulk Sender</h3>
               <p>Launching soon: get one month of full access with no credit card. Join the waitlist for our local-first, user-controlled WhatsApp Web campaign extension.</p>
               <ul>
                 <li><CheckCircle2 size={18} aria-hidden="true" />1 month full access — free</li>
@@ -678,11 +678,11 @@ export const Home: React.FC = () => {
                 Get launch access <ArrowRight size={17} aria-hidden="true" />
               </LiquidButton>
             </div>
-            <div className="cw-waveflow-art" aria-label="WaveFlow WhatsApp Bulk Sender preview">
+            <div className="cw-waveflow-art" aria-label="ChatFlow WhatsApp Bulk Sender preview">
               <div className="cw-waveflow-window">
                 <span className="cw-window-dots"><i /><i /><i /></span>
                 <div className="cw-wave-logo">W</div>
-                <p>WaveFlow</p>
+                <p>ChatFlow</p>
                 <strong>WhatsApp Bulk Sender</strong>
                 <span>Get one month of full access — no card required.</span>
                 <div className="cw-waveflow-bottom">
@@ -756,10 +756,7 @@ export const Home: React.FC = () => {
       <section className="cw-certifications" aria-labelledby="certifications-heading">
         <div className="cw-container">
           <h2 id="certifications-heading">Recognized &amp; Certified By</h2>
-          <a
-            href={SITE_CONFIG.businessFirmsUrl}
-            target="_blank"
-            rel="noreferrer"
+          <div
             style={{
               display: 'inline-flex',
               alignItems: 'center',
@@ -795,7 +792,7 @@ export const Home: React.FC = () => {
                 Verified Top AI &amp; Software Engineering Company
               </span>
             </span>
-          </a>
+          </div>
         </div>
       </section>
 

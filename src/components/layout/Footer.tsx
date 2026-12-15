@@ -21,7 +21,7 @@ const quickLinks = [
       ['Web App Development', '/services/web-development'],
       ['Creative Branding', '/services'],
       ['Data Analytics', '/services/crm-erp'],
-      ['WaveFlow Bulk Sender', '/products/techflow-whatsapp-bulk-sender'],
+      ['ChatFlow Bulk Sender', '/products/chatflow-whatsapp-bulk-sender'],
     ],
   },
   {

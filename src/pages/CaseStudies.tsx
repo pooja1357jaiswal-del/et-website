@@ -114,14 +114,13 @@ export const CaseStudies: React.FC = () => {
         </div>
 
         <div style={{ display: 'grid', gap: '28px' }}>
-          {filteredProjects.map((project) => (
+          {filteredProjects.map((project, index) => (
             <article
               key={project.id}
               id={project.slug}
-              className="cw-surface-card cw-case-study-card"
+              className={`cw-surface-card cw-case-study-card cw-case-study-theme-${index % 4}`}
               style={{
                 overflow: 'hidden',
-                borderColor: '#D9D9D9',
               }}
             >
               <div className="cw-case-study-media">
@@ -138,42 +137,42 @@ export const CaseStudies: React.FC = () => {
                 <div>
                   <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginBottom: 10 }}>
                     <Badge variant="green">{project.category}</Badge>
-                    <span style={{ color: '#050505', fontSize: '0.86rem', fontWeight: 600 }}>{project.market}</span>
+                    <span className="cw-case-study-market">{project.market}</span>
                   </div>
-                  <h2 style={{ fontSize: 'clamp(1.6rem, 2.6vw, 2.05rem)', fontWeight: 800, color: '#050505', letterSpacing: '-0.03em' }}>
+                  <h2>
                     {project.name}
                   </h2>
                 </div>
 
                 <div>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 4 }}>
+                  <div className="cw-case-study-label">
                     Problem
                   </div>
-                  <p style={{ margin: 0, color: '#050505', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.problem}</p>
+                  <p>{project.problem}</p>
                 </div>
 
                 <div>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 4 }}>
+                  <div className="cw-case-study-label">
                     What We Built
                   </div>
-                  <p style={{ margin: 0, color: '#050505', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.built}</p>
+                  <p>{project.built}</p>
                 </div>
 
                 <div>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 4 }}>
+                  <div className="cw-case-study-label">
                     Client Outcome
                   </div>
-                  <p style={{ margin: 0, color: '#050505', fontSize: '0.96rem', lineHeight: 1.65 }}>{project.outcome}</p>
+                  <p>{project.outcome}</p>
                 </div>
 
-                <div style={{ padding: '16px 18px', borderRadius: 14, background: '#FFFFFF', border: '1px solid #D9D9D9' }}>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 850, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#050505', marginBottom: 8 }}>
+                <div className="cw-case-study-results">
+                  <div className="cw-case-study-label">
                     Verified Results
                   </div>
                   <div style={{ display: 'grid', gap: 8 }}>
                     {project.results.map((res) => (
-                      <p key={res.label} style={{ margin: 0, display: 'flex', alignItems: 'baseline', gap: 8, color: '#050505', fontSize: '0.92rem' }}>
-                        {res.value && <strong style={{ color: '#050505', fontSize: '1.08rem' }}>{res.value}</strong>}
+                      <p key={res.label} style={{ margin: 0, display: 'flex', alignItems: 'baseline', gap: 8 }}>
+                        {res.value && <strong>{res.value}</strong>}
                         <span>{res.label}</span>
                       </p>
                     ))}
@@ -184,17 +183,15 @@ export const CaseStudies: React.FC = () => {
                   {project.deliverables.map((item) => (
                     <span
                       key={item}
+                      className="cw-case-study-deliverable"
                       style={{
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: 6,
                         padding: '6px 12px',
                         borderRadius: 999,
-                        border: '1px solid #D9D9D9',
-                        background: '#ffffff',
                         fontSize: '0.8rem',
                         fontWeight: 600,
-                        color: '#050505',
                       }}
                     >
                       <CheckCircle2 size={14} color="#050505" aria-hidden="true" />
